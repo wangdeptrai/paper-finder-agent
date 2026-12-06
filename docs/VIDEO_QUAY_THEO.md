@@ -38,10 +38,10 @@ Mỗi bước có **LÀM** (thao tác trên trang demo) và **NÓI** (câu tiế
 **NÓI:**
 > Part one. This is the same request typed into the real Google Scholar: retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers. Scholar returns surveys at the top. Because live results change, below I use the top ten I collected for Asta, Scholar and my agent on the same day.
 
-**LÀM:** Tick ô **only papers that violate the exclusion**. Chỉ vào ba cột (Scholar nhiều nhất). Bỏ tick. Bấm vào một bài đỏ của Scholar để mở rộng, chỉ vào dòng "AI label".
+**LÀM:** Tick ô **only papers that violate the exclusion**. Chỉ vào ba cột (Scholar nhiều nhất). Bỏ tick. Bấm vào một bài đỏ của Scholar để mở rộng, chỉ vào dòng "Label".
 
 **NÓI:**
-> Seven of Scholar's ten results violate the exclusion: they are surveys. Asta has none, my agent one. Click a result and you see the abstract and the label with its reason. These labels are AI-drafted, which I say clearly in the report.
+> Seven of Scholar's ten results violate the exclusion: they are surveys. Asta has none, my agent one. Click a result and you see the abstract and the label with its reason. These labels merge AI drafts with my own judgments, from one annotator, and the report says so.
 
 **LÀM:** Đổi ô chọn sang `test-neg-01`. Ở hàng nút phía trên (cùng hàng với Open in Google Scholar, Copy query) bấm **Show the Asta page I collected**, chỉ vào tag "Excludes relevance judgments or labeled data" của bài đầu. Bấm để đóng.
 
@@ -89,7 +89,7 @@ Mỗi bước có **LÀM** (thao tác trên trang demo) và **NÓI** (câu tiế
 ### Bước 5 · Giới hạn và dùng AI (4:35–5:00) · tab 3
 
 **NÓI:**
-> The main limits are in Section 6: AI-drafted labels, few real violations, a local model that failed my reliability gate, and ranking that does not yet demote papers from the wrong year. Section 7 explains how I used AI: assistants did the labels, most of the analysis and the report text; I set the goals and constraints and chose which results to use. Checking their output caught a pooling bug that had changed an early conclusion. Thank you for watching.
+> The main limits are in Section 6: labels from a single annotator that merge AI drafts and my own judgments, few real violations, a local model that failed my reliability gate, and ranking that does not yet demote papers from the wrong year. Section 7 explains how I used AI: assistants drafted labels, did most of the analysis and wrote the report text; I merged the labels with my own judgments, set the goals and constraints, and chose which results to use. Checking their output caught a pooling bug that had changed an early conclusion. Thank you for watching.
 
 **LÀM:** Dừng quay.
 

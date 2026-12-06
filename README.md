@@ -87,7 +87,7 @@ Freeze the code first, then run the systems in the same time window.
 .\.venv\Scripts\python.exe scripts\analyze_evaluation.py --labels path\to\human_labels.jsonl
 ```
 
-The report's final results are in `artifacts/v5/full_20261203/` (AI-drafted labels, see the report for their review status). To recompute the external statistics from the saved metrics:
+The report's final results are in `artifacts/v5/full_20261203/` (labels merged from AI-drafted and human judgments, see the report for their review status). To recompute the external statistics from the saved metrics:
 
 ```powershell
 .\.venv\Scripts\python.exe scripts\external_pairwise_stats.py --metrics artifacts\v5\full_20261203\evaluation_ai_draft\external_metrics.json --out external_pairwise_check.json

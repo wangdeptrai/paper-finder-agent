@@ -531,3 +531,8 @@ longer held out. Final results must report them separately from the other 16.
   violations, so a paper whose year is contradicted can outrank one that satisfies it. In the saved
   evaluation runs this affects 6 of 198 top-ten slots per agent variant (4 queries). Not fixed, so the
   code still matches the reported results; stated in report section 6.
+
+## DEV-2026-12-06-01 - Label provenance wording
+
+- The report, README, demo page and video script called the labels AI-drafted or owner-verified AI labels. The project owner states that they merged their own (human) judgments with the AI-drafted ones. Wording changed to merged AI and human labels from one annotator. No label, metric or code path changed.
+- Not changed: the saved attestations (`owner_attestation.json`, `expert_attestation.json`) still record no item-level decisions, no agreement statistic and no separate human label file; the merged file is not in the repository. The 13 local-model labels added after the 519-pair check remain unchecked by the owner.

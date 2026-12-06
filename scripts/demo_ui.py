@@ -8,7 +8,7 @@ Three tabs, one per objective:
   3 REFINE   (O3)  a lab: type a request and paste a paper (or pick a real one), then run the
                    repository's own inspector live with generic and REFINE passage targeting
 
-Labels in tab 1 are AI drafts (see the report). The agent code is not touched.
+Labels in tab 1 merge AI drafts and human judgments (see the report). The agent code is not touched.
 
   python scripts/demo_ui.py
 """
@@ -362,7 +362,7 @@ HTML = r"""<!doctype html>
    <button class="alt" id="shotbtn">Show the Asta page I collected</button><button id="runagent">Run my agent live on this query</button>
    <label><input type="checkbox" id="onlybad"> only papers that violate the exclusion</label></div>
   <div id="cinfo" class="note" style="margin-top:8px"></div></div>
- <div class="ai">Top ten per system for the same text, collected 25-30 Nov 2026. Click a result to see its abstract and the label. Relevance grades (0-3) and "violates" marks are AI-drafted labels accepted by the project owner as a whole, not independent human labels.</div>
+ <div class="ai">Top ten per system for the same text, collected 25-30 Nov 2026. Click a result to see its abstract and the label. Relevance grades (0-3) and "violates" marks are labels merged by the project owner from AI drafts and human judgments, by one annotator, not independent gold.</div>
  <div class="cols" id="ccols"></div>
 </section>
 <section class="tab" id="agent">
@@ -414,7 +414,7 @@ function drawCompare(){
    const it=el("div","item");const top=el("div","top");top.append(el("div","n",r.rank));const t=el("div","t",r.title);t.append(el("div","y",r.year||""));
    if(r.violated)t.append(el("span","bad","VIOLATES THE EXCLUSION"));top.append(t,el("div","g g"+r.grade,"rel "+r.grade));it.append(top);
    const more=el("div","more");more.append(el("p",null,r.abstract||"(no abstract)"));
-   for(const n of r.notes)more.append(el("p",null,"AI label · "+n.kind+" “"+n.text+"”: "+n.state+(n.why?" — "+n.why:"")));
+   for(const n of r.notes)more.append(el("p",null,"Label · "+n.kind+" “"+n.text+"”: "+n.state+(n.why?" — "+n.why:"")));
    it.append(more);it.onclick=()=>it.classList.toggle("open");col.append(it)}
   cols.append(col)}
 }
@@ -523,7 +523,7 @@ async function initRefine(){
 function pick(i){
  document.querySelectorAll(".li").forEach((x,j)=>x.classList.toggle("on",i===j));
  const c=CASES[i],box=$("#case");box.replaceChildren();
- box.append(el("div","note",(c.group==="violator"?"Labeled as violating the exclusion (AI label)":"Relevant paper not labeled as violating (a flag here is not necessarily a false alarm)")+" · exclusion: "+c.exclusion));
+ box.append(el("div","note",(c.group==="violator"?"Labeled as violating the exclusion (label)":"Relevant paper not labeled as violating (a flag here is not necessarily a false alarm)")+" · exclusion: "+c.exclusion));
  const two=el("div","two");
  for(const [arm,name] of [["generic","Generic full text (topic query)"],["refine","REFINE (concept query)"]]){
   const a=c.arms[arm],b=el("div","arm");b.append(el("h3",null,name));
