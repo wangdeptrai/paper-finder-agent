@@ -1,0 +1,584 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 7597,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-simple-01",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 7597,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Large language model (LLM) systems, such as ChatGPT1 or Gemini2, can show impressive reasoning and question-answering capabilities but often ‘hallucinate’ false outputs and unsubstantiated answers3,4. Answering unreliably or without the necessary information prevents adoption in diverse fields, with problems including fabrication of legal precedents5 or untrue facts in news articles6 and even posing a risk to human life in medical domains such as radiology7. Encouraging truthfulness through supervision or reinforcement has been only partially successful8. Researchers need a general method for detecting hallucinations in LLMs that works even with new and unseen questions to which humans might not know the answer. Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations. Our method addresses the fact that one idea can be expressed in many ways by computing uncertainty at the level of meaning rather than specific sequences of words. Our method works across datasets and tasks without a priori knowledge of the task, requires no task-specific data and robustly generalizes to new tasks not seen before. By detecting when a prompt is likely to produce a confabulation, our method helps users understand when they must take extra care with LLMs and opens up new possibilities for using LLMs that are otherwise prevented by their unreliability. Hallucinations (confabulations) in large language model systems can be tackled by measuring uncertainty about the meanings of generated responses rather than the text itself to improve question-answering accuracy.",
+          "authors": [
+            "Sebastian Farquhar",
+            "Jannik Kossen",
+            "Lorenz Kuhn",
+            "Yarin Gal"
+          ],
+          "canonical_id": "s2:f82f49c20c6acc69f884f05e3a9f1ceea91061ce",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations.",
+                "original_quote": "Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations.",
+                "page": null,
+                "quote": "Here we develop new methods grounded in statistics, proposing entropy-based uncertainty estimators for LLMs to detect a subset of hallucinations—confabulations—which are arbitrary and incorrect generations.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/f82f49c20c6acc69f884f05e3a9f1ceea91061ce",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes developing statistical, entropy-based uncertainty estimators for detecting hallucinations in large language model outputs.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 2128,
+          "doctype": "JournalArticle",
+          "doi": "10.1038/s41586-024-07421-0",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1038/s41586-024-07421-0",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.08346087527843213,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4399803256",
+            "semantic_scholar": "f82f49c20c6acc69f884f05e3a9f1ceea91061ce"
+          },
+          "source_ranks": {
+            "openalex": 6,
+            "semantic_scholar": 1
+          },
+          "title": "Detecting hallucinations in large language models using semantic entropy",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/f82f49c20c6acc69f884f05e3a9f1ceea91061ce",
+          "venue": "Nature",
+          "year": 2024
+        },
+        {
+          "abstract": "Large Language Models (LLMs) are increasingly employed for literature reviews, academic drafting, and scholarly writing. While their fluency accelerates knowledge synthesis, they frequently produce fabricated or erroneous references, known as citation hallucinations (CHs). Recent studies report hallucination rates ranging from 18% in GPT-4 to over 70% in other frontier models, with domain-specific rates as high as 88% in legal contexts. Benchmarks such as CiteME further highlight the gap between LLMs (4.2–18.5% accuracy) and human annotators (69.7%), while retrieval-augmented systems like CiteAgent demonstrate partial progress. This study examines methods for automatically detecting hallucinated citations. We present a benchmark of machine-generated references labelled with three fine-grained categories (valid, partially valid, and hallucinated), and propose a hybrid detection pipeline combining bibliographic retrieval, fuzzy similarity, and LLM-based verification. Preliminary experiments indicate improvements over exact matching baselines. We argue that scalable, real-time citation verification is a crucial step toward developing trustworthy LLM-based scholarly assistants and generating reproducible scientific knowledge, and outline directions for multilingual and domain-specific extensions.",
+          "authors": [
+            "Nipun Misra",
+            "Vikranth Udandarao"
+          ],
+          "canonical_id": "s2:710f3ea3e2dc09e5410bc27906333993bf82f416",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This study examines methods for automatically detecting hallucinated citations.",
+                "original_quote": "This study examines methods for automatically detecting hallucinated citations.",
+                "page": null,
+                "quote": "This study examines methods for automatically detecting hallucinated citations.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/710f3ea3e2dc09e5410bc27906333993bf82f416",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly states that the study examines methods for automatically detecting hallucinated citations in large language model outputs and proposes a hybrid detection pipeline.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "JournalArticle",
+          "doi": "10.1609/aaai.v40i48.42257",
+          "fulltext": {
+            "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/42257/46218",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06534597975769466,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7138917524",
+            "semantic_scholar": "710f3ea3e2dc09e5410bc27906333993bf82f416"
+          },
+          "source_ranks": {
+            "openalex": 2,
+            "semantic_scholar": 2
+          },
+          "title": "Detecting Citation Hallucinations in Large Language Model Outputs (Student Abstract)",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/710f3ea3e2dc09e5410bc27906333993bf82f416",
+          "venue": "AAAI Conference on Artificial Intelligence",
+          "year": 2026
+        },
+        {
+          "abstract": "Hallucinations in large language models (LLMs) refer to the phenomenon of LLMs producing responses that are coherent yet factually inaccurate. This issue undermines the effectiveness of LLMs in practical applications, necessitating research into detecting and mitigating hallucinations of LLMs. Previous studies have mainly concentrated on post-processing techniques for hallucination detection, which tend to be computationally intensive and limited in effectiveness due to their separation from the LLM’s inference process. To overcome these limitations, we introduce MIND, an unsupervised training framework that leverages the internal states of LLMs for real-time hallucination detection without requiring manual annotations. Additionally, we present HELM, a new benchmark for evaluating hallucination detection across multiple LLMs, featuring diverse LLM outputs and the internal states of LLMs during their inference process. Our experiments demonstrate that MIND outperforms existing state-of-the-art methods in hallucination detection.",
+          "authors": [
+            "Weihang Su",
+            "Changyue Wang",
+            "Qingyao Ai",
+            "Yiran Hu",
+            "Zhijing Wu",
+            "Yujia Zhou",
+            "Yiqun Liu"
+          ],
+          "canonical_id": "oa:W4402670272",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we introduce MIND, an unsupervised training framework that leverages the internal states of LLMs for real-time hallucination detection without requiring manual annotations.",
+                "original_quote": "we introduce MIND, an unsupervised training framework that leverages the internal states of LLMs for real-time hallucination detection without requiring manual annotations.",
+                "page": null,
+                "quote": "we introduce MIND, an unsupervised training framework that leverages the internal states of LLMs for real-time hallucination detection without requiring manual annotations.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4402670272",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a framework for real-time hallucination detection in large language models, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 294,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.findings-acl.854",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.findings-acl.854.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.059265235163850336,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4402670272"
+          },
+          "source_ranks": {
+            "openalex": 20
+          },
+          "title": "Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4402670272",
+          "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+          "year": 2024
+        },
+        {
+          "abstract": "Advancements in Large Language Models (LLMs) and their increasing use in medical question-answering necessitate rigorous evaluation of their reliability. A critical challenge lies in hallucination, where models generate plausible yet factually incorrect outputs. In the medical domain, this poses serious risks to patient safety and clinical decision-making. To address this, we introduce, the first benchmark specifically designed for medical hallucination detection. MedHallu comprises 10,000 high-quality question-answer pairs derived from PubMedQA, with hallucinated answers systematically generated through a controlled pipeline. Our experiments show that state-of-the-art LLMs, including GPT-4o, Llama-3.1, and the medically fine-tuned UltraMedical, struggle with this binary hallucination detection task, with the best model achieving an F1 score as low as 0.625 for detecting ”hard” category hallucinations. Using bidirectional entailment clustering, we show that harder-to-detect hallucinations are semantically closer to ground truth. Through experiments, we also show incorporating domain-specific knowledge and introducing a ”not sure” category as one of the answer categories improves the precision and F1 scores by up to 38% relative to baselines.",
+          "authors": [
+            "Shrey Pandit",
+            "Jiawei Xu",
+            "Junyuan Hong",
+            "Zhangyang Wang",
+            "Tianlong Chen",
+            "Kaidi Xu",
+            "Ying Ding"
+          ],
+          "canonical_id": "oa:W4416037066",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we introduce, the first benchmark specifically designed for medical hallucination detection.",
+                "original_quote": "we introduce, the first benchmark specifically designed for medical hallucination detection.",
+                "page": null,
+                "quote": "we introduce, the first benchmark specifically designed for medical hallucination detection.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4416037066",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a benchmark and experimental methods for detecting hallucinations in large language model outputs, specifically in the medical domain.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 130,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.143",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.emnlp-main.143.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.059124946381796065,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416037066"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4416037066",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2025
+        },
+        {
+          "abstract": "This paper presents a novel hallucination detection method based on the internal states and output probabilities of large language models (LLMs) to address the common issue of hallucinations in model-generated content. We designed a new detection framework that extracts internal features such as hidden layer states and word probabilities, and analyzes the output probability distribution to more accurately identify potential hallucinations. Experimental results show that our method outperforms traditional hallucination detection approaches across multiple evaluation metrics and performs well on our EpicQA dataset. This method offers a new perspective for hallucination detection and makes a significant contribution to improving the reliability of language models.",
+          "authors": [
+            "Chuang Li",
+            "Bingnan Xing",
+            "Dongdong Huo",
+            "Qihui Zhou",
+            "Zhen Xu",
+            "Yu Wang"
+          ],
+          "canonical_id": "oa:W4408352939",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This paper presents a novel hallucination detection method based on the internal states and output probabilities of large language models (LLMs) to address the common issue of hallucinations in model-generated content.",
+                "original_quote": "This paper presents a novel hallucination detection method based on the internal states and output probabilities of large language models (LLMs) to address the common issue of hallucinations in model-generated content.",
+                "page": null,
+                "quote": "This paper presents a novel hallucination detection method based on the internal states and output probabilities of large language models (LLMs) to address the common issue of hallucinations in model-generated content.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4408352939",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a novel hallucination detection method for large language models based on internal states and output probabilities, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 10,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1109/icassp49660.2025.10889328",
+          "fulltext": {
+            "oa_url": null,
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.05856074605492143,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4408352939"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "MixHD: A Method for Detecting Hallucinations Based on the Internal State and Output Probability of Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4408352939",
+          "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+          "year": 2025
+        },
+        {
+          "abstract": "Generative Large Language Models (LLMs) such as GPT-3 are capable of generating highly fluent responses to a wide variety of user prompts. However, LLMs are known to hallucinate facts and make non-factual statements which can undermine trust in their output. Existing fact-checking approaches either require access to the output probability distribution (which may not be available for systems such as ChatGPT) or external databases that are interfaced via separate, often complex, modules. In this work, we propose “SelfCheckGPT”, a simple sampling-based approach that can be used to fact-check the responses of black-box models in a zero-resource fashion, i.e. without an external database. SelfCheckGPT leverages the simple idea that if an LLM has knowledge of a given concept, sampled responses are likely to be similar and contain consistent facts. However, for hallucinated facts, stochastically sampled responses are likely to diverge and contradict one another. We investigate this approach by using GPT-3 to generate passages about individuals from the WikiBio dataset, and manually annotate the factuality of the generated passages. We demonstrate that SelfCheckGPT can: i) detect non-factual and factual sentences; and ii) rank passages in terms of factuality. We compare our approach to several baselines and show that our approach has considerably higher AUC-PR scores in sentence-level hallucination detection and higher correlation scores in passage-level factuality assessment compared to grey-box methods.",
+          "authors": [
+            "Potsawee Manakul",
+            "Adian Liusie",
+            "Mark Gales"
+          ],
+          "canonical_id": "oa:W4389520749",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We demonstrate that SelfCheckGPT can: i) detect non-factual and factual sentences; and ii) rank passages in terms of factuality.",
+                "original_quote": "We demonstrate that SelfCheckGPT can: i) detect non-factual and factual sentences; and ii) rank passages in terms of factuality.",
+                "page": null,
+                "quote": "We demonstrate that SelfCheckGPT can: i) detect non-factual and factual sentences; and ii) rank passages in terms of factuality.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4389520749",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes SelfCheckGPT as a sampling-based method for fact-checking and detecting non-factual or hallucinated content in responses generated by large language models.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 2722,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.557",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2023.emnlp-main.557.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05011306514585204,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4389520749"
+          },
+          "source_ranks": {
+            "openalex": 14
+          },
+          "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4389520749",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2023
+        },
+        {
+          "abstract": "Instruction tuned Large Vision Language Models (LVLMs) have significantly advanced in generalizing across a diverse set of multi-modal tasks, especially for Visual Question Answering (VQA). However, generating detailed responses that are visually grounded is still a challenging task for these models. We find that even the current state-of-the-art LVLMs (InstructBLIP) still contain a staggering 30 percent of the hallucinatory text in the form of non-existent objects, unfaithful descriptions, and inaccurate relationships. To address this, we introduce M-HalDetect, a Multimodal Hallucination Detection Dataset that can be used to train and benchmark models for hallucination detection and prevention. M-HalDetect consists of 16k fine-grained annotations on VQA examples, making it the first comprehensive multi-modal hallucination detection dataset for detailed image descriptions. Unlike previous work that only consider object hallucination, we additionally annotate both entity descriptions and relationships that are unfaithful. To demonstrate the potential of this dataset for hallucination prevention, we optimize InstructBLIP through our novel Fine-grained Direct Preference Optimization (FDPO). We also train fine-grained multi-modal reward models from InstructBLIP and evaluate their effectiveness with best-of-n rejection sampling (RS). We perform human evaluation on both FDPO and rejection sampling, and find that they reduce hallucination rates in InstructBLIP by 41% and 55% respectively. We also find that our reward model generalizes to other multi-modal models, reducing hallucinations in LLaVA and mPLUG-OWL by 15% and 57% respectively, and has strong correlation with human evaluated accuracy scores. The dataset is available at https://github.com/hendryx-scale/mhal-detect.",
+          "authors": [
+            "Anisha Gunjal",
+            "Jihan Yin",
+            "Erhan Bas"
+          ],
+          "canonical_id": "oa:W4393160204",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "M-HalDetect, a Multimodal Hallucination Detection Dataset that can be used to train and benchmark models for hallucination detection and prevention",
+                "original_quote": "M-HalDetect, a Multimodal Hallucination Detection Dataset that can be used to train and benchmark models for hallucination detection and prevention",
+                "page": null,
+                "quote": "M-HalDetect, a Multimodal Hallucination Detection Dataset that can be used to train and benchmark models for hallucination detection and prevention",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4393160204",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a multimodal hallucination detection dataset and models for detecting and preventing hallucinations in large vision-language model outputs, which is closely related to methods for detecting hallucinations in large language model outputs, though the paper is specifically multimodal rather than text-only.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 608,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1609/aaai.v38i16.29771",
+          "fulltext": {
+            "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29771/31328",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05844425819817541,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4393160204"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "Detecting and Preventing Hallucinations in Large Vision Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4393160204",
+          "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+          "year": 2024
+        },
+        {
+          "abstract": "Generation of plausible yet incorrect factual information, termed hallucination, is an unsolved issue in large language models. We study the ability of language models to deliberate on the responses they give in order to correct their mistakes. We develop the Chain-of-Verification (CoVe) method whereby the model first (i) drafts an initial response; then (ii) plans verification questions to fact-check its draft; (iii) answers those questions independently so the answers are not biased by other responses; and (iv) generates its final verified response. In experiments, we show CoVe decreases hallucinations across a variety of tasks, from list-based questions from Wikidata, closed book MultiSpanQA and longform text generation.",
+          "authors": [
+            "Shehzaad Dhuliawala",
+            "Mojtaba Komeili",
+            "Jing Xu",
+            "Roberta Răileanu",
+            "Xian Li",
+            "Aslı Çelikyılmaz",
+            "Jason Weston"
+          ],
+          "canonical_id": "oa:W4402670429",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "plans verification questions to fact-check its draft",
+                "original_quote": "plans verification questions to fact-check its draft",
+                "page": null,
+                "quote": "plans verification questions to fact-check its draft",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4402670429",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a method for fact-checking model drafts to identify and correct hallucinated content, which is relevant to methods for detecting hallucinations in large language model outputs.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 767,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.findings-acl.212",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.findings-acl.212.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04908464189045523,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4402670429"
+          },
+          "source_ranks": {
+            "openalex": 13
+          },
+          "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4402670429",
+          "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+          "year": 2024
+        },
+        {
+          "abstract": "Hallucination has been widely recognized to be a significant drawback for large language models (LLMs). There have been many works that attempt to reduce the extent of hallucination. These efforts have mostly been empirical so far, which cannot answer the fundamental question whether it can be completely eliminated. In this paper, we formalize the problem and show that it is impossible to eliminate hallucination in LLMs. Specifically, we define a formal world where hallucination is defined as inconsistencies between a computable LLM and a computable ground truth function. By employing results from learning theory, we show that LLMs cannot learn all the computable functions and will therefore inevitably hallucinate if used as general problem solvers. Since the formal world is a part of the real world which is much more complicated, hallucinations are also inevitable for real world LLMs. Furthermore, for real world LLMs constrained by provable time complexity, we describe the hallucination-prone tasks and empirically validate our claims. Finally, using the formal world framework, we discuss the possible mechanisms and efficacies of existing hallucination mitigators as well as the practical implications on the safe deployment of LLMs.",
+          "authors": [
+            "Xu, Ziwei",
+            "Jain, Sanjay",
+            "Mohan Kankanhalli"
+          ],
+          "canonical_id": "oa:W4391158659",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Finally, using the formal world framework, we discuss the possible mechanisms and efficacies of existing hallucination mitigators as well as the practical implications on the safe deployment of LLMs.",
+                "original_quote": "Finally, using the formal world framework, we discuss the possible mechanisms and efficacies of existing hallucination mitigators as well as the practical implications on the safe deployment of LLMs.",
+                "page": null,
+                "quote": "Finally, using the formal world framework, we discuss the possible mechanisms and efficacies of existing hallucination mitigators as well as the practical implications on the safe deployment of LLMs.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391158659",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract addresses hallucination in LLMs, its inevitability, and existing hallucination mitigators, but it does not state whether the paper presents or evaluates methods for detecting hallucinations in LLM outputs.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1297,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2401.11817",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2401.11817",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.049383950332230184,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391158659"
+          },
+          "source_ranks": {
+            "openalex": 11
+          },
+          "title": "Hallucination is Inevitable: An Innate Limitation of Large Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4391158659",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "The phenomenon of knowledge hallucinations has raised substantial concerns about the security and reliability of deployed large language models (LLMs). Current methods for detecting hallucinations primarily depend on manually designed individual metrics, such as prediction uncertainty and consistency, and fall short in effectively calibrating model predictions, thus constraining their detection accuracy and applicability in practical applications. In response, we propose an advanced framework, termed HaDeMiF, for detecting and mitigating hallucinations in LLMs. Specifically, hallucinations within the output and semantic spaces of LLMs are comprehensively captured through two compact networks—a novel, interpretable tree model known as the Deep Dynamic Decision Tree (D3T) and a Multilayer Perceptron (MLP)—which take as input a set of prediction characteristics and the hidden states of tokens, respectively. The predictions of LLMs are subsequently calibrated using the outputs from the D3T and MLP networks, aiming to mitigate hallucinations and enhance model calibration. HaDeMiF can be applied during both the inference and fine-tuning phases of LLMs, introducing less than 2% of the parameters relative to the LLMs through the training of two small-scale networks. Extensive experiments conclusively demonstrate the effectiveness of our framework in hallucination detection and model calibration across text generation tasks with responses of varying lengths.",
+          "authors": [
+            "Xiao-Ling Zhou",
+            "Mingjie Zhang",
+            "Zhemg Lee",
+            "Wei Ye",
+            "Shi-Kun Zhang"
+          ],
+          "canonical_id": "s2:f7a47a7de7289d6fd69e3bf226f7cdaffa670a3f",
+          "certificates": [],
+          "citation_count": 19,
+          "doctype": "JournalArticle",
+          "doi": null,
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/c98987c5ec4f30920d7190dc699e3daf-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06156768185176702,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7236550390",
+            "semantic_scholar": "f7a47a7de7289d6fd69e3bf226f7cdaffa670a3f"
+          },
+          "source_ranks": {
+            "openalex": 17,
+            "semantic_scholar": 9
+          },
+          "title": "HaDeMiF: Hallucination Detection and Mitigation in Large Language Models",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/f7a47a7de7289d6fd69e3bf226f7cdaffa670a3f",
+          "venue": "International Conference on Learning Representations",
+          "year": 2025
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Methods for detecting hallucinations in large language model outputs",
+        "topical_intent": "Methods for detecting hallucinations in large language model outputs"
+      },
+      "replay_url": "/v1/replay/run_20261127T003035Z_c749dbb1",
+      "run_id": "run_20261127T003035Z_c749dbb1",
+      "variant": "baseline_abs",
+      "warnings": [
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (1 paper(s) unverified (oa:W4410035496: verifier unavailable: missing_response_text; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-simple-01",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T003035Z_c749dbb1",
+  "saved_at": "2026-11-27T00:30:35.847597+00:00",
+  "sha256": "7b3e2e3bc6cc620e09cb62bf2de6f0cef405a0d60588c412552e8d0d23097ac1"
+}

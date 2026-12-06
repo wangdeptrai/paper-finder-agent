@@ -1,0 +1,341 @@
+{
+  "scope": "development queries only",
+  "model": "qwen3.5:4b",
+  "prompt_sha256_note": "see prompts/query_plan_v1.txt",
+  "regex": {
+    "metadata": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    },
+    "positive": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 10
+    },
+    "exclusion": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 1
+    }
+  },
+  "llm": {
+    "metadata": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1
+    },
+    "positive": {
+      "tp": 10,
+      "fp": 2,
+      "fn": 0
+    },
+    "exclusion": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "rows": [
+    {
+      "query_id": "dev-simple-01",
+      "query": "Recent methods for evaluating retrieval-augmented generation systems",
+      "gold": [
+        "positive"
+      ],
+      "gold_constraints": [
+        "evaluates retrieval-augmented generation systems"
+      ],
+      "regex": [],
+      "llm": [
+        "positive"
+      ],
+      "llm_constraints": [
+        "about(evaluating retrieval-augmented generation systems)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 38,
+      "seconds": 4.1
+    },
+    {
+      "query_id": "dev-simple-02",
+      "query": "Graph neural networks for ranking scientific papers",
+      "gold": [
+        "positive"
+      ],
+      "gold_constraints": [
+        "applies graph neural networks to scientific paper ranking"
+      ],
+      "regex": [],
+      "llm": [
+        "positive"
+      ],
+      "llm_constraints": [
+        "about(ranking scientific papers)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 33,
+      "seconds": 0.7
+    },
+    {
+      "query_id": "dev-nav-01",
+      "query": "PaperScout process-aware sequence-level policy optimization for academic paper search",
+      "gold": [
+        "positive"
+      ],
+      "gold_constraints": [
+        "is the PaperScout academic paper search work"
+      ],
+      "regex": [],
+      "llm": [
+        "positive"
+      ],
+      "llm_constraints": [
+        "about(process-aware sequence-level policy optimization)",
+        "about(academic paper search)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 41,
+      "seconds": 0.9
+    },
+    {
+      "query_id": "dev-nav-02",
+      "query": "HALT verification-aware stopping for retrieval-augmented search agents",
+      "gold": [
+        "positive"
+      ],
+      "gold_constraints": [
+        "is the HALT verification-aware stopping work"
+      ],
+      "regex": [],
+      "llm": [
+        "positive"
+      ],
+      "llm_constraints": [
+        "about(verification-aware stopping)",
+        "about(retrieval-augmented search agents)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 43,
+      "seconds": 0.9
+    },
+    {
+      "query_id": "dev-meta-01",
+      "query": "Open-access survey papers on academic search published since 2022",
+      "gold": [
+        "metadata"
+      ],
+      "gold_constraints": [
+        "published in 2022 or later",
+        "has an open-access location"
+      ],
+      "regex": [
+        "metadata"
+      ],
+      "llm": [
+        "metadata",
+        "positive"
+      ],
+      "llm_constraints": [
+        "year >= 2022",
+        "about(open-access)",
+        "about(survey)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 39,
+      "seconds": 0.9
+    },
+    {
+      "query_id": "dev-meta-02",
+      "query": "ACL papers on multi-condition information retrieval published since 2025",
+      "gold": [
+        "metadata"
+      ],
+      "gold_constraints": [
+        "published in 2025 or later",
+        "published in an ACL venue"
+      ],
+      "regex": [
+        "metadata"
+      ],
+      "llm": [
+        "metadata",
+        "positive"
+      ],
+      "llm_constraints": [
+        "year >= 2025",
+        "venue == ACL",
+        "about(multi-condition information retrieval)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 39,
+      "seconds": 0.8
+    },
+    {
+      "query_id": "dev-comp-01",
+      "query": "Papers since 2022 on paper recommendation using heterogeneous graphs and text",
+      "gold": [
+        "metadata",
+        "positive"
+      ],
+      "gold_constraints": [
+        "published in 2022 or later",
+        "uses heterogeneous graphs and text for paper recommendation"
+      ],
+      "regex": [
+        "metadata"
+      ],
+      "llm": [
+        "metadata",
+        "positive"
+      ],
+      "llm_constraints": [
+        "year >= 2022",
+        "about(paper recommendation)",
+        "about(heterogeneous graphs)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 44,
+      "seconds": 0.9
+    },
+    {
+      "query_id": "dev-comp-02",
+      "query": "Open-access methods combining dense retrieval and citation expansion without web search",
+      "gold": [
+        "exclusion",
+        "metadata",
+        "positive"
+      ],
+      "gold_constraints": [
+        "has an open-access location",
+        "combines dense retrieval with citation expansion",
+        "does not use general web search"
+      ],
+      "regex": [
+        "exclusion"
+      ],
+      "llm": [
+        "exclusion",
+        "positive"
+      ],
+      "llm_constraints": [
+        "NOT uses(web search)",
+        "about(dense retrieval)",
+        "about(citation expansion)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 38,
+      "seconds": 0.8
+    },
+    {
+      "query_id": "dev-negative-01",
+      "query": "Papers since 2022 on graph neural networks for ranking scientific papers excluding citation-network edges",
+      "gold": [
+        "exclusion",
+        "metadata",
+        "positive"
+      ],
+      "gold_constraints": [
+        "published in 2022 or later",
+        "applies GNNs to scientific paper ranking",
+        "does not use citation-network edges"
+      ],
+      "regex": [
+        "exclusion",
+        "metadata"
+      ],
+      "llm": [
+        "exclusion",
+        "metadata",
+        "positive"
+      ],
+      "llm_constraints": [
+        "year >= 2022",
+        "NOT uses(citation-network edges)",
+        "about(graph neural networks)",
+        "about(ranking scientific papers)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 45,
+      "seconds": 0.9
+    },
+    {
+      "query_id": "dev-negative-02",
+      "query": "RAG methods for scientific search that do not use citation graphs",
+      "gold": [
+        "exclusion",
+        "positive"
+      ],
+      "gold_constraints": [
+        "uses RAG for scientific search",
+        "does not use citation graphs"
+      ],
+      "regex": [
+        "exclusion"
+      ],
+      "llm": [
+        "exclusion",
+        "positive"
+      ],
+      "llm_constraints": [
+        "NOT uses(citation graphs)",
+        "about(RAG methods)",
+        "about(scientific search)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 39,
+      "seconds": 0.9
+    },
+    {
+      "query_id": "dev-negative-03",
+      "query": "Academic paper search agents not trained with reinforcement learning",
+      "gold": [
+        "exclusion",
+        "positive"
+      ],
+      "gold_constraints": [
+        "is an agent for academic paper search",
+        "is not trained with reinforcement learning"
+      ],
+      "regex": [],
+      "llm": [
+        "exclusion",
+        "positive"
+      ],
+      "llm_constraints": [
+        "NOT uses(reinforcement learning)",
+        "about(Academic paper search agents)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 38,
+      "seconds": 0.8
+    },
+    {
+      "query_id": "dev-emerging-01",
+      "query": "Fine-grained full-text scholarly search with hierarchical indexing published since 2025",
+      "gold": [
+        "metadata",
+        "positive"
+      ],
+      "gold_constraints": [
+        "published in 2025 or later",
+        "uses hierarchical indexing for fine-grained full-text scholarly search"
+      ],
+      "regex": [
+        "metadata"
+      ],
+      "llm": [
+        "metadata",
+        "positive"
+      ],
+      "llm_constraints": [
+        "year >= 2025",
+        "about(fine-grained)",
+        "about(full-text)"
+      ],
+      "parse_status": "llm",
+      "eval_tokens": 41,
+      "seconds": 0.9
+    }
+  ]
+}

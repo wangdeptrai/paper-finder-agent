@@ -1,0 +1,85 @@
+{
+  "test-nav-01": [
+    {
+      "title": "PaSa: An LLM Agent for Comprehensive Academic Paper Search",
+      "year": 2025,
+      "source": "https://aclanthology.org/2025.acl-long.572/",
+      "verification": "stage1_audit_recorded"
+    }
+  ],
+  "test-nav-02": [
+    {
+      "title": "Table-as-Search (Findings ACL 2026)",
+      "year": 2026,
+      "source": "https://aclanthology.org/2026.findings-acl.743/",
+      "verification": "stage1_audit_recorded"
+    }
+  ],
+  "test-nav-03": [
+    {
+      "title": "FIRE (Findings NAACL 2025)",
+      "year": 2025,
+      "source": "https://aclanthology.org/2025.findings-naacl.158/",
+      "verification": "stage1_audit_recorded"
+    }
+  ],
+  "test-neg-01": [
+    {
+      "title": "PaSa: An LLM Agent for Comprehensive Academic Paper Search",
+      "year": 2025,
+      "source": "https://aclanthology.org/2025.acl-long.572/",
+      "verification": "stage1_audit_recorded",
+      "note": "expected to satisfy the exclusion (RL-trained crawler: check exclusion polarity during labeling)"
+    },
+    {
+      "title": "PaperScout (Findings EMNLP 2026)",
+      "year": 2026,
+      "source": "https://aclanthology.org/2026.findings-emnlp.1743/",
+      "verification": "stage1_audit_recorded"
+    },
+    {
+      "title": "PaperRegister (ACL 2026)",
+      "year": 2026,
+      "source": "https://aclanthology.org/2026.acl-long.798/",
+      "verification": "stage1_audit_recorded"
+    }
+  ],
+  "test-comp-02": [
+    {
+      "title": "PaSa: An LLM Agent for Comprehensive Academic Paper Search",
+      "year": 2025,
+      "source": "https://aclanthology.org/2025.acl-long.572/",
+      "verification": "stage1_audit_recorded",
+      "note": "agent system paper: verify it is not a survey/position paper"
+    }
+  ],
+  "test-neg-03": [
+    {
+      "title": "Large Language Monkeys: Scaling Inference Compute with Repeated Sampling",
+      "year": 2024,
+      "source": "arXiv:2407.21787 (as recalled; NOT live-verified)",
+      "verification": "model_knowledge_high_confidence"
+    },
+    {
+      "title": "Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Model Parameters",
+      "year": 2024,
+      "source": "arXiv (Snell et al., as recalled; NOT live-verified)",
+      "verification": "model_knowledge_high_confidence"
+    },
+    {
+      "title": "Let's Verify Step by Step",
+      "year": 2023,
+      "source": "arXiv:2305.20050 (as recalled; NOT live-verified)",
+      "verification": "model_knowledge_high_confidence"
+    }
+  ],
+  "test-emerging-01": [
+    {
+      "title": "An autonomous laboratory for the accelerated synthesis of novel materials (A-Lab)",
+      "year": 2023,
+      "source": "Nature (Szymanski et al., as recalled; NOT live-verified)",
+      "verification": "model_knowledge_high_confidence",
+      "note": "2023: outside the year >= 2024 constraint; useful as a topical anchor only"
+    }
+  ]
+}

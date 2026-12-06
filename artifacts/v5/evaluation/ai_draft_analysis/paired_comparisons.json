@@ -1,0 +1,118 @@
+{
+  "treatment": "agent_refine",
+  "note": "exploratory (at most 8 queries); positive difference = refine is higher",
+  "comparisons": [
+    {
+      "metric": "FalseAccept@5",
+      "control": "agent_baseline_abs",
+      "n": 8,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        0,
+        8,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "FalseAccept@5",
+      "control": "agent_generic_fulltext",
+      "n": 8,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        0,
+        8,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "ViolationRecall",
+      "control": "agent_baseline_abs",
+      "n": 0
+    },
+    {
+      "metric": "ViolationRecall",
+      "control": "agent_generic_fulltext",
+      "n": 0
+    },
+    {
+      "metric": "UsefulVerified@5",
+      "control": "agent_baseline_abs",
+      "n": 8,
+      "mean_difference": 0.025,
+      "win_tie_loss": [
+        2,
+        5,
+        1
+      ],
+      "bootstrap_95": [
+        -0.05,
+        0.1
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "UsefulVerified@5",
+      "control": "agent_generic_fulltext",
+      "n": 8,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        2,
+        4,
+        2
+      ],
+      "bootstrap_95": [
+        -0.1,
+        0.1
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "nDCG@10",
+      "control": "agent_baseline_abs",
+      "n": 8,
+      "mean_difference": -0.0094,
+      "win_tie_loss": [
+        2,
+        3,
+        3
+      ],
+      "bootstrap_95": [
+        -0.0733,
+        0.0514
+      ],
+      "exact_p": 0.625,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "nDCG@10",
+      "control": "agent_generic_fulltext",
+      "n": 8,
+      "mean_difference": -0.0492,
+      "win_tie_loss": [
+        2,
+        2,
+        4
+      ],
+      "bootstrap_95": [
+        -0.1124,
+        0.0068
+      ],
+      "exact_p": 0.2188,
+      "holm_p": 1.0
+    }
+  ]
+}

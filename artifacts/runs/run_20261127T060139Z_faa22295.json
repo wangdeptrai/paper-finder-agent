@@ -1,0 +1,624 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 17012,
+      "fulltexts_opened": 2,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 12,
+      "passages_judged": 12
+    },
+    "query_id": "test-comp-03",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W7131621125"
+          ],
+          "eval_tokens": 1312,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4409235791"
+          ],
+          "eval_tokens": 920,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 17012,
+        "fulltexts_opened": 2,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 12,
+        "passages_judged": 12
+      },
+      "papers": [
+        {
+          "abstract": "Extracting clinical information from medical transcripts in low-resource languages remains a significant challenge in healthcare natural language processing (NLP). This study evaluates a two-step pipeline combining Aya-expanse-8B as a Persian-to-English translation model with five open-source small language models (SLMs) -- Qwen2.5-7B-Instruct, Llama-3.1-8B-Instruct, Llama-3.2-3B-Instruct, Qwen2.5-1.5B-Instruct, and Gemma-3-1B-it -- for binary extraction of 13 clinical features from 1,221 anonymized Persian transcripts collected at a cancer palliative care call center. Using a few-shot prompting strategy without fine-tuning, models were assessed on macro-averaged F1-score, Matthews Correlation Coefficient (MCC), sensitivity, and specificity to account for class imbalance. Qwen2.5-7B-Instruct achieved the highest overall performance (median macro-F1: 0.899; MCC: 0.797), while Gemma-3-1B-it showed the weakest results. Larger models (7B--8B parameters) consistently outperformed smaller counterparts in sensitivity and MCC. A bilingual analysis of Aya-expanse-8B revealed that translating Persian transcripts to English improved sensitivity, reduced missing outputs, and boosted metrics robust to class imbalance, though at the cost of slightly lower specificity and precision. Feature-level results showed reliable extraction of physiological symptoms across most models, whereas psychological complaints, administrative requests, and complex somatic features remained challenging. These findings establish a practical, privacy-preserving blueprint for deploying open-source SLMs in multilingual clinical NLP settings with limited infrastructure and annotation resources, and highlight the importance of jointly optimizing model scale and input language strategy for sensitive healthcare applications.",
+          "authors": [
+            "Mohammadreza Ghaffarzadeh-Esfahani",
+            "Nahid Yousefian",
+            "Ebrahim HeidariFarsani",
+            "Ali Akbar Omidvarian",
+            "Sepehr Ghahraei",
+            "Atena Farangi",
+            "Amir Bahador Boroumand"
+          ],
+          "canonical_id": "oa:W7131621125",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "Studies fine-tuning small language models for medical information extraction, excluding methods that rely on GPT-4 to generate outputs",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "eb92370934dfa49855b47d9e52d236fe8217fe2b4de69996670baf494a7b5082",
+              "rationale": "The supplied passages describe few-shot prompting with multiple open-source small language models and five models with varying parameters, but they do not state or entail that GPT-4 is used to generate outputs. No disqualifying evidence is present in the supplied passages.",
+              "state": "no_violation_found"
+            }
+          ],
+          "citation_count": 2,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2602.21374",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2602.21374",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07740329162351299,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7131621125",
+            "semantic_scholar": "ad460826502c4acbefa91838917b80630c275a2f"
+          },
+          "source_ranks": {
+            "openalex": 6,
+            "semantic_scholar": 1
+          },
+          "title": "Small Language Models for Privacy-Preserving Clinical Information Extraction in Low-Resource Languages",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W7131621125",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "OBJECTIVES: Large language models (LLMs) have shown potential in biomedical applications, leading to efforts to fine-tune them on domain-specific data. However, the effectiveness of this approach remains unclear. This study aims to critically evaluate the performance of biomedically fine-tuned LLMs against their general-purpose counterparts across a range of clinical tasks. MATERIALS AND METHODS: We evaluated the performance of biomedically fine-tuned LLMs against their general-purpose counterparts on clinical case challenges from NEJM and JAMA, and on multiple clinical tasks, such as information extraction, document summarization and clinical coding. We used a diverse set of benchmarks specifically chosen to be outside the likely fine-tuning datasets of biomedical models, ensuring a fair assessment of generalization capabilities. RESULTS: Biomedical LLMs generally underperformed compared to general-purpose models, especially on tasks not focused on probing medical knowledge. While on the case challenges, larger biomedical and general-purpose models showed similar performance (eg, OpenBioLLM-70B: 66.4% vs Llama-3-70B-Instruct: 65% on JAMA), smaller biomedical models showed more pronounced underperformance (OpenBioLLM-8B: 30% vs Llama-3-8B-Instruct: 64.3% on NEJM). Similar trends appeared across CLUE benchmarks, with general-purpose models often achieving higher scores in text generation, question answering, and coding. Notably, biomedical LLMs also showed a higher tendency to hallucinate. DISCUSSION: Our findings challenge the assumption that biomedical fine-tuning inherently improves LLM performance, as general-purpose models consistently performed better on unseen medical tasks. Retrieval-augmented generation may offer a more effective strategy for clinical adaptation. CONCLUSION: Fine-tuning LLMs on biomedical data may not yield the anticipated benefits. Alternative approaches, such as retrieval augmentation, should be further explored for effective and reliable clinical integration of LLMs.",
+          "authors": [
+            "Felix J. Dorfner",
+            "Amin Dada",
+            "Felix Busch",
+            "Marcus R. Makowski",
+            "Tianyu Han",
+            "Daniel Truhn",
+            "Jens Kleesiek",
+            "Madhumita Sushil",
+            "Lisa C. Adams",
+            "Keno K. Bressem"
+          ],
+          "canonical_id": "oa:W4409235791",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "Studies fine-tuning small language models for medical information extraction, excluding methods that rely on GPT-4 to generate outputs",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "59a959265fac8b6d139e4f38ed5052c868bc1ffd1bccc91d69b85ea14feaa984",
+              "rationale": "The supplied passages describe evaluation of open-source biomedical and general-purpose language models using Hugging Face, vLLM, and Text Generation Inference, but do not state or entail that the paper uses methods relying on GPT-4 to generate outputs.",
+              "state": "no_violation_found"
+            }
+          ],
+          "citation_count": 111,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1093/jamia/ocaf045",
+          "fulltext": {
+            "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12089759/pdf/ocaf045.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07373138861444231,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4409235791",
+            "semantic_scholar": "e98375eee0ec06bd2db1e05890a5ade7c9c4f2e6"
+          },
+          "source_ranks": {
+            "openalex": 4,
+            "semantic_scholar": 13
+          },
+          "title": "Evaluating the effectiveness of biomedical fine-tuning for large language models on clinical tasks",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4409235791",
+          "venue": "Journal of the American Medical Informatics Association",
+          "year": 2025
+        },
+        {
+          "abstract": "The fluency and creativity of large pre-trained language models (LLMs) have led to their widespread use, sometimes even as a replacement for traditional search engines. Yet language models are prone to making convincing but factually inaccurate claims, often referred to as 'hallucinations.' These errors can inadvertently spread misinformation or harmfully perpetuate misconceptions. Further, manual fact-checking of model responses is a time-consuming process, making human factuality labels expensive to acquire. In this work, we fine-tune language models to be more factual, without human labeling and targeting more open-ended generation settings than past work. We leverage two key recent innovations in NLP to do so. First, several recent works have proposed methods for judging the factuality of open-ended text by measuring consistency with an external knowledge base or simply a large model's confidence scores. Second, the direct preference optimization algorithm enables straightforward fine-tuning of language models on objectives other than supervised imitation, using a preference ranking over possible model responses. We show that learning from automatically generated factuality preference rankings, generated either through existing retrieval systems or our novel retrieval-free approach, significantly improves the factuality (percent of generated claims that are correct) of Llama-2 on held-out topics compared with RLHF or decoding strategies targeted at factuality. At 7B scale, compared to Llama-2-chat, we observe 58% and 40% reduction in factual error rate when generating biographies and answering medical questions, respectively.",
+          "authors": [
+            "Katherine Tian",
+            "Eric Mitchell",
+            "Huaxiu Yao",
+            "Christopher D. Manning",
+            "Chelsea Finn"
+          ],
+          "canonical_id": "oa:W4388717471",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "large model's confidence scores",
+                "original_quote": "large model's confidence scores",
+                "page": null,
+                "quote": "large model's confidence scores",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4388717471",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes fine-tuning language models using factuality preference rankings and mentions a large model's confidence scores, but it does not specify whether GPT-4 is used to generate outputs. The absence of an explicit GPT-4 mention is insufficient to determine whether the exclusion is violated.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 315,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2311.08401",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c361ae924c23cafca6033610d25dbc65-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05495870347606103,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4388717471"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Fine-tuning Language Models for Factuality",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4388717471",
+          "venue": "International Conference on Learning Representations",
+          "year": 2024
+        },
+        {
+          "abstract": "Extracting structured knowledge from scientific text remains a challenging task for machine learning models. Here, we present a simple approach to joint named entity recognition and relation extraction and demonstrate how pretrained large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records of complex scientific knowledge. We test three representative tasks in materials chemistry: linking dopants and host materials, cataloging metal-organic frameworks, and general composition/phase/morphology/application information extraction. Records are extracted from single sentences or entire paragraphs, and the output can be returned as simple English sentences or a more structured format such as a list of JSON objects. This approach represents a simple, accessible, and highly flexible route to obtaining large databases of structured specialized scientific knowledge extracted from research papers.",
+          "authors": [
+            "John M. Dagdelen",
+            "Alexander Dunn",
+            "Sang‐Hoon Lee",
+            "Nicholas Walker",
+            "Andrew Rosen",
+            "Gerbrand Ceder",
+            "Kristin Aslaug Persson",
+            "Anubhav Jain"
+          ],
+          "canonical_id": "oa:W4391836235",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "pretrained large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records of complex scientific knowledge",
+                "original_quote": "pretrained large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records of complex scientific knowledge",
+                "page": null,
+                "quote": "pretrained large language models (GPT-3, Llama-2) can be fine-tuned to extract useful records of complex scientific knowledge",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391836235",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes fine-tuning GPT-3 and Llama-2 for information extraction, rather than relying on GPT-4 to generate outputs.",
+              "state": "no_violation_found"
+            }
+          ],
+          "citation_count": 1435,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1038/s41467-024-45563-x",
+          "fulltext": {
+            "oa_url": "https://www.nature.com/articles/s41467-024-45563-x.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0525228774161977,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391836235"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "Structured information extraction from scientific text with large language models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4391836235",
+          "venue": "Nature Communications",
+          "year": 2024
+        },
+        {
+          "abstract": "Large neural language models have transformed modern natural language processing (NLP) applications. However, fine-tuning such models for specific tasks remains challenging as model size increases, especially with small labeled datasets, which are common in biomedical NLP. We conduct a systematic study on fine-tuning stability in biomedical NLP. We show that fine-tuning performance may be sensitive to pretraining settings and conduct an exploration of techniques for addressing fine-tuning instability. We show that these techniques can substantially improve fine-tuning performance for low-resource biomedical NLP applications. Specifically, freezing lower layers is helpful for standard BERT- B A S E models, while layerwise decay is more effective for BERT- L A R G E and ELECTRA models. For low-resource text similarity tasks, such as BIOSSES, reinitializing the top layers is the optimal strategy. Overall, domain-specific vocabulary and pretraining facilitate robust models for fine-tuning. Based on these findings, we establish a new state of the art on a wide range of biomedical NLP applications.",
+          "authors": [
+            "Robert Tinn",
+            "Hao Cheng",
+            "裕二 池谷",
+            "Naoto Usuyama",
+            "Xiaodong Liu",
+            "Tristan Naumann",
+            "Jianfeng Gao",
+            "Hoifung Poon"
+          ],
+          "canonical_id": "oa:W4365511667",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We conduct a systematic study on fine-tuning stability in biomedical NLP.",
+                "original_quote": "We conduct a systematic study on fine-tuning stability in biomedical NLP.",
+                "page": null,
+                "quote": "We conduct a systematic study on fine-tuning stability in biomedical NLP.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4365511667",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes fine-tuning large neural language models for biomedical NLP and does not state whether the methods rely on GPT-4 to generate outputs. Absence of a GPT-4 mention is insufficient to determine exclusion satisfaction.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 260,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1016/j.patter.2023.100729",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1016/j.patter.2023.100729",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04988799945410706,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4365511667"
+          },
+          "source_ranks": {
+            "openalex": 14
+          },
+          "title": "Fine-tuning large neural language models for biomedical natural language processing",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4365511667",
+          "venue": "Patterns",
+          "year": 2023
+        },
+        {
+          "abstract": "Large language models (LLMs) have shown great capabilities in various tasks but also exhibited memorization of training data, raising tremendous privacy and copyright concerns. While prior works have studied memorization during pre-training, the exploration of memorization during fine-tuning is rather limited. Compared to pre-training, fine-tuning typically involves more sensitive data and diverse objectives, thus may bring distinct privacy risks and unique memorization behaviors. In this work, we conduct the first comprehensive analysis to explore language models’ (LMs) memorization during fine-tuning across tasks. Our studies with open-sourced and our own fine-tuned LMs across various tasks indicate that memorization presents a strong disparity among different fine-tuning tasks. We provide an intuitive explanation of this task disparity via sparse coding theory and unveil a strong correlation between memorization and attention score distribution.",
+          "authors": [
+            "Shenglai Zeng",
+            "Yaxin Li",
+            "Jie Ren",
+            "Yiding Liu",
+            "Xu Han",
+            "Peng He",
+            "Yue Xing",
+            "Shuaiqiang Wang",
+            "Jiliang Tang",
+            "Dawei Yin"
+          ],
+          "canonical_id": "oa:W4402671911",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our studies with open-sourced and our own fine-tuned LMs across various tasks indicate that memorization presents a strong disparity among different fine-tuning tasks.",
+                "original_quote": "Our studies with open-sourced and our own fine-tuned LMs across various tasks indicate that memorization presents a strong disparity among different fine-tuning tasks.",
+                "page": null,
+                "quote": "Our studies with open-sourced and our own fine-tuned LMs across various tasks indicate that memorization presents a strong disparity among different fine-tuning tasks.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4402671911",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses fine-tuned language models and memorization but does not specify whether the methods rely on GPT-4 to generate outputs. Absence of an explicit mention is insufficient to determine exclusion satisfaction.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 72,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.acl-long.216",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.18653/v1/2024.acl-long.216",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04745540145920086,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4402671911"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Exploring Memorization in Fine-tuned Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4402671911",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "year": 2024
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Peng Cheng",
+            "Xi Yang",
+            "Kaleb E Smith",
+            "Zehao Yu",
+            "Aokun Chen",
+            "Jiang Bian",
+            "Yonghui Wu"
+          ],
+          "canonical_id": "oa:W4393187333",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": null,
+                "original_quote": null,
+                "page": null,
+                "quote": "",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4393187333",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is null, so the abstract cannot be read to determine whether the paper uses methods that rely on GPT-4 to generate outputs. Absence of a GPT-4 mention in the title is not sufficient to infer that the exclusion is satisfied.",
+              "state": "unreadable"
+            }
+          ],
+          "citation_count": 113,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1016/j.jbi.2024.104630",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1016/j.jbi.2024.104630",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.046821975845915666,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4393187333"
+          },
+          "source_ranks": {
+            "openalex": 17
+          },
+          "title": "Model tuning or prompt Tuning? a study of large language models for clinical concept and relation extraction",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4393187333",
+          "venue": "Journal of Biomedical Informatics",
+          "year": 2024
+        },
+        {
+          "abstract": "Large language models (LLMs) are a type of artificial intelligence, which operate by predicting and assembling sequences of words that are statistically likely to follow from a given text input. With this basic ability, LLMs are able to answer complex questions and follow extremely complex instructions. Products created using LLMs such as ChatGPT by OpenAI and Claude by Anthropic have created a huge amount of traction and user engagements and revolutionized the way we interact with technology, bringing a new dimension to human-computer interaction. Fine-tuning is a process in which a pretrained model, such as an LLM, is further trained on a custom data set to adapt it for specialized tasks or domains. In this review, we outline some of the major methodologic approaches and techniques that can be used to fine-tune LLMs for specialized use cases and enumerate the general steps required for carrying out LLM fine-tuning. We then illustrate a few of these methodologic approaches by describing several specific use cases of fine-tuning LLMs across medical subspecialties. Finally, we close with a consideration of some of the benefits and limitations associated with fine-tuning LLMs for specialized use cases, with an emphasis on specific concerns in the field of medicine.",
+          "authors": [
+            "DM Anisuzzaman",
+            "Jeffrey G. Malins",
+            "Paul A. Friedman",
+            "Zachi Itzhak Attia"
+          ],
+          "canonical_id": "oa:W4404869895",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Products created using LLMs such as ChatGPT by OpenAI and Claude by Anthropic have created a huge amount of traction and user engagements and revolutionized the way we interact with technology, bringing a new dimension to human-computer interaction.",
+                "original_quote": "Products created using LLMs such as ChatGPT by OpenAI and Claude by Anthropic have created a huge amount of traction and user engagements and revolutionized the way we interact with technology, bringing a new dimension to human-computer interaction.",
+                "page": null,
+                "quote": "Products created using LLMs such as ChatGPT by OpenAI and Claude by Anthropic have created a huge amount of traction and user engagements and revolutionized the way we interact with technology, bringing a new dimension to human-computer interaction.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4404869895",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses fine-tuning large language models for specialized medical use cases and mentions ChatGPT and Claude as examples of LLM products, but it does not specify whether the paper's methods rely on GPT-4 to generate outputs. Absence of the term GPT-4 is insufficient to determine whether the exclusion is violated.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 278,
+          "doctype": "review",
+          "doi": "https://doi.org/10.1016/j.mcpdig.2024.11.005",
+          "fulltext": {
+            "oa_url": "https://www.mcpdigitalhealth.org/article/S2949-7612(24)00114-7/pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04312735073542996,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404869895"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "Fine-Tuning Large Language Models for Specialized Use Cases",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4404869895",
+          "venue": "Mayo Clinic Proceedings Digital Health",
+          "year": 2024
+        },
+        {
+          "abstract": "To address the issues of high missed detection rate for small targets and severe multi-category confusion in existing medical waste classification models under open scenarios, this study proposes an improved GroundingDINO model incorporating visual-language joint modeling. The model constructs a cross-modal contrastive learning framework to enhance effective feature extraction and precise positional information while suppressing irrelevant interference. It implements lightweight optimization through Low-Rank Adaptation (LoRA) technology, achieving high accuracy with reduced computational resource consumption. The introduction of Enhanced IoU (EIoU) loss function further improves bounding box localization accuracy and enhances model robustness in complex medical waste classification tasks. Experimental results demonstrate superior performance in constructing a medical waste image dataset covering 5 major categories and 20 subclasses based on the national medical waste management regulations. Compared with baseline model GroundingDINO and Alibaba Cloud’s Qwen2.5-vl-72B visual understanding model, the fine-tuned GroundingDINO-MW based on GroundingDINO comprehensively outperforms these detection models in precision, recall, mAP, and F1 scores. This also fully validates that it can be better used in open-scenario medical waste classification and recognition compared to original models.",
+          "authors": [
+            "奥 刘"
+          ],
+          "canonical_id": "oa:W4410373790",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "article",
+          "doi": "https://doi.org/10.12677/airr.2025.143053",
+          "fulltext": {
+            "oa_url": "https://pdf.hanspub.org/airr_2610601.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05549975790274608,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4410373790"
+          },
+          "source_ranks": {
+            "openalex": 19
+          },
+          "title": "Medical Waste Detection Model Based on Vision-Language Joint Modeling and LoRA Fine-Tuning",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4410373790",
+          "venue": "Artificial Intelligence and Robotics Research",
+          "year": 2025
+        },
+        {
+          "abstract": "OBJECTIVE: Most existing fine-tuned biomedical large language models (LLMs) focus on enhancing performance in monolingual biomedical question answering and conversation tasks. To investigate the effectiveness of the fine-tuned LLMs on diverse biomedical natural language processing (NLP) tasks in different languages, we present Taiyi, a bilingual fine-tuned LLM for diverse biomedical NLP tasks. MATERIALS AND METHODS: We first curated a comprehensive collection of 140 existing biomedical text mining datasets (102 English and 38 Chinese datasets) across over 10 task types. Subsequently, these corpora were converted to the instruction data used to fine-tune the general LLM. During the supervised fine-tuning phase, a 2-stage strategy is proposed to optimize the model performance across various tasks. RESULTS: Experimental results on 13 test sets, which include named entity recognition, relation extraction, text classification, and question answering tasks, demonstrate that Taiyi achieves superior performance compared to general LLMs. The case study involving additional biomedical NLP tasks further shows Taiyi's considerable potential for bilingual biomedical multitasking. CONCLUSION: Leveraging rich high-quality biomedical corpora and developing effective fine-tuning strategies can significantly improve the performance of LLMs within the biomedical domain. Taiyi shows the bilingual multitasking capability through supervised fine-tuning. However, those tasks such as information extraction that are not generation tasks in nature remain challenging for LLM-based generative approaches, and they still underperform the conventional discriminative approaches using smaller language models.",
+          "authors": [
+            "Ling Luo",
+            "Jinzhong Ning",
+            "Yingwen Zhao",
+            "Zhijun Wang",
+            "Zeyuan Ding",
+            "Peng Chen",
+            "Weiru Fu",
+            "Qinyu Han",
+            "Guangtao Xu",
+            "Yunzhi Qiu",
+            "Dinghao Pan",
+            "Jiru Li",
+            "Hao Li",
+            "Wenduo Feng",
+            "Senbo Tu",
+            "Yuqi Liu",
+            "Zhihao Yang",
+            "Jian Wang",
+            "Yuanyuan Sun",
+            "Hongfei Lin"
+          ],
+          "canonical_id": "oa:W4392282268",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 135,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1093/jamia/ocae037",
+          "fulltext": {
+            "oa_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11339499/pdf/ocae037.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.052481618854473965,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4392282268"
+          },
+          "source_ranks": {
+            "openalex": 13
+          },
+          "title": "Taiyi: a bilingual fine-tuned large language model for diverse biomedical tasks",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4392282268",
+          "venue": "Journal of the American Medical Informatics Association",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(methods that rely on GPT-4 to generate outputs)",
+            "text": "exclude papers that use methods that rely on GPT-4 to generate outputs"
+          }
+        ],
+        "original_query": "Studies fine-tuning small language models for medical information extraction, excluding methods that rely on GPT-4 to generate outputs",
+        "topical_intent": "Studies fine-tuning small language models for medical information extraction, excluding methods that rely on GPT-4 to generate outputs"
+      },
+      "replay_url": "/v1/replay/run_20261127T060139Z_faa22295",
+      "run_id": "run_20261127T060139Z_faa22295",
+      "variant": "generic_fulltext",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure.",
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (1 paper(s) unverified (oa:W4390573302: verifier unavailable: missing_response_text; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-comp-03",
+    "variant": "generic_fulltext"
+  },
+  "run_id": "run_20261127T060139Z_faa22295",
+  "saved_at": "2026-11-27T06:01:39.276113+00:00",
+  "sha256": "7dba643ae4eca1e9528a4de03a866e4f24f75fa860d92253ed4ae0ad538442a8"
+}

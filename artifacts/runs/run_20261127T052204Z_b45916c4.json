@@ -1,0 +1,693 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 13323,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-comp-04",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 13323,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Large language models trained recursively on their own or other models'outputs undergo model collapse, in which distributional tails and factual accuracy deteriorate while fluency survives. Prior work diagnoses collapse after training; the actionable problem is screening a corpus of unknown provenance before training. We introduce SynthSentry, a corpus-level, model-agnostic contamination signal requiring no access to the generating model, no generation history, and no synthetic labels. The score is a distributional divergence over three statistics: lexical diversity collapse, n-gram tail truncation, and perplexity variance across reference models. We evaluate on corpora contaminated by small open-weight generators and an instruction-tuned open-weight model under a leave-one-generator-out protocol. A domain-stratified study measures false positives on naturally repetitive human text (legal, clinical, source code). The score ranks corpora by severity with little loss when whole generator families are held out. Per-domain calibration holds near its nominal false-positive budget once covariance shrinkage and a bootstrap threshold replace a naive quantile, which runs four times over budget. A downstream fine-tuning check showed no contamination-driven accuracy deficit at our scale, so whether pruning recovers one remains open; the same run shows over-pruning risk once pruning exceeds the true contamination fraction. We frame screening as a data-curation defense rather than a post-hoc diagnosis and release the scoring toolkit. All results are small-scale; scope is English-language, batch-mode corpus screening. Contamination sources are single-generation or hand-authored rather than recursively generated, so results speak to synthetic contamination generally and not to recursion depth.",
+          "authors": [
+            "Praveen Kumar Myakala",
+            "Ravichandra Namburi",
+            "Sowmya Keragodu Jayaramu",
+            "S. Thomas"
+          ],
+          "canonical_id": "s2:3510428340fe9135191118d56e2ea72435d46afb",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Contamination sources are single-generation or hand-authored rather than recursively generated, so results speak to synthetic contamination generally and not to recursion depth.",
+                "original_quote": "Contamination sources are single-generation or hand-authored rather than recursively generated, so results speak to synthetic contamination generally and not to recursion depth.",
+                "page": null,
+                "quote": "Contamination sources are single-generation or hand-authored rather than recursively generated, so results speak to synthetic contamination generally and not to recursion depth.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/3510428340fe9135191118d56e2ea72435d46afb",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions hand-authored contamination sources, but it does not specify whether human annotators were used to write solutions. The abstract is insufficient to determine whether the excluded approach is present.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2609.12353",
+          "fulltext": null,
+          "rrf_score": 0.05901639344262295,
+          "source_ids": {
+            "semantic_scholar": "3510428340fe9135191118d56e2ea72435d46afb"
+          },
+          "source_ranks": {
+            "semantic_scholar": 1
+          },
+          "title": "SynthSentry: Detecting Synthetic Data Contamination in Language Model Training Data",
+          "topical_grade": 1,
+          "url": "https://www.semanticscholar.org/paper/3510428340fe9135191118d56e2ea72435d46afb",
+          "venue": "arXiv.org",
+          "year": 2026
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e.g., GitHub Copilot. Despite the active exploration of LLMs for a variety of code tasks, either from the perspective of Natural Language Processing (NLP) or Software Engineering (SE) or both, there is a noticeable absence of a comprehensive and up-to-date literature review dedicated to LLM for code generation. In this survey, we aim to bridge this gap by providing a systematic literature review that serves as a valuable reference for researchers investigating the cutting-edge progress in LLMs for code generation. We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications. In addition, we present a historical overview of the evolution of LLMs for code generation and provide a quantitative and qualitative comparative analysis of experimental results of code LLMs, sourced from their original papers to ensure a fair comparison on the HumanEval, MBPP, and BigCodeBench benchmarks, across various levels of difficulty and types of programming tasks, to highlight the progressive enhancements in LLM capabilities for code generation. We identify critical challenges and promising opportunities regarding the gap between academia and practical development. Furthermore, we have established a dedicated resource GitHub page (https://github.com/juyongjiang/CodeLLMSurvey) to continuously document and disseminate the most recent advances in the field.",
+          "authors": [
+            "Juyong Jiang",
+            "Fan Wang",
+            "Jiasi Shen",
+            "Sungju Kim",
+            "Sunghun Kim"
+          ],
+          "canonical_id": "oa:W7125135101",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications.",
+                "original_quote": "We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications.",
+                "page": null,
+                "quote": "We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7125135101",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions data curation but does not specify whether the survey covers or endorses approaches that use human annotators to write solutions; absence of the term is not enough to establish no violation.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1546,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1145/3747588",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2406.00515",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04231639992224454,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7125135101"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "A Survey on Large Language Models for Code Generation",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W7125135101",
+          "venue": "ACM Transactions on Software Engineering and Methodology",
+          "year": 2026
+        },
+        {
+          "abstract": "Recent years have witnessed a surge in the popularity of Machine Learning (ML), applied across diverse domains. However, progress is impeded by the scarcity of training data due to expensive acquisition and privacy legislation. Synthetic data emerges as a solution, but the abundance of released models and limited overview literature pose challenges for decision-making. This work surveys 417 Synthetic Data Generation (SDG) models over the last decade, providing a comprehensive overview of model types, functionality, and improvements. Common attributes are identified, leading to a classification and trend analysis. The findings reveal increased model performance and complexity, with neural network-based approaches prevailing, except for privacy-preserving data generation. Computer vision dominates, with GANs as primary generative models, while diffusion models, transformers, and RNNs compete. Implications from our performance evaluation highlight the scarcity of common metrics and datasets, making comparisons challenging. Additionally, the neglect of training and computational costs in literature necessitates attention in future research. This work serves as a guide for SDG model selection and identifies crucial areas for future exploration.",
+          "authors": [
+            "André Bauer",
+            "Simon Trapp",
+            "Michael Stenger",
+            "Robert Leppich",
+            "Samuel Kounev",
+            "Mark Leznik",
+            "Kyle Chard",
+            "Ian T Foster"
+          ],
+          "canonical_id": "oa:W4390690081",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This work surveys 417 Synthetic Data Generation (SDG) models over the last decade, providing a comprehensive overview of model types, functionality, and improvements.",
+                "original_quote": "This work surveys 417 Synthetic Data Generation (SDG) models over the last decade, providing a comprehensive overview of model types, functionality, and improvements.",
+                "page": null,
+                "quote": "This work surveys 417 Synthetic Data Generation (SDG) models over the last decade, providing a comprehensive overview of model types, functionality, and improvements.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4390690081",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a broad survey of synthetic data generation models but does not specify whether any surveyed or proposed approaches use human annotators to write solutions. Absence of the term is not sufficient to conclude the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 216,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2401.02524",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2401.02524",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.039060784709740524,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4390690081"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "Comprehensive Exploration of Synthetic Data Generation: A Survey",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4390690081",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Recent statements about the impressive code capabilities of large language models (LLMs) are usually supported by evaluating on open-access benchmarks. Considering the vast size and wide-ranging sources of LLMs’ training code data, it could explicitly or implicitly include code data of test set, leading to LLMs being more susceptible to data contamination on code generation benchmarks. However, due to the opacity of training code data, massive code reuse, the black-box access of models, and the rapid growth of synthetic code data, detecting and mitigating data contamination for LLMs on code generation benchmarks faces significant challenges. In this paper, we propose CDD, which stands for Contamination Detection via output Distribution for LLMs in code generation. CDD necessitates only the sampled code texts to detect data contamination, by identifying the peakedness of LLM’s output distribution. To mitigate the impact of data contamination in code evaluation, we present TED: Trustworthy Evaluation via output Distribution, based on the correction of LLM’s output distribution. To facilitate this study, we introduce two benchmarks, i.e., DetCon and ComiEval, for data contamination detection and contamination mitigation evaluation in code-related tasks. Extensive experimental results show that CDD achieves the average relative improvements of 21.8%-30.2% over other contamination detection approaches in terms of Accuracy, F1 Score, and AUC metrics, and can effectively detect implicit contamination. TED substantially mitigates performance improvements up to 66.9% attributed to data contamination across various contamination setups. In real-world applications, we reveal that certain LLMs exhibit a high potential to suffer from data contamination on HumanEval benchmark. Moreover, we also introduce a new evaluation metric MGI, Memorization Generalization Index, to assess the generalizability of LLM’s evaluation results on the benchmark. MGI is applied to well-known open-source code LLMs, offering a novel dimension for evaluating model performance on the code generation benchmark.",
+          "authors": [
+            "Yihong Dong",
+            "Xue Jiang",
+            "Xuan-Ming Zhang",
+            "Huan-Yu Liu",
+            "Zhi Jin",
+            "Bin Gu",
+            "Meng-Fei Yang",
+            "Ge Li"
+          ],
+          "canonical_id": "s2:5e58aa382f43ed77a97c69a55c1b600cfb0a6372",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: malformed_json",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "JournalArticle",
+          "doi": "10.1109/TSE.2026.3713834",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1109/tse.2026.3713834",
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.07509959457077385,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7169613971",
+            "semantic_scholar": "5e58aa382f43ed77a97c69a55c1b600cfb0a6372"
+          },
+          "source_ranks": {
+            "openalex": 15,
+            "semantic_scholar": 2
+          },
+          "title": "Generalization or Memorization: Data Contamination for Large Language Models in Code Generation",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/5e58aa382f43ed77a97c69a55c1b600cfb0a6372",
+          "venue": "IEEE Transactions on Software Engineering",
+          "year": 2026
+        },
+        {
+          "abstract": "Synthetic data generation has emerged as a promising solution to overcome the challenges which are posed by data scarcity and privacy concerns, as well as, to address the need for training artificial intelligence (AI) algorithms on unbiased data with sufficient sample size and statistical power. Our review explores the application and efficacy of synthetic data methods in healthcare considering the diversity of medical data. To this end, we systematically searched the PubMed and Scopus databases with a great focus on tabular, imaging, radiomics, time-series, and omics data. Studies involving multi-modal synthetic data generation were also explored. The type of method used for the synthetic data generation process was identified in each study and was categorized into statistical, probabilistic, machine learning, and deep learning. Emphasis was given to the programming languages used for the implementation of each method. Our evaluation revealed that the majority of the studies utilize synthetic data generators to: (i) reduce the cost and time required for clinical trials for rare diseases and conditions, (ii) enhance the predictive power of AI models in personalized medicine, (iii) ensure the delivery of fair treatment recommendations across diverse patient populations, and (iv) enable researchers to access high-quality, representative multimodal datasets without exposing sensitive patient information, among others. We underline the wide use of deep learning based synthetic data generators in 72.6 % of the included studies, with 75.3 % of the generators being implemented in Python. A thorough documentation of open-source repositories is finally provided to accelerate research in the field.",
+          "authors": [
+            "Vasileios C. Pezoulas",
+            "Dimitrios I. Zaridis",
+            "Eugenia Mylona",
+            "Christos Androutsos",
+            "Kosmas Apostolidis",
+            "Nikolaos S. Tachos",
+            "Dimitrios I. Fotiadis"
+          ],
+          "canonical_id": "oa:W4400438459",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our review explores the application and efficacy of synthetic data methods in healthcare considering the diversity of medical data.",
+                "original_quote": "Our review explores the application and efficacy of synthetic data methods in healthcare considering the diversity of medical data.",
+                "page": null,
+                "quote": "Our review explores the application and efficacy of synthetic data methods in healthcare considering the diversity of medical data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4400438459",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract does not indicate whether the paper uses approaches that use human annotators to write solutions; absence of the term is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 410,
+          "doctype": "review",
+          "doi": "https://doi.org/10.1016/j.csbj.2024.07.005",
+          "fulltext": {
+            "oa_url": "http://www.csbj.org/article/S2001037024002393/pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06480843865155039,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4400438459",
+            "semantic_scholar": "476dd74ce3307aeb5cc2dd41266cae112ada5570"
+          },
+          "source_ranks": {
+            "openalex": 3,
+            "semantic_scholar": 13
+          },
+          "title": "Synthetic data generation methods in healthcare: A review on open-source tools and methods",
+          "topical_grade": 0,
+          "url": "https://openalex.org/W4400438459",
+          "venue": "Computational and Structural Biotechnology Journal",
+          "year": 2024
+        },
+        {
+          "abstract": "Promptagator demonstrated that Large Language Models (LLMs) with few-shot prompts can be used as task-specific query generators for fine-tuning domain-specialized dense retrieval models. However, the original Promptagator approach relied on proprietary and large-scale LLMs which users may not have access to or may be prohibited from using with sensitive data. In this work, we study the impact of open-source LLMs at accessible scales (≤14B parameters) as an alternative. Our results demonstrate that open-source LLMs as small as 3B parameters can serve as effective Promptagator-style query generators. We hope our work will inform practitioners with reliable alternatives for synthetic data generation and give insights to maximize fine-tuning results for domain-specific applications. Our code is available at https://www.github.com/mitll/promptodile",
+          "authors": [
+            "Daniel Gwon",
+            "Nour Jedidi",
+            "Jimmy Lin"
+          ],
+          "canonical_id": "s2:347da87d0d66a6886f38ca2e8c2048a64dec8010",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: transport_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 2,
+          "doctype": "JournalArticle",
+          "doi": "10.1145/3746252.3760960",
+          "fulltext": null,
+          "rrf_score": 0.060783706983375374,
+          "source_ids": {
+            "semantic_scholar": "347da87d0d66a6886f38ca2e8c2048a64dec8010"
+          },
+          "source_ranks": {
+            "semantic_scholar": 3
+          },
+          "title": "Study on LLMs for Promptagator-Style Dense Retriever Training",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/347da87d0d66a6886f38ca2e8c2048a64dec8010",
+          "venue": "International Conference on Information and Knowledge Management",
+          "year": 2025
+        },
+        {
+          "abstract": "Large language models (LLMs) have shown great potential for automatic code generation and form the basis for various tools such as GitHub Copilot. However, recent studies highlight that many LLM-generated code contains serious security vulnerabilities. While previous work tries to address this by training models that generate secure code, these attempts remain constrained by limited access to training data and labor-intensive data preparation. In this paper, we introduce HexaCoder, a novel approach to enhance the ability of LLMs to generate secure codes by automatically synthesizing secure codes, which reduces the effort of finding suitable training data. HexaCoder comprises two key components: an oracle-guided data synthesis pipeline and a two-step process for secure code generation. The data synthesis pipeline generates pairs of vulnerable and fixed codes for specific Common Weakness Enumeration (CWE) types by utilizing a state-of-the-art LLM for repairing vulnerable code. A security oracle identifies vulnerabilities, and a state-of-the-art LLM repairs them by extending and/or editing the codes, creating data pairs for fine-tuning using the Low-Rank Adaptation (LoRA) method. Each example of our fine-tuning dataset includes the necessary security-related libraries and code that form the basis of our novel two-step generation approach. This allows the model to integrate security-relevant libraries before generating the main code, significantly reducing the number of generated vulnerable codes by up to 85% compared to the baseline methods. We perform extensive evaluations on three different benchmarks for four LLMs, demonstrating that HexaCoder not only improves the security of the generated code but also maintains a high level of functional correctness.",
+          "authors": [
+            "Hossein Hajipour",
+            "Lea Schönherr",
+            "Thorsten Holz",
+            "M. Fritz"
+          ],
+          "canonical_id": "s2:e4d4dfbe64702485682dfb7d0af29b95f62638b0",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: missing_response_text",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 24,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2409.06446",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2409.06446",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.058403963356908506,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4403623850",
+            "semantic_scholar": "e4d4dfbe64702485682dfb7d0af29b95f62638b0"
+          },
+          "source_ranks": {
+            "openalex": 6,
+            "semantic_scholar": 4
+          },
+          "title": "HexaCoder: Secure Code Generation via Oracle-Guided Synthetic Training Data",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/e4d4dfbe64702485682dfb7d0af29b95f62638b0",
+          "venue": "arXiv.org",
+          "year": 2024
+        },
+        {
+          "abstract": "Reasoning about images with rich text, such as charts and documents, is a critical application of vision-language models (VLMs). However, VLMs often struggle in these domains due to the scarcity of diverse text-rich vision-language data. To address this challenge, we present CoSyn, a framework that leverages the coding capabilities of text-only large language models (LLMs) to automatically create synthetic text-rich multimodal data. Given input text describing a target domain (e.g., “nutrition fact labels”), CoSyn prompts an LLM to generate code (Python, HTML, LaTeX, etc.) for rendering synthetic images. With the underlying code as textual representations of the synthetic images, CoSyn can generate high-quality instruction-tuning data, again relying on a text-only LLM. Using CoSyn, we constructed a dataset comprising 400K images and 2.7M rows of vision-language instruction-tuning data. Comprehensive experiments on seven benchmarks demonstrate that models trained on our synthetic data achieve state-of-the-art performance among competitive open-source models, including Llama 3.2, and surpass proprietary models such as GPT-4V and Gemini 1.5 Flash. Furthermore, CoSyn can produce synthetic pointing data, enabling VLMs to ground information within input images, showcasing its potential for developing multimodal agents capable of acting in real-world environments.",
+          "authors": [
+            "Yue Yang",
+            "Ajay Patel",
+            "Matt Deitke",
+            "Tanmay Gupta",
+            "Luca Weihs",
+            "Andrew Head",
+            "Mark Yatskar",
+            "Chris Callison-Burch",
+            "Ranjay Krishna",
+            "Aniruddha Kembhavi",
+            "Christopher Clark"
+          ],
+          "canonical_id": "oa:W4412945118",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 89,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.acl-long.855",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.acl-long.855.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.054116149601613116,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4412945118"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4412945118",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "year": 2025
+        },
+        {
+          "abstract": "We introduce Magicoder, a series of fully open-source (code, weights, and data) Large Language Models (LLMs) for code that significantly closes the gap with top code models while having no more than 7B parameters. Magicoder models are trained on 75K synthetic instruction data using OSS-Instruct, a novel approach to enlightening LLMs with open-source code snippets to generate diverse instruction data for code. Our main motivation is to mitigate the inherent bias of the synthetic data generated by LLMs through the wealth of open-source references for the production of more realistic and controllable data. The orthogonality of OSS-Instruct and other data generation methods like Evol-Instruct further enables us to build an enhanced MagicoderS. Both Magicoder and MagicoderS substantially outperform state-of-the-art code models with similar or even larger sizes on a wide range of coding benchmarks. Notably, MagicoderS-CL-7B based on CodeLlama even surpasses the prominent ChatGPT on HumanEval+ (66.5 vs. 65.9 in pass@1 ). Overall, OSS-Instruct opens a new direction for crafting diverse synthetic instruction data for code using abundant open-source references.",
+          "authors": [
+            "Yuxiang Wei",
+            "Zhe Wang",
+            "Jiawei Liu",
+            "Yifeng Ding",
+            "Lingming Zhang"
+          ],
+          "canonical_id": "oa:W4389364446",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 624,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2312.02120",
+          "fulltext": {
+            "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/wei24h/wei24h.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05339734804950574,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4389364446"
+          },
+          "source_ranks": {
+            "openalex": 16
+          },
+          "title": "Magicoder: Empowering Code Generation with OSS-Instruct",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4389364446",
+          "venue": "International Conference on Machine Learning",
+          "year": 2024
+        },
+        {
+          "abstract": "We release Code World Model (CWM), a 32-billion-parameter open-weights LLM, to advance research on code generation with world models. To improve code understanding beyond what can be learned from training on static code alone, we mid-train CWM on a large amount of observation-action trajectories from Python interpreter and agentic Docker environments, and perform extensive multi-task reasoning RL in verifiable coding, math, and multi-turn software engineering environments. With CWM, we provide a strong testbed for researchers to explore the opportunities world modeling affords for improving code generation with reasoning and planning in computational environments. We present first steps of how world models can benefit agentic coding, enable step-by-step simulation of Python code execution, and show early results of how reasoning can benefit from the latter. CWM is a dense, decoder-only LLM trained with a context size of up to 131k tokens. Independent of its world modeling capabilities, CWM offers strong performance on general coding and math tasks: it reaches pass@1 scores of 65.8% on SWE-bench Verified (with test-time scaling), 68.6% on LiveCodeBench, 96.6% on Math-500, and 76.0% on AIME 2024. To support further research on code world modeling, we release model checkpoints after mid-training, SFT, and RL.",
+          "authors": [
+            "FAIR CodeGen team",
+            "Jade Copet",
+            "Quentin Carbonneaux",
+            "Cohen, Gal",
+            "Jonas Gehring",
+            "Jacob Kahn",
+            "Jannik Kossen",
+            "Felix Kreuk",
+            "Emily McMilin",
+            "Meyer, Michel",
+            "Yuxiang Wei",
+            "David K. Y. Zhang",
+            "Zheng, Kunhao",
+            "Jordi Armengol-Estapé",
+            "Pedram Bashiri",
+            "Maximilian Beck",
+            "Pierre Chambon",
+            "Abhishek Charnalia",
+            "Cummins, Chris",
+            "Juliette Decugis",
+            "Zacharias V. Fisches",
+            "François Fleuret",
+            "Fabian Gloeckle",
+            "Yuandong Alex Gu",
+            "Michael Hassid",
+            "Daniel Haziza",
+            "Badr Youbi Idrissi",
+            "Keller, Christian",
+            "Rahul K. Kindi",
+            "Hugh Leather",
+            "Gallil Maimon",
+            "Aram H Markosyan",
+            "Francisco Massa",
+            "Pierre-Emmanuel Mazaré",
+            "Vegard Mella",
+            "Naila Murray",
+            "Keyur Muzumdar",
+            "Peter W. O’Hearn",
+            "Matteo Pagliardini",
+            "Dmitrii Pedchenko",
+            "Tal Remez",
+            "Volker Seeker",
+            "Marco Selvi",
+            "Oren Sultan",
+            "Sida I. Wang",
+            "Luca Wehrstedt",
+            "Ori Yoran",
+            "Lingming Zhang",
+            "Taco Cohen",
+            "Yossi Adi",
+            "Gabriel Synnaeve"
+          ],
+          "canonical_id": "oa:W4417107321",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 144,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2510.02387",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2510.02387",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04981784357247654,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417107321"
+          },
+          "source_ranks": {
+            "openalex": 13
+          },
+          "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4417107321",
+          "venue": "arXiv",
+          "year": 2025
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2024",
+            "text": "published from 2024 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(approaches that use human annotators to write solutions)",
+            "text": "exclude papers that use approaches that use human annotators to write solutions"
+          }
+        ],
+        "original_query": "Open-access papers since 2024 on synthetic training data generation for code generation, excluding approaches that use human annotators to write solutions",
+        "topical_intent": "Open-access papers since 2024 on synthetic training data generation for code generation, excluding approaches that use human annotators to write solutions"
+      },
+      "replay_url": "/v1/replay/run_20261127T052204Z_b45916c4",
+      "run_id": "run_20261127T052204Z_b45916c4",
+      "variant": "baseline_abs",
+      "warnings": [
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (5 paper(s) unverified (s2:5e58aa382f43ed77a97c69a55c1b600cfb0a6372: verifier unavailable: malformed_json; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-comp-04",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T052204Z_b45916c4",
+  "saved_at": "2026-11-27T05:22:04.598030+00:00",
+  "sha256": "1ce74af7b2beb2d6220d6be3abd9297e5ea68ddbe066bf9498e222e98a5b56a1"
+}

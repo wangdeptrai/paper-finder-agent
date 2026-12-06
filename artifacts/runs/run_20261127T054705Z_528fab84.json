@@ -1,0 +1,527 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 23015,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-emerging-01",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 23015,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Discovering new materials can have significant scientific and technological implications but remains a challenging problem today due to the enormity of the chemical space. Recent advances in machine learning have enabled data-driven methods to rapidly screen or generate promising materials, but these methods still depend heavily on very large quantities of training data and often lack the flexibility and chemical understanding often desired in materials discovery. We introduce LLMatDesign, a novel language-based framework for interpretable materials design powered by large language models (LLMs). LLMatDesign utilizes LLM agents to translate human instructions, apply modifications to materials, and evaluate outcomes using provided tools. By incorporating self-reflection on its previous decisions, LLMatDesign adapts rapidly to new tasks and conditions in a zero-shot manner. A systematic evaluation of LLMatDesign on several materials design tasks, in silico, validates LLMatDesign's effectiveness in developing new materials with user-defined target properties in the small data regime. Our framework demonstrates the remarkable potential of autonomous LLM-guided materials discovery in the computational setting and towards self-driving laboratories in the future.",
+          "authors": [
+            "Jia, Shuyi",
+            "Chao Zhang",
+            "Fung, Victor"
+          ],
+          "canonical_id": "oa:W4399912458",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 128,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2406.13163",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2406.13163",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06195966595281811,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4399912458"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "LLMatDesign: Autonomous Materials Discovery with Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4399912458",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Self-driving laboratories can explore synthesis conditions autonomously, but their decision-making layer is typically a black-box optimizer, and the output is a set of optimized samples, with the measurements reduced to predefined scalar objectives and the reasons behind success left unarticulated. Here we present SynAgent, a framework in which large language model agents operate an automated experimental system and maintain an explicit, revisable understanding of the synthesis process as the campaign's primary output. Starting with no predefined analysis pipeline, SynAgent adaptively generates analysis skills for newly acquired data and evolves this understanding through multimodal reasoning over experimental data such as X-ray diffraction patterns and electron micrographs. The evolution is guided by a verify-falsify scheme, in which the agent deliberately challenges its own hypotheses by testing conditions predicted to fail as well as those predicted to succeed. In a single campaign of 18 autonomous experiments using LiCoO2 (001) thin-film deposition as a testbed, SynAgent synthesized highly crystalline films and evolved an understanding of how the substrate temperature governs crystallization, discovering an abrupt threshold and a narrow optimal growth window at 650-690 °C. These results extend autonomous experimentation beyond optimized samples to testable, human-readable understanding.",
+          "authors": [
+            "Izumi Takahara",
+            "Kazunori Nishio",
+            "Akira Aiba",
+            "Shigeru Kobayashi",
+            "Takao Nakajima",
+            "Taro Hitosugi",
+            "Teruyasu Mizoguchi"
+          ],
+          "canonical_id": "oa:W7213563816",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 3,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2609.18598",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2609.18598",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.055271263738400564,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7213563816"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Hypothesis-Driven Autonomous Materials Synthesis with Multimodal LLM Agents",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7213563816",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "Materials discovery and design are essential for advancing technology across various industries by enabling the development of application-specific materials. Recent research has leveraged Large Language Models (LLMs) to accelerate this process. We explore the potential of LLMs to generate viable hypotheses that, once validated, can expedite materials discovery. Collaborating with materials science experts, we curated a novel dataset from recent journal publications, featuring real-world goals, constraints, and methods for designing real-world applications. Using this dataset, we test LLM-based agents that generate hypotheses for achieving given goals under specific constraints. To assess the relevance and quality of these hypotheses, we propose a novel scalable evaluation metric that emulates the process a materials scientist would use to evaluate a hypothesis critically. Our curated dataset, proposed method, and evaluation framework aim to advance future research in accelerating materials discovery and design with LLMs.",
+          "authors": [
+            "Shrinidhi Kumbhar",
+            "Venkatesh Mishra",
+            "Kevin Coutinho",
+            "Divij Handa",
+            "Ashif Sikandar Iquebal",
+            "Chitta R. Baral"
+          ],
+          "canonical_id": "oa:W4411120014",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 54,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.420",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.findings-naacl.420.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0545713311424492,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411120014"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "Hypothesis Generation for Materials Discovery and Design Using Goal-Driven and Constraint-Guided LLM Agents",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4411120014",
+          "venue": "Findings of the Association for Computational Linguistics: NAACL",
+          "year": 2025
+        },
+        {
+          "abstract": "Coordinating multi-scale tasks is an effective strategy for computational materials discovery, yet the diverse algorithms and tools involved make this process highly challenging. Here we present DREAMS, a large language model (LLM)-based agent system capable of executing the entire screening pipeline for metal-organic frameworks (MOFs). DREAMS processes a large body of MOF literature, links publications to their crystal structures, and curates them into a computation-ready database, which is then screened with progressively more expensive simulations. The promising candidates identified for separation under wet flue gas conditions all originate from independent studies. By bridging the heterogeneous stages from literature mining to high-throughput simulation, DREAMS operates across application domains and enables even non-experts to discover high-performance materials in an end-to-end, automated manner.",
+          "authors": [
+            "Chen Yuntong",
+            "Huang Ju",
+            "Yingqi Li",
+            "Liu Yu",
+            "Zhao Dan",
+            "M. Sun",
+            "Ju Chentian",
+            "Yanbing Liu",
+            "Li Xiao-Yan",
+            "Zhao Guobin"
+          ],
+          "canonical_id": "oa:W7204129694",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2608.20434",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2608.20434",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04950459376688885,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7204129694"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "An LLM agent for end-to-end computational materials discovery",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7204129694",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "Large language models and autonomous AI agents have evolved rapidly, resulting in a diverse array of evaluation benchmarks, frameworks, and collaboration protocols. Driven by the growing need for standardized evaluation and integration, we systematically consolidate these fragmented efforts into a unified framework. However, the landscape remains fragmented and lacks a unified taxonomy or comprehensive survey. Therefore, we present a side-by-side comparison of benchmarks developed between 2019 and 2025 that evaluate these models and agents across multiple domains. In addition, we propose a taxonomy of approximately 60 benchmarks that cover general and academic knowledge reasoning, mathematical problem-solving, code generation and software engineering, factual grounding and retrieval, domain-specific evaluations, multimodal and embodied tasks, task orchestration, and interactive assessments. Furthermore, we review AI-agent frameworks introduced between 2023 and 2025 that integrate large language models with modular toolkits to enable autonomous decision-making and multi-step reasoning. Moreover, we present real-world applications of autonomous AI agents in materials science, biomedical research, academic ideation, software engineering, synthetic data generation, chemical reasoning, mathematical problem-solving, geographic information systems, multimedia, healthcare, and finance. We then survey key agent-to-agent collaboration protocols, namely the Agent Communication Protocol (ACP), the Model Context Protocol (MCP), and the Agent-to-Agent Protocol (A2A). Finally, we discuss recommendations for future research, focusing on advanced reasoning strategies, failure modes in multi-agent LLM systems, automated scientific discovery, dynamic tool integration via reinforcement learning, integrated search capabilities, and security vulnerabilities in agent protocols.",
+          "authors": [
+            "Mohamed Amine Ferrag",
+            "Norbert Tihanyi",
+            "Merouane Abdelkader Debbah"
+          ],
+          "canonical_id": "oa:W4416982487",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 361,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1109/access.2026.3698694",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1109/access.2026.3698694",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06344863831292193,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416982487"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4416982487",
+          "venue": "IEEE Access",
+          "year": 2026
+        },
+        {
+          "abstract": "Historically, scientific discovery has been a lengthy and costly process, demanding substantial time and resources from initial conception to final results. To accelerate scientific discovery, reduce research costs, and improve research quality, we introduce Agent Laboratory, an autonomous LLM-based framework capable of completing the entire research process. This framework accepts a human-provided research idea and progresses through three stages–literature review, experimentation, and report writing–in order to produce research, including a code repository and a research report, while enabling users to provide feedback and guidance at each stage. We deploy Agent Laboratory with various state-of-the-art LLMs and invite multiple researchers to assess its quality by participating in a survey, providing human feedback to guide the research process, and then evaluate the final paper. We found that: (1) Agent Laboratory driven by o1-preview generates the best research outcomes; (2) The generated machine learning code is able to achieve state-of-the-art performance compared to existing methods; (3) Incorporating human involvement improves the overall quality of research; (4) Agent Laboratory reduces research expenses, achieving an 84% decrease compared to previous autonomous research methods. We hope Agent Laboratory enables researchers to allocate more effort toward creative ideation rather than low-level coding and writing, ultimately accelerating scientific discovery.",
+          "authors": [
+            "Samuel Schmidgall",
+            "Yusheng Su",
+            "Ze Wang",
+            "Ximeng Sun",
+            "Jialian Wu",
+            "Xiaodong Yu",
+            "Jiang Liu",
+            "Michael Moor",
+            "Zicheng Liu",
+            "Emad Barsoum"
+          ],
+          "canonical_id": "oa:W4416035220",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 339,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-emnlp.320",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.findings-emnlp.320.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05352490643082937,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416035220"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4416035220",
+          "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+          "year": 2025
+        },
+        {
+          "abstract": "Large language models are emerging as powerful tools for scientific law discovery, a foundational challenge in AI-driven science. However, existing benchmarks for this task suffer from a fundamental methodological trilemma, forcing a trade-off between scientific relevance, scalability, and resistance to memorization. Furthermore, they oversimplify discovery as static function fitting, failing to capture the authentic scientific process of uncovering embedded laws through the interactive exploration of complex model systems. To address these critical gaps, we introduce NewtonBench, a benchmark comprising 324 scientific law discovery tasks across 12 physics domains. Our design mitigates the evaluation trilemma by using counterfactual law shifts - systematic alterations of canonical laws - to generate a vast suite of problems that are scalable, scientifically relevant, and memorization-resistant. Moreover, we elevate the evaluation from static function fitting to interactive model discovery, requiring agents to experimentally probe simulated complex systems to uncover hidden principles. Our extensive experiment reveals a clear but fragile capability for discovery in frontier LLMs: this ability degrades precipitously with increasing system complexity and exhibits extreme sensitivity to observational noise. Notably, we uncover a paradoxical effect of tool assistance: providing a code interpreter can hinder more capable models by inducing a premature shift from exploration to exploitation, causing them to satisfice on suboptimal solutions. These results demonstrate that robust, generalizable discovery in complex, interactive environments remains the core challenge. By providing a scalable, robust, and scientifically authentic testbed, NewtonBench offers a crucial tool for measuring true progress and guiding the development of next-generation AI agents capable of genuine scientific discovery.",
+          "authors": [
+            "Tianshi Zheng",
+            "Tam, Kelvin Kiu-Wai",
+            "Nguyen, Newt Hue-Nam K.",
+            "Baixuan Xu",
+            "Zhaowei Wang",
+            "Cheng, Jiayang",
+            "Tsang, Hong Ting",
+            "Weiqi Wang",
+            "Jiaxin Bai",
+            "Tianqing Fang",
+            "Yangqiu Song",
+            "Ginny Y. Wong",
+            "Simon Chong Wee See"
+          ],
+          "canonical_id": "oa:W4415318097",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 61,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2510.07172",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/a0e1c2c40fc245b5fe7251ea33fbb045-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.050378500955813046,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415318097"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4415318097",
+          "venue": "International Conference on Learning Representations",
+          "year": 2026
+        },
+        {
+          "abstract": "Large language model (LLM) agents increasingly operate in settings where a single context window is far too small to capture what has happened, what was learned, and what should not be repeated. Memory -- the ability to persist, organize, and selectively recall information across interactions -- is what turns a stateless text generator into a genuinely adaptive agent. This survey offers a structured account of how memory is designed, implemented, and evaluated in modern LLM-based agents, covering work from 2022 through early 2026. We formalize agent memory as a \\emph{write--manage--read} loop tightly coupled with perception and action, then introduce a three-dimensional taxonomy spanning temporal scope, representational substrate, and control policy. Five mechanism families are examined in depth: context-resident compression, retrieval-augmented stores, reflective self-improvement, hierarchical virtual context, and policy-learned management. On the evaluation side, we trace the shift from static recall benchmarks to multi-session agentic tests that interleave memory with decision-making, analyzing four recent benchmarks that expose stubborn gaps in current systems. We also survey applications where memory is the differentiating factor -- personal assistants, coding agents, open-world games, scientific reasoning, and multi-agent teamwork -- and address the engineering realities of write-path filtering, contradiction handling, latency budgets, and privacy governance. The paper closes with open challenges: continual consolidation, causally grounded retrieval, trustworthy reflection, learned forgetting, and multimodal embodied memory.",
+          "authors": [
+            "Pengfei Du"
+          ],
+          "canonical_id": "oa:W7134857392",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 124,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2603.07670",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2603.07670",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04981778025704294,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7134857392"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W7134857392",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have shown remarkable capabilities as autonomous agents; yet existing benchmarks either focus on single-agent tasks or are confined to narrow domains, failing to capture the dynamics of multi-agent coordination and competition. In this paper, we introduce MultiAgentBench , a comprehensive benchmark designed to evaluate LLM-based multi-agent systems across diverse, interactive scenarios. Our framework measures not only task completion but also the quality of collaboration and competition using novel, milestone-based key performance indicators. Moreover, we evaluate various coordination protocols (including star, chain, tree, and graph topologies) and innovative strategies such as group discussion and cognitive planning. Notably, gpt-4o-mini reaches the average highest task score, graph structure performs the best among coordination protocols in the research scenario,and cognitive planning improves milestone achievement rates by 3%. Code and datasets are publicavailable at https://github.com/ulab-uiuc/MARBLE .",
+          "authors": [
+            "Kunlun Zhu",
+            "Hongyi Du",
+            "Zhaochen Hong",
+            "Xiaocheng Yang",
+            "Shuyi Guo",
+            "Zhe Wang",
+            "Zhihua Wang",
+            "Cheng Qian",
+            "Robert Tang",
+            "Heng Ji",
+            "Jiaxuan You"
+          ],
+          "canonical_id": "oa:W4412945638",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 395,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.acl-long.421",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.acl-long.421.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04695224773719938,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4412945638"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "MultiAgentBench : Evaluating the Collaboration and Competition of LLM agents",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4412945638",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "year": 2025
+        },
+        {
+          "abstract": "Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in human-level intelligence, leading to a surge in research on LLM-based autonomous agents. In this paper, we present a comprehensive survey of these studies, delivering a systematic review of LLM-based autonomous agents from a holistic perspective. We first discuss the construction of LLM-based autonomous agents, proposing a unified framework that encompasses much of previous work. Then, we present a overview of the diverse applications of LLM-based autonomous agents in social science, natural science, and engineering. Finally, we delve into the evaluation strategies commonly used for LLM-based autonomous agents. Based on the previous studies, we also present several challenges and future directions in this field.",
+          "authors": [
+            "Lei Wang",
+            "Chen Ma",
+            "Xueyang Feng",
+            "Zeyu Zhang",
+            "Hao Yang",
+            "Jingsen Zhang",
+            "Zhiyuan Chen",
+            "Jiakai Tang",
+            "Xu Chen",
+            "Yankai Lin",
+            "Wayne Xin Zhao",
+            "Zhewei Wei",
+            "Ji-Rong Wen"
+          ],
+          "canonical_id": "oa:W4393065402",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 5682,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s11704-024-40231-1",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-024-40231-1.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.040306791569086654,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4393065402"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "A survey on large language model based autonomous agents",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4393065402",
+          "venue": "Frontiers of Computer Science",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2024",
+            "text": "published from 2024 onward"
+          }
+        ],
+        "original_query": "LLM agents for autonomous materials discovery published since 2024",
+        "topical_intent": "LLM agents for autonomous materials discovery published since 2024"
+      },
+      "replay_url": "/v1/replay/run_20261127T054705Z_528fab84",
+      "run_id": "run_20261127T054705Z_528fab84",
+      "variant": "baseline_abs",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-emerging-01",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T054705Z_528fab84",
+  "saved_at": "2026-11-27T05:47:05.228478+00:00",
+  "sha256": "fe151ed9ec23edf7603d963c7cf9c7e520a4afe9d55b0833e3d97a24fd51cd30"
+}

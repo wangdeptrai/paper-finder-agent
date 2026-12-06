@@ -1,0 +1,19 @@
+# System: Google Scholar (frozen keyword query)
+# Query (paste exactly): low-resource machine translation benchmark dataset
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:08:27Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?hl=vi&as_sdt=0%2C5&q=low-resource+machine+translation+benchmark+dataset&btnG=
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation | https://direct.mit.edu/tacl/article-abstract/doi/10.1162/tacl_a_00474/110993 | 2022
+The tatoeba translation challenge–realistic data sets for low resource and multilingual MT | https://aclanthology.org/2020.wmt-1.139/ | 2020
+The FLORES evaluation datasets for low-resource machine translation: Nepali–English and Sinhala–English | https://aclanthology.org/D19-1632/ | 2019
+Benchmarking low-resource machine translation systems | https://aclanthology.org/2024.loresmt-1.18.pdf | 2024
+Scaling neural machine translation to 200 languages | https://www.nature.com/articles/s41586-024-07335-x | 2024
+Low resource neural machine translation: A benchmark for five african languages | https://arxiv.org/abs/2003.14402 | 2020
+From llm to nmt: Advancing low-resource machine translation with claude | https://arxiv.org/abs/2404.13813 | 2024
+An empirical study of a novel multimodal dataset for low-resource machine translation: LS Meetei et al. | https://link.springer.com/article/10.1007/s10115-024-02087-6 | 2024
+Low-resource neural machine translation: Methods and trends | https://dl.acm.org/doi/abs/10.1145/3524300 | 2022
+Survey of low-resource machine translation | https://aclanthology.org/2022.cl-3.6/ | 2022

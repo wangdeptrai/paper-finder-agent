@@ -1,0 +1,12 @@
+{
+  "date_local": "2026-12-02",
+  "source": "project owner statement in this conversation",
+  "owner_report": "The owner verified the AI labels of the 519-pair pool and found no problem; instructed to use them for the final results",
+  "label_file": "artifacts/v5/full_20261202/primary/ai_labels_extended.jsonl",
+  "label_file_sha256": "9ab69c49d50870218813b73e9bf93c8d79ef92d803a07095c3642d2ccf011e69",
+  "pool_file": "artifacts/v5/full_20261202/primary/pool_blinded_ready.jsonl",
+  "item_count": 519,
+  "per_item_owner_decisions_recorded": false,
+  "inter_annotator_agreement_computable": false,
+  "interpretation": "AI-drafted labels accepted by one project owner; single annotator, no agreement statistic, no item-level decision file. Report them as owner-verified AI labels, not independent human gold labels."
+}

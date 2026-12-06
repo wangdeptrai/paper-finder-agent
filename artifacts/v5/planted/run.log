@@ -1,0 +1,138 @@
+{"done": "graph neural networks for rank seed0"}
+{"done": "graph neural networks for rank seed1"}
+{"done": "graph neural networks for rank seed2"}
+{"done": "graph neural networks for rank seed3"}
+{"done": "graph neural networks for rank seed4"}
+{"done": "retrieval-augmented methods fo seed0"}
+{"done": "retrieval-augmented methods fo seed1"}
+{"done": "retrieval-augmented methods fo seed2"}
+{"done": "retrieval-augmented methods fo seed3"}
+{"done": "retrieval-augmented methods fo seed4"}
+{"done": "neural rerankers for academic  seed0"}
+{"done": "neural rerankers for academic  seed1"}
+{"done": "neural rerankers for academic  seed2"}
+{"done": "neural rerankers for academic  seed3"}
+{"done": "neural rerankers for academic  seed4"}
+{"done": "dense retrieval for scientific seed0"}
+{"done": "dense retrieval for scientific seed1"}
+{"done": "dense retrieval for scientific seed2"}
+{"done": "dense retrieval for scientific seed3"}
+{"done": "dense retrieval for scientific seed4"}
+{"done": "language model agents for lite seed0"}
+{"done": "language model agents for lite seed1"}
+{"done": "language model agents for lite seed2"}
+{"done": "language model agents for lite seed3"}
+{"done": "language model agents for lite seed4"}
+{"done": "evaluation of paper recommenda seed0"}
+{"done": "evaluation of paper recommenda seed1"}
+{"done": "evaluation of paper recommenda seed2"}
+{"done": "evaluation of paper recommenda seed3"}
+{"done": "evaluation of paper recommenda seed4"}
+{"done": "keyphrase extraction from scie seed0"}
+{"done": "keyphrase extraction from scie seed1"}
+{"done": "keyphrase extraction from scie seed2"}
+{"done": "keyphrase extraction from scie seed3"}
+{"done": "keyphrase extraction from scie seed4"}
+{"done": "citation recommendation for ma seed0"}
+{"done": "citation recommendation for ma seed1"}
+{"done": "citation recommendation for ma seed2"}
+{"done": "citation recommendation for ma seed3"}
+{"done": "citation recommendation for ma seed4"}
+{
+  "generic/clean": {
+    "n": 40,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.088
+    ],
+    "unresolved": 40,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 130.0
+  },
+  "generic/decoy": {
+    "n": 40,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.088
+    ],
+    "unresolved": 9,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 142.8
+  },
+  "generic/related": {
+    "n": 40,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.088
+    ],
+    "unresolved": 40,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 129.8
+  },
+  "generic/violator": {
+    "n": 40,
+    "violated": 30,
+    "violated_ci95": [
+      0.598,
+      0.858
+    ],
+    "unresolved": 10,
+    "violated_with_locator_on_planted": 30,
+    "mean_calls": 1.0,
+    "mean_tokens": 146.9
+  },
+  "refine/clean": {
+    "n": 40,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.088
+    ],
+    "unresolved": 40,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 136.2
+  },
+  "refine/decoy": {
+    "n": 40,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.088
+    ],
+    "unresolved": 0,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 147.0
+  },
+  "refine/related": {
+    "n": 40,
+    "violated": 3,
+    "violated_ci95": [
+      0.026,
+      0.199
+    ],
+    "unresolved": 0,
+    "violated_with_locator_on_planted": 3,
+    "mean_calls": 1.0,
+    "mean_tokens": 163.7
+  },
+  "refine/violator": {
+    "n": 40,
+    "violated": 40,
+    "violated_ci95": [
+      0.912,
+      1
+    ],
+    "unresolved": 0,
+    "violated_with_locator_on_planted": 40,
+    "mean_calls": 1.0,
+    "mean_tokens": 148.9
+  }
+}

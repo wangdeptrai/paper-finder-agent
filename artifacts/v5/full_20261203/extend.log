@@ -1,0 +1,19 @@
+{"pool": 517, "carried": 504, "to_label": 13}
+{"labeled": 10, "of": 13}
+{
+  "pool_pairs": 517,
+  "labels_carried_from_old_pool": 504,
+  "labels_new_local_model": 13,
+  "unparseable_first_attempt": 0,
+  "degraded_after_retry": 0,
+  "audit_corrections_on_new": {
+    "unsupported_assertion_downgraded": 5,
+    "invalid_state_downgraded": 1
+  },
+  "review_status": {
+    "needs_owner_review": 398,
+    "expert_reviewed_assistant": 41,
+    "owner_reviewed_prior_label": 78
+  },
+  "scope": "AI draft; the new rows are local-model labels awaiting owner review"
+}

@@ -1,0 +1,19 @@
+# System: Google Scholar (same text)
+# Query (paste exactly): Methods for detecting hallucinations in large language model outputs
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T03:56:46Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?hl=vi&as_sdt=0,5&q=Methods+for+detecting+hallucinations+in+large+language+model+outputs&btnG=&ntpr=&sgst=1796010877_AUjE6Y6p_D8Th0nDp3DxupPdYetuTskz0sIa13i0llwhWgs8Qw
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions | https://dl.acm.org/doi/abs/10.1145/3703155 | 2025
+Detecting hallucinations in large language models using semantic entropy | https://www.nature.com/articles/s41586-024-07421-0 | 2024
+Llm-check: Investigating detection of hallucinations in large language models | https://proceedings.neurips.cc/paper_files/paper/2024/hash/3c1e1fdf305195cd620c118aaa9717ad-Abstract-Conference.html | 2024
+Hallucination detection: Robustly discerning reliable answers in large language models | https://dl.acm.org/doi/abs/10.1145/3583780.3614905 | 2023
+Hademif: Hallucination detection and mitigation in large language models | https://proceedings.iclr.cc/paper_files/paper/2025/hash/c98987c5ec4f30920d7190dc699e3daf-Abstract-Conference.html | 2025
+Hallucinations in generative artificial intelligence and large language models: tests, datasets, detection and correction methods | https://link.springer.com/article/10.1007/s10579-026-09938-4 | 2026
+A systematic literature review of hallucinations in large language models | https://ieeexplore.ieee.org/abstract/document/11132297/ | 2025
+Hallucination detection in large language models with metamorphic relations | https://dl.acm.org/doi/abs/10.1145/3715735 | 2025
+Detecting hallucinations in large language model generation: A token probability approach | https://link.springer.com/chapter/10.1007/978-3-031-86623-4_13 | 2024
+Self-contradictory hallucinations of large language models: Evaluation, detection and mitigation | https://proceedings.iclr.cc/paper_files/paper/2024/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html | 2024

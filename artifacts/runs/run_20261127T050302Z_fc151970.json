@@ -1,0 +1,682 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 24685,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 9,
+      "passages_judged": 0
+    },
+    "query_id": "test-comp-01",
+    "response": {
+      "action_trace": [
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "oa:W7163007888"
+          ],
+          "eval_tokens": 24685,
+          "fulltexts_opened": 0,
+          "model_calls": 9,
+          "passages_judged": 0,
+          "reason": "budget exhausted before abstract verification"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 24685,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 9,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Advancements in natural language processing (NLP), particularly Large Language Models (LLMs), have greatly improved how we access knowledge. However, in critical domains like biomedicine, challenges like hallucinations—where language models generate information not grounded in data—can lead to dangerous misinformation. This paper presents a hybrid approach that combines LLMs with Knowledge Graphs (KGs) to improve the accuracy and reliability of question-answering systems in the biomedical field. Our method, implemented using the LangChain framework, includes a query-checking algorithm that checks and, where possible, corrects LLM-generated Cypher queries, which are then executed on the Knowledge Graph, grounding answers in the KG and reducing hallucinations in the evaluated cases. We evaluated several LLMs, including several GPT models and Llama 3.3:70b, on a custom benchmark dataset of 50 biomedical questions. GPT-4 Turbo achieved 90% query accuracy, outperforming most other models. We also evaluated prompt engineering, but found little statistically significant improvement compared to the standard prompt, except for Llama 3:70b, which improved with few-shot prompting. To enhance usability, we developed a web-based interface that allows users to input natural language queries, view generated and corrected Cypher queries, and inspect results for accuracy. This framework improves reliability and accessibility by accepting natural language questions and returning verifiable answers directly from the knowledge graph, enabling inspection and reproducibility. The source code for generating the results of this paper and for the user-interface can be found in our Git repository: https://git.zib.de/lpusch/cyphergenkg-gui, accessed on 1 November 2025.",
+          "authors": [
+            "Larissa Pusch",
+            "T. Conrad"
+          ],
+          "canonical_id": "s2:7afb4206f6c268cf842144c4dff31b78dc66562f",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our method, implemented using the LangChain framework, includes a query-checking algorithm that checks and, where possible, corrects LLM-generated Cypher queries, which are then executed on the Knowledge Graph, grounding answers in the KG and reducing hallucinations in the evaluated cases.",
+                "original_quote": "Our method, implemented using the LangChain framework, includes a query-checking algorithm that checks and, where possible, corrects LLM-generated Cypher queries, which are then executed on the Knowledge Graph, grounding answers in the KG and reducing hallucinations in the evaluated cases.",
+                "page": null,
+                "quote": "Our method, implemented using the LangChain framework, includes a query-checking algorithm that checks and, where possible, corrects LLM-generated Cypher queries, which are then executed on the Knowledge Graph, grounding answers in the KG and reducing hallucinations in the evaluated cases.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/7afb4206f6c268cf842144c4dff31b78dc66562f",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes KG-grounded query checking and prompt engineering but does not state whether the language model is fine-tuned; absence of the term is not enough to conclude the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 5,
+          "doctype": "JournalArticle",
+          "doi": "10.3390/biomedinformatics5040070",
+          "fulltext": {
+            "oa_url": "https://www.mdpi.com/2673-7426/5/4/70/pdf?version=1765276818",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06307323321759677,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417160556",
+            "semantic_scholar": "7afb4206f6c268cf842144c4dff31b78dc66562f"
+          },
+          "source_ranks": {
+            "openalex": 1,
+            "semantic_scholar": 1
+          },
+          "title": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Biomedical Question Answering",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/7afb4206f6c268cf842144c4dff31b78dc66562f",
+          "venue": "BioMedInformatics",
+          "year": 2025
+        },
+        {
+          "abstract": "Large Language Models (LLMs) and Knowledge Graphs (KGs) offer a promising approach to robust and explainable Question Answering (QA). While LLMs excel at natural language understanding, they suffer from knowledge gaps and hallucinations. KGs provide structured knowledge but lack natural language interaction. Ideally, an AI system should be both robust to missing facts as well as easy to communicate with. This paper proposes such a system that integrates LLMs and KGs without requiring training, ensuring adaptability across different KGs with minimal human effort. The resulting approach can be classified as a specific form of a Retrieval Augmented Generation (RAG) with a KG, thus, it is dubbed Knowledge Graph-extended Retrieval Augmented Generation (KG-RAG). It includes a question decomposition module to enhance multi-hop information retrieval and answer explainability. Using In-Context Learning (ICL) and Chain-of-Thought (CoT) prompting, it generates explicit reasoning chains processed separately to improve truthfulness. Experiments on the MetaQA benchmark show increased accuracy for multi-hop questions, though with a slight trade-off in single-hop performance compared to LLM with KG baselines. These findings demonstrate KG-RAG’s potential to improve transparency in QA by bridging unstructured language understanding with structured knowledge retrieval.",
+          "authors": [
+            "Jasper Linders",
+            "Jakub M. Tomczak"
+          ],
+          "canonical_id": "oa:W4416354085",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This paper proposes such a system that integrates LLMs and KGs without requiring training, ensuring adaptability across different KGs with minimal human effort.",
+                "original_quote": "This paper proposes such a system that integrates LLMs and KGs without requiring training, ensuring adaptability across different KGs with minimal human effort.",
+                "page": null,
+                "quote": "This paper proposes such a system that integrates LLMs and KGs without requiring training, ensuring adaptability across different KGs with minimal human effort.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4416354085",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly states that the proposed system integrates LLMs and KGs without requiring training, and describes use of in-context learning and chain-of-thought prompting rather than fine-tuning the language model.",
+              "state": "explicitly_excluded"
+            }
+          ],
+          "citation_count": 90,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s10489-025-06885-5",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s10489-025-06885-5.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05739489879539162,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416354085"
+          },
+          "source_ranks": {
+            "openalex": 15
+          },
+          "title": "Knowledge graph-extended retrieval augmented generation for question answering",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4416354085",
+          "venue": "Applied Intelligence",
+          "year": 2025
+        },
+        {
+          "abstract": "OBJECTIVE\nLarge Language Models (LLMs) show strong potential in biomedical informatics but frequently generate hallucinated or factually incorrect responses, limiting their clinical utility. This study aims to develop and evaluate a GraphRAG framework using an ontology-grounded knowledge graph that mitigates hallucinations in clinical question answering.\n\n\nMETHODS\nWe designed a domain-specific Resource Description Framework (RDF)/Web Ontology Language (OWL) ontology and knowledge graph using clinical and hospital data from multiple Egyptian institutions. The ontology was integrated with LLMs to enforce structured semantic grounding during question answering. Clinical questions were evaluated under three conditions: (i) baseline ChatGPT-4, (ii) DeepSeek-R1, and (iii) our ontology-grounded framework. Accuracy was evaluated against clinically reported reference answers derived from five peer-reviewed Egyptian hospital studies.\n\n\nRESULTS\nOur GraphRAG framework significantly outperformed baseline models. While ChatGPT-4 achieved 37% accuracy and DeepSeek-R1 achieved 52%, the ontology-grounded approach achieved 98% accuracy (59/60 questions). The hallucination rate was reduced from approximately 63% in ChatGPT-4 and 48% in DeepSeek-R1 to just 1.7% in our framework, representing a relative hallucination reduction of more than 61% relative to state-of-the-art LLMs. The framework further ensured consistent, reproducible answers aligned with clinical knowledge, demonstrating its robustness for healthcare applications.\n\n\nCONCLUSION\nOntology-grounded knowledge graphs provide a reliable and verifiable method for mitigating hallucinations in LLM-based clinical question answering. By embedding structured clinical semantics into the reasoning process, the framework enhances factual accuracy, reproducibility, and safety in biomedical informatics. This work highlights the critical role of semantic knowledge representation in building trustworthy Artificial Intelligence (AI) systems for healthcare decision support.",
+          "authors": [
+            "Mohamed Ali",
+            "Zaki Taha",
+            "M. Morsey"
+          ],
+          "canonical_id": "s2:18ba561e1fe95524da6a2958e5b9b130ef0803de",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "The ontology was integrated with LLMs to enforce structured semantic grounding during question answering.",
+                "original_quote": "The ontology was integrated with LLMs to enforce structured semantic grounding during question answering.",
+                "page": null,
+                "quote": "The ontology was integrated with LLMs to enforce structured semantic grounding during question answering.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/18ba561e1fe95524da6a2958e5b9b130ef0803de",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes an ontology-grounded GraphRAG framework integrated with LLMs, but it does not explicitly state whether the language model was fine-tuned. Absence of the term fine-tuning is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 24,
+          "doctype": "JournalArticle",
+          "doi": "10.1016/j.jbi.2026.104993",
+          "fulltext": {
+            "oa_url": null,
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.057141337094282235,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7125956471",
+            "semantic_scholar": "18ba561e1fe95524da6a2958e5b9b130ef0803de"
+          },
+          "source_ranks": {
+            "openalex": 4,
+            "semantic_scholar": 12
+          },
+          "title": "Ontology-grounded knowledge graphs for mitigating hallucinations in large language models for clinical question answering",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/18ba561e1fe95524da6a2958e5b9b130ef0803de",
+          "venue": "Journal of Biomedical Informatics",
+          "year": 2026
+        },
+        {
+          "abstract": "Large Language Models (LLMs) demonstrate remarkable capabilities, yet struggle with hallucination and outdated knowledge when tasked with complex knowledge reasoning, resulting in factually incorrect outputs. Previous studies have attempted to mitigate it by retrieving factual knowledge from large-scale knowledge graphs (KGs) to assist LLMs in logical reasoning and prediction of answers. However, this kind of approach often introduces noise and irrelevant data, especially in situations with extensive context from multiple knowledge aspects. In this way, LLM attention can be potentially mislead from question and relevant information. In our study, we introduce an Adaptive Multi-Aspect Retrieval-augmented over KGs (Amar) framework. This method retrieves knowledge including entities, relations, and subgraphs, and converts each piece of retrieved text into prompt embeddings. The Amar framework comprises two key sub-components: 1) a self-alignment module that aligns commonalities among entities, relations, and subgraphs to enhance retrieved text, thereby reducing noise interference; 2) a relevance gating module that employs a soft gate to learn the relevance score between question and multi-aspect retrieved data, to determine which information should be used to enhance LLMs' output, or even filtered altogether. Our method has achieved state-of-the-art performance on two common datasets, WebQSP and CWQ, showing a 1.9% improvement in accuracy over its best competitor and a 6.6% improvement in logical form generation over a method that directly uses retrieved text as context prompts. These results demonstrate the effectiveness of Amar in improving the reasoning of LLMs.",
+          "authors": [
+            "Derong Xu",
+            "Xinhang Li",
+            "Ziheng Zhang",
+            "Zhenxi Lin",
+            "Zhihong Zhu",
+            "Zhi Zheng",
+            "Xian Wu",
+            "Xiangyu Zhao",
+            "Tong Xu",
+            "Enhong Chen"
+          ],
+          "canonical_id": "oa:W4409363066",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This method retrieves knowledge including entities, relations, and subgraphs, and converts each piece of retrieved text into prompt embeddings.",
+                "original_quote": "This method retrieves knowledge including entities, relations, and subgraphs, and converts each piece of retrieved text into prompt embeddings.",
+                "page": null,
+                "quote": "This method retrieves knowledge including entities, relations, and subgraphs, and converts each piece of retrieved text into prompt embeddings.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4409363066",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a retrieval-augmented KGQA framework using prompt embeddings and gating modules, but it does not explicitly state whether the language model is fine-tuned. The absence of an explicit fine-tuning mention is insufficient to confirm that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 105,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1609/aaai.v39i24.34747",
+          "fulltext": {
+            "oa_url": "https://ojs.aaai.org/index.php/AAAI/article/download/34747/36902",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04914104603536214,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4409363066"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "Harnessing Large Language Models for Knowledge Graph Question Answering via Adaptive Multi-Aspect Retrieval-Augmentation",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4409363066",
+          "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+          "year": 2025
+        },
+        {
+          "abstract": "Advancements in natural language processing have revolutionized the way we can interact with digital information systems, such as databases, making them more accessible. However, challenges persist, especially when accuracy is critical, as in the biomedical domain. A key issue is the hallucination problem, where models generate information unsupported by the underlying data, potentially leading to dangerous misinformation. This paper presents a novel approach designed to bridge this gap by combining Large Language Models (LLM) and Knowledge Graphs (KG) to improve the accuracy and reliability of question-answering systems, on the example of a biomedical KG. Built on the LangChain framework, our method incorporates a query checker that ensures the syntactical and semantic validity of LLM-generated queries, which are then used to extract information from a Knowledge Graph, substantially reducing errors like hallucinations. We evaluated the overall performance using a new benchmark dataset of 50 biomedical questions, testing several LLMs, including GPT-4 Turbo and llama3:70b. Our results indicate that while GPT-4 Turbo outperforms other models in generating accurate queries, open-source models like llama3:70b show promise with appropriate prompt engineering. To make this approach accessible, a user-friendly web-based interface has been developed, allowing users to input natural language queries, view generated and corrected Cypher queries, and verify the resulting paths for accuracy. Overall, this hybrid approach effectively addresses common issues such as data gaps and hallucinations, offering a reliable and intuitive solution for question answering systems. The source code for generating the results of this paper and for the user-interface can be found in our Git repository: https://git.zib.de/lpusch/cyphergenkg-gui",
+          "authors": [
+            "Larissa Pusch",
+            "T. Conrad"
+          ],
+          "canonical_id": "s2:62a343e4230b01e2d369d41d10f19b63c4d648e0",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our results indicate that while GPT-4 Turbo outperforms other models in generating accurate queries, open-source models like llama3:70b show promise with appropriate prompt engineering.",
+                "original_quote": "Our results indicate that while GPT-4 Turbo outperforms other models in generating accurate queries, open-source models like llama3:70b show promise with appropriate prompt engineering.",
+                "page": null,
+                "quote": "Our results indicate that while GPT-4 Turbo outperforms other models in generating accurate queries, open-source models like llama3:70b show promise with appropriate prompt engineering.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/62a343e4230b01e2d369d41d10f19b63c4d648e0",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions prompt engineering and LLM query generation but does not explicitly state whether the language model is fine-tuned; absence of the term fine-tuning is insufficient to conclude the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 21,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2409.04181",
+          "fulltext": null,
+          "rrf_score": 0.046979651660198206,
+          "source_ids": {
+            "semantic_scholar": "62a343e4230b01e2d369d41d10f19b63c4d648e0"
+          },
+          "source_ranks": {
+            "semantic_scholar": 2
+          },
+          "title": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/62a343e4230b01e2d369d41d10f19b63c4d648e0",
+          "venue": "arXiv.org",
+          "year": 2024
+        },
+        {
+          "abstract": "Large language models (LLMs) have demonstrated remarkable performance on question-answering (QA) tasks because of their superior capabilities in natural language understanding and generation. However, LLM-based QA struggles with complex QA tasks due to poor reasoning capacity, outdated knowledge, and hallucinations. Several recent works synthesize LLMs and knowledge graphs (KGs) for QA to address the above challenges. In this survey, we propose a new structured taxonomy that categorizes the methodology of synthesizing LLMs and KGs for QA according to the categories of QA and the KG’s role when integrating with LLMs. We systematically survey state-of-the-art methods in synthesizing LLMs and KGs for QA and compare and analyze these approaches in terms of strength, limitations, and KG requirements. We then align the approaches with QA and discuss how these approaches address the main challenges of different complex QA. Finally, we summarize the advancements, evaluation metrics, and benchmark datasets and highlight open challenges and opportunities.",
+          "authors": [
+            "Chuangtao Ma",
+            "Yongrui Chen",
+            "Tianxing Wu",
+            "Arijit Khan",
+            "Haofen Wang"
+          ],
+          "canonical_id": "oa:W4416035709",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We systematically survey state-of-the-art methods in synthesizing LLMs and KGs for QA and compare and analyze these approaches in terms of strength, limitations, and KG requirements.",
+                "original_quote": "We systematically survey state-of-the-art methods in synthesizing LLMs and KGs for QA and compare and analyze these approaches in terms of strength, limitations, and KG requirements.",
+                "page": null,
+                "quote": "We systematically survey state-of-the-art methods in synthesizing LLMs and KGs for QA and compare and analyze these approaches in terms of strength, limitations, and KG requirements.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4416035709",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a survey of LLM-KG QA methods but does not state whether the surveyed or proposed approaches include fine-tuning the language model; absence of the term is not enough to satisfy the exclusion.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 105,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.emnlp-main.1249",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.emnlp-main.1249.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0703411799892291,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416035709",
+            "semantic_scholar": "b75edc38e07900ca1f5d77735fae656803ccd2c5"
+          },
+          "source_ranks": {
+            "openalex": 6,
+            "semantic_scholar": 11
+          },
+          "title": "Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4416035709",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2025
+        },
+        {
+          "abstract": "The contemporary LLMs are prone to producing hallucinations, stemming mainly from the knowledge gaps within the models. To address this critical limitation, researchers employ diverse strategies to augment the LLMs by incorporating external knowledge, aiming to reduce hallucinations and enhance reasoning accuracy. Among these strategies, leveraging knowledge graphs as a source of external information has demonstrated promising results. In this survey, we comprehensively review these knowledge-graph-based augmentation techniques in LLMs, focusing on their efficacy in mitigating hallucinations. We systematically categorize these methods into three overarching groups, offering methodological comparisons and performance evaluations. Lastly, this survey explores the current trends and challenges associated with these techniques and outlines potential avenues for future research in this emerging field.",
+          "authors": [
+            "Garima Agrawal",
+            "Tharindu Kumarage",
+            "Zeyad Alghamdi",
+            "Huan Liu"
+          ],
+          "canonical_id": "oa:W4401043168",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this survey, we comprehensively review these knowledge-graph-based augmentation techniques in LLMs, focusing on their efficacy in mitigating hallucinations.",
+                "original_quote": "In this survey, we comprehensively review these knowledge-graph-based augmentation techniques in LLMs, focusing on their efficacy in mitigating hallucinations.",
+                "page": null,
+                "quote": "In this survey, we comprehensively review these knowledge-graph-based augmentation techniques in LLMs, focusing on their efficacy in mitigating hallucinations.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4401043168",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a survey of knowledge-graph-based augmentation techniques for LLMs but does not specify whether any surveyed or discussed approaches fine-tune the language model. The absence of an explicit mention of fine-tuning is not sufficient to establish that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 354,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.naacl-long.219",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.naacl-long.219.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05818744813354907,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4401043168",
+            "semantic_scholar": "ec67d5f0e236f23c6b48b926f9e25db52194dd71"
+          },
+          "source_ranks": {
+            "openalex": 3,
+            "semantic_scholar": 13
+          },
+          "title": "Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4401043168",
+          "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+          "year": 2024
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Wenyu Huang",
+            "Guancheng Zhou",
+            "Mirella Lapata",
+            "Pavlos Vougiouklis",
+            "Sébastien Montella",
+            "Jeff Z. Pan"
+          ],
+          "canonical_id": "oa:W4410218224",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is null, so there is no evidence to determine whether the paper fine-tunes the language model.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 45,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1016/j.knosys.2025.113648",
+          "fulltext": {
+            "oa_url": "https://www.research.ed.ac.uk/files/632497620/HuangEtalKBS2024PromptingLargeLanguageModels.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0419284934013319,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4410218224"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Prompting large language models with knowledge graphs for question answering involving long-tail facts",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4410218224",
+          "venue": "Knowledge-Based Systems",
+          "year": 2025
+        },
+        {
+          "abstract": "To address the issues of insufficient knowledge and hallucination in Large Language Models (LLMs), numerous studies have explored integrating LLMs with Knowledge Graphs (KGs). However, these methods are typically evaluated on conventional Knowledge Graph Question Answering (KGQA) with complete KGs, where all factual triples required for each question are entirely covered by the given KG. In such cases, LLMs primarily act as an agent to find answer entities within the KG, rather than effectively integrating the internal knowledge of LLMs and external knowledge sources such as KGs. In fact, KGs are often incomplete to cover all the knowledge required to answer questions. To simulate these real-world scenarios and evaluate the ability of LLMs to integrate internal and external knowledge, we propose leveraging LLMs for QA under Incomplete Knowledge Graph (IKGQA), where the provided KG lacks some of the factual triples for each question, and construct corresponding datasets. To handle IKGQA, we propose a training-free method called Generate-on-Graph (GoG), which can generate new factual triples while exploring KGs. Specifically, GoG performs reasoning through a Thinking-Searching-Generating framework, which treats LLM as both Agent and KG in IKGQA. Experimental results on two datasets demonstrate that our GoG outperforms all previous methods.",
+          "authors": [
+            "Yao Xu",
+            "Shizhu He",
+            "Jiabei Chen",
+            "Zihao Wang",
+            "Yangqiu Song",
+            "Hanghang Tong",
+            "Guang Liu",
+            "Jun Zhao",
+            "Kang Liu"
+          ],
+          "canonical_id": "oa:W4404782436",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: transport_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 164,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.1023",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.emnlp-main.1023.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04993245832447154,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404782436"
+          },
+          "source_ranks": {
+            "openalex": 19
+          },
+          "title": "Generate-on-Graph: Treat LLM as both Agent and KG for Incomplete Knowledge Graph Question Answering",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4404782436",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2024
+        },
+        {
+          "abstract": "Recent works integrating Knowledge Graphs (KGs) have shown promising improvements in enhancing the reasoning capabilities of Large Language Models (LLMs). However, existing benchmarks primarily focus on closed-ended tasks, leaving a gap in evaluating performance on more complex, real-world scenarios. This limitation also hinders a thorough assessment of KGs' potential to reduce hallucinations in LLMs. To address this, we introduce OKGQA, a new benchmark specifically designed to evaluate LLMs augmented with KGs in open-ended, real-world question answering settings. OKGQA reflects practical complexities through diverse question types and incorporates metrics to quantify both hallucination rates and reasoning improvements in LLM+KG models. To consider the scenarios in which KGs may contain varying levels of errors, we propose a benchmark variant, OKGQA-P, to assess model performance when the semantics and structure of KGs are deliberately perturbed and contaminated. In this paper, we aims to (1) explore whether KGs can make LLMs more trustworthy in an open-ended setting, and (2) conduct a comparative analysis to shed light on method design. We believe this study can facilitate a more complete performance comparison and encourages continuous improvement in integrating KGs with LLMs to mitigate hallucination, and make LLMs more trustworthy. Code and data are released at https://github.com/Y-Sui/OKGQA.",
+          "authors": [
+            "Yuan Sui",
+            "Yu-Fei He",
+            "Zifeng Ding",
+            "Bryan Hooi"
+          ],
+          "canonical_id": "s2:89fccb4b70d0a072d9c874dddfab0afb3676d1b8",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 39,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2410.08085",
+          "fulltext": null,
+          "rrf_score": 0.04370458406106515,
+          "source_ids": {
+            "semantic_scholar": "89fccb4b70d0a072d9c874dddfab0afb3676d1b8"
+          },
+          "source_ranks": {
+            "semantic_scholar": 3
+          },
+          "title": "Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study over Open-ended Question Answering",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/89fccb4b70d0a072d9c874dddfab0afb3676d1b8",
+          "venue": "Annual Meeting of the Association for Computational Linguistics",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2023",
+            "text": "published from 2023 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(approaches that fine-tune the language model)",
+            "text": "exclude papers that use approaches that fine-tune the language model"
+          }
+        ],
+        "original_query": "Papers since 2023 using knowledge graphs to reduce hallucinations in question answering, excluding approaches that fine-tune the language model",
+        "topical_intent": "Papers since 2023 using knowledge graphs to reduce hallucinations in question answering, excluding approaches that fine-tune the language model"
+      },
+      "replay_url": "/v1/replay/run_20261127T050302Z_fc151970",
+      "run_id": "run_20261127T050302Z_fc151970",
+      "variant": "baseline_abs",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure.",
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (1 paper(s) unverified (oa:W4404782436: verifier unavailable: transport_error; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-comp-01",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T050302Z_fc151970",
+  "saved_at": "2026-11-27T05:03:02.738269+00:00",
+  "sha256": "cddd07110001462f6e3f5fbce0b289bc8e3c9ace195847d7efa6310d9c3af604"
+}

@@ -1,0 +1,31 @@
+{
+  "candidate_pool_sha256": "0ffd21d5a27780a5b91217fb7c39f149ec3c18d0f769b316c76f2c528f81987a",
+  "category_counts": {
+    "compositional": 2,
+    "emerging": 1,
+    "metadata": 2,
+    "navigational": 2,
+    "negative": 3,
+    "simple_semantic": 2
+  },
+  "created_at_utc": "2026-11-24T05:05:28.077915+00:00",
+  "provider_scope": "openalex_only",
+  "query_count": 12,
+  "query_file_sha256": "7a03d3e82fc73c756ca563535ca24a279cd9217915735cc9d85c63f4661ecffc",
+  "query_pair_counts": {
+    "dev-comp-01": 4,
+    "dev-comp-02": 4,
+    "dev-emerging-01": 4,
+    "dev-meta-01": 4,
+    "dev-meta-02": 4,
+    "dev-nav-01": 4,
+    "dev-nav-02": 4,
+    "dev-negative-01": 4,
+    "dev-negative-02": 4,
+    "dev-negative-03": 4,
+    "dev-simple-01": 4,
+    "dev-simple-02": 4
+  },
+  "query_text_changed_after_collection": false,
+  "schema_version": "dev-queries/1.0"
+}

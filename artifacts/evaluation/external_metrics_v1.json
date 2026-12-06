@@ -1,0 +1,87 @@
+{
+  "per_query": {
+    "test-comp-02": {
+      "agent_refine": {
+        "nDCG@10": 0.5857,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 10
+      },
+      "asta": {
+        "nDCG@10": 0.8985,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 9
+      }
+    },
+    "test-neg-01": {
+      "agent_refine": {
+        "nDCG@10": 0.1394,
+        "P@5": 0.0,
+        "QuerySuccess@5": 0.0,
+        "judged_top10": 10
+      },
+      "asta": {
+        "nDCG@10": 0.9445,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 10
+      }
+    },
+    "test-neg-03": {
+      "agent_refine": {
+        "nDCG@10": 0.5179,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 10
+      },
+      "asta": {
+        "nDCG@10": 0.8735,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 9
+      }
+    },
+    "test-simple-01": {
+      "agent_baseline_abs": {
+        "nDCG@10": 0.7715,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 10
+      },
+      "agent_refine": {
+        "nDCG@10": 0.7715,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 10
+      },
+      "asta": {
+        "nDCG@10": 0.5701,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0,
+        "judged_top10": 7
+      }
+    }
+  },
+  "per_arm_mean": {
+    "agent_refine": {
+      "n": 4,
+      "nDCG@10": 0.5036,
+      "P@5": 0.6,
+      "QuerySuccess@5": 0.75
+    },
+    "asta": {
+      "n": 4,
+      "nDCG@10": 0.8216,
+      "P@5": 0.95,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_baseline_abs": {
+      "n": 1,
+      "nDCG@10": 0.7715,
+      "P@5": 1.0,
+      "QuerySuccess@5": 1.0
+    }
+  },
+  "note": "pilot subset only; P@5 and QuerySuccess@5 use grade>=2 as relevant; nDCG uses gain 2^grade-1 over the query's deduplicated pool as ideal"
+}

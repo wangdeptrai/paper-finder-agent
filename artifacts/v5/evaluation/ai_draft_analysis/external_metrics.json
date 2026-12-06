@@ -1,0 +1,258 @@
+{
+  "per_query": {
+    "test-comp-01": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8703,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8703,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8741,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-02": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-03": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9084,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9084,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9084,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-04": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8382,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8588,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8269,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-01": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6993,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7749,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8522,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-02": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9621,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.775,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-03": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-04": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8038,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7954,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6192,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    }
+  },
+  "per_arm_mean": {
+    "agent_baseline_abs": {
+      "n": 8,
+      "nDCG@10": 0.8565,
+      "P@5": 0.85,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_generic_fulltext": {
+      "n": 8,
+      "nDCG@10": 0.8962,
+      "P@5": 0.85,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_refine": {
+      "n": 8,
+      "nDCG@10": 0.8471,
+      "P@5": 0.825,
+      "QuerySuccess@5": 1.0
+    }
+  },
+  "note": "relevant = grade >= 2; nDCG gain 2^grade-1, ideal = judged pool of the query; point values only for rankings with no unjudged item in the top 10",
+  "common_query_means": {
+    "agent_baseline_abs|agent_generic_fulltext": {
+      "n": 8,
+      "nDCG@10": [
+        0.8565,
+        0.8962
+      ],
+      "P@5": [
+        0.85,
+        0.85
+      ]
+    },
+    "agent_baseline_abs|agent_refine": {
+      "n": 8,
+      "nDCG@10": [
+        0.8565,
+        0.8471
+      ],
+      "P@5": [
+        0.85,
+        0.825
+      ]
+    },
+    "agent_generic_fulltext|agent_refine": {
+      "n": 8,
+      "nDCG@10": [
+        0.8962,
+        0.8471
+      ],
+      "P@5": [
+        0.85,
+        0.825
+      ]
+    }
+  },
+  "label_provenance": {
+    "label_files": [
+      "artifacts\\v5\\evaluation\\ai_labels_for_owner_review.jsonl"
+    ],
+    "annotators": {
+      "gateway_Qwen/Qwen3.8-Flash-Next-FP8_pass1": 50,
+      "gateway_qwen3.5:4b_pass1": 33,
+      "ai_researcher_pass1": 3,
+      "ai_unresolved": 3,
+      "gateway_degraded_fallback": 2
+    },
+    "pool_pairs": 91,
+    "labeled_pairs": 91
+  }
+}

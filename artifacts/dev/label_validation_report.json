@@ -1,0 +1,28 @@
+{
+  "pair_count": 48,
+  "annotation_count": 48,
+  "annotators": [
+    "ai_annotator_A"
+  ],
+  "missing_labels": 0,
+  "unexpected_labels": 0,
+  "state_distribution": {
+    "contradicted": 13,
+    "no_violation_found": 5,
+    "supported": 15,
+    "unknown": 13,
+    "unreadable": 1,
+    "violated": 1
+  },
+  "topical_distribution": {
+    "0": 7,
+    "1": 20,
+    "2": 15,
+    "3": 6
+  },
+  "locator_stats": {
+    "valid": 13,
+    "invalid": 0
+  },
+  "problems": []
+}

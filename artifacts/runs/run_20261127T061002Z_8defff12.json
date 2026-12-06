@@ -1,0 +1,653 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 26617,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-neg-01",
+    "response": {
+      "action_trace": [
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "oa:W4382310450"
+          ],
+          "eval_tokens": 26617,
+          "fulltexts_opened": 0,
+          "model_calls": 10,
+          "passages_judged": 0,
+          "reason": "budget exhausted before full-text inspection"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 26617,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Artificial intelligence (AI) has acquired notorious relevance in modern computing as it effectively solves complex tasks traditionally done by humans. AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data. These characteristics are applicable in many activities that human find laborious or repetitive, as is the case of the analysis of scientific literature. Manually preparing and writing a systematic literature review (SLR) takes considerable time and effort, since it requires planning a strategy, conducting the literature search and analysis, and reporting the findings. Depending on the area under study, the number of papers retrieved can be of hundreds or thousands, meaning that filtering those relevant ones and extracting the key information becomes a costly and error-prone process. However, some of the involved tasks are repetitive and, therefore, subject to automation by means of AI. In this paper, we present a survey of AI techniques proposed in the last 15 years to help researchers conduct systematic analyses of scientific literature. We describe the tasks currently supported, the types of algorithms applied, and available tools proposed in 34 primary studies. This survey also provides a historical perspective of the evolution of the field and the role that humans can play in an increasingly automated SLR process.",
+          "authors": [
+            "José de la Torre-López",
+            "Aurora Ramírez",
+            "José Raúl Romero"
+          ],
+          "canonical_id": "oa:W4382310450",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data.",
+                "original_quote": "AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data.",
+                "page": null,
+                "quote": "AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4382310450",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions AI methods that learn from data and describes algorithms applied in primary studies, but it does not specify whether those methods require relevance judgments or labeled training data. The absence of an explicit statement is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 294,
+          "doctype": "review",
+          "doi": "https://doi.org/10.1007/s00607-023-01181-x",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s00607-023-01181-x.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04222971603816727,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4382310450"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "Artificial intelligence to automate the systematic review of scientific literature",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4382310450",
+          "venue": "Computing",
+          "year": 2023
+        },
+        {
+          "abstract": "We study the ability of LLMs to generate feedback for scientific papers and develop MARG, a feedback generation approach using multiple LLM instances that engage in internal discussion. By distributing paper text across agents, MARG can consume the full text of papers beyond the input length limitations of the base LLM, and by specializing agents and incorporating sub-tasks tailored to different comment types (experiments, clarity, impact) it improves the helpfulness and specificity of feedback. In a user study, baseline methods using GPT-4 were rated as producing generic or very generic comments more than half the time, and only 1.7 comments per paper were rated as good overall in the best baseline. Our system substantially improves the ability of GPT-4 to generate specific and helpful feedback, reducing the rate of generic comments from 60% to 29% and generating 3.7 good comments per paper (a 2.2x improvement).",
+          "authors": [
+            "Mike D’Arcy",
+            "Tom Hope",
+            "Larry Birnbaum",
+            "Doug Downey"
+          ],
+          "canonical_id": "oa:W4390784029",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In a user study, baseline methods using GPT-4 were rated as producing generic or very generic comments more than half the time, and only 1.7 comments per paper were rated as good overall in the best baseline.",
+                "original_quote": "In a user study, baseline methods using GPT-4 were rated as producing generic or very generic comments more than half the time, and only 1.7 comments per paper were rated as good overall in the best baseline.",
+                "page": null,
+                "quote": "In a user study, baseline methods using GPT-4 were rated as producing generic or very generic comments more than half the time, and only 1.7 comments per paper were rated as good overall in the best baseline.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4390784029",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions a user study with ratings of generated comments, but it does not specify whether the method requires relevance judgments or labeled training data; absence of explicit terms is insufficient to conclude no violation.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 216,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2401.04259",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2401.04259",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.031772597366707477,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4390784029"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "MARG: Multi-Agent Review Generation for Scientific Papers",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4390784029",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Conducting literature reviews for scientific papers is essential for understanding research, its limitations, and building on existing work. It is a tedious task which makes an automatic literature review generator appealing. Unfortunately, many existing works that generate such reviews using Large Language Models (LLMs) have significant limitations. They tend to hallucinate-generate non-factual information-and ignore the latest research they have not been trained on. To address these limitations, we propose a toolkit that operates on Retrieval Augmented Generation (RAG) principles, specialized prompting and instructing techniques with the help of LLMs. Our system first initiates a web search to retrieve relevant papers by summarizing user-provided abstracts into keywords using an off-the-shelf LLM. Authors can enhance the search by supplementing it with relevant papers or keywords, contributing to a tailored retrieval process. Second, the system re-ranks the retrieved papers based on the user-provided abstract. Finally, the related work section is generated based on the re-ranked results and the abstract. There is a substantial reduction in time and effort for literature review compared to traditional methods, establishing our toolkit as an efficient alternative. Our project page including the demo and toolkit can be accessed here: https://litllm.github.io",
+          "authors": [
+            "Shubham Agarwal",
+            "Sahu, Gaurav",
+            "Puri, Abhay",
+            "Issam Laradji",
+            "Dvijotham, Krishnamurthy DJ",
+            "Stanley, Jason",
+            "Laurent Charlin",
+            "Christopher Pal"
+          ],
+          "canonical_id": "oa:W4391591686",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: missing_response_text",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 144,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2402.01788",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2402.01788",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06305129774462373,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391591686"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "LitLLM: A Toolkit for Scientific Literature Review",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4391591686",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Literature reviews are an essential component of scientific research, but they remain time-intensive and challenging to write, especially due to the recent influx of research papers. This paper explores the zero-shot abilities of recent Large Language Models (LLMs) in assisting with the writing of literature reviews based on an abstract. We decompose the task into two components: 1. Retrieving related works given a query abstract, and 2. Writing a literature review based on the retrieved results. We analyze how effective LLMs are for both components. For retrieval, we introduce a novel two-step search strategy that first uses an LLM to extract meaningful keywords from the abstract of a paper and then retrieves potentially relevant papers by querying an external knowledge base. Additionally, we study a prompting-based re-ranking mechanism with attribution and show that re-ranking doubles the normalized recall compared to naive search methods, while providing insights into the LLM's decision-making process. In the generation phase, we propose a two-step approach that first outlines a plan for the review and then executes steps in the plan to generate the actual review. To evaluate different LLM-based literature review methods, we create test sets from arXiv papers using a protocol designed for rolling use with newly released LLMs to avoid test set contamination in zero-shot evaluations. We release this evaluation protocol to promote additional research and development in this regard. Our empirical results suggest that LLMs show promising potential for writing literature reviews when the task is decomposed into smaller components of retrieval and planning. Our project page including a demonstration system and toolkit can be accessed here: https://litllm.github.io.",
+          "authors": [
+            "Shubham Agarwal",
+            "Gaurav Sahu",
+            "Abhay Puri",
+            "Issam Laradji",
+            "Krishnamurthy Dvijotham",
+            "Jason Stanley",
+            "Laurent Charlin",
+            "Christopher Pal"
+          ],
+          "canonical_id": "oa:W4405713902",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 71,
+          "doctype": "article",
+          "doi": "https://doi.org/10.48550/arxiv.2412.15249",
+          "fulltext": {
+            "oa_url": "https://openreview.net/pdf?id=heeJqQXKg7",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04763123072934589,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4405713902"
+          },
+          "source_ranks": {
+            "openalex": 17
+          },
+          "title": "LitLLMs, LLMs for Literature Review: Are we there yet?",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4405713902",
+          "venue": "Transactions on machine learning research",
+          "year": 2025
+        },
+        {
+          "abstract": "Seeking answers to questions within long scientific research articles is a crucial area of study that aids readers in quickly addressing their inquiries. However, existing question-answering (QA) datasets based on scientific papers are limited in scale and focus solely on textual content. We introduce SPIQA (Scientific Paper Image Question Answering), the first large-scale QA dataset specifically designed to interpret complex figures and tables within the context of scientific research articles across various domains of computer science. Leveraging the breadth of expertise and ability of multimodal large language models (MLLMs) to understand figures, we employ automatic and manual curation to create the dataset. We craft an information-seeking task on interleaved images and text that involves multiple images covering plots, charts, tables, schematic diagrams, and result visualizations. SPIQA comprises 270K questions divided into training, validation, and three different evaluation splits. Through extensive experiments with 12 prominent foundational models, we evaluate the ability of current multimodal systems to comprehend the nuanced aspects of research articles. Additionally, we propose a Chain-of-Thought (CoT) evaluation strategy with in-context retrieval that allows fine-grained, step-by-step assessment and improves model performance. We further explore the upper bounds of performance enhancement with additional textual information, highlighting its promising potential for future research and the dataset's impact on revolutionizing how we interact with scientific literature.",
+          "authors": [
+            "Shraman Pramanick",
+            "Rama Chellappa",
+            "Subhashini Venugopalan"
+          ],
+          "canonical_id": "oa:W4415795341",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 154,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.52202/079017-3773",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.52202/079017-3773",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.03969404248749642,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415795341"
+          },
+          "source_ranks": {
+            "openalex": 11
+          },
+          "title": "SPIQA: A Dataset for Multimodal Question Answering on Scientific Papers",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4415795341",
+          "venue": "neural information processing systems",
+          "year": 2024
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Yi Zhao",
+            "Chengzhi Zhang"
+          ],
+          "canonical_id": "oa:W4406854761",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 54,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s11192-025-05234-0",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2501.17456",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.02426593892516539,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4406854761"
+          },
+          "source_ranks": {
+            "openalex": 16
+          },
+          "title": "A review on the novelty measurements of academic papers",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4406854761",
+          "venue": "Scientometrics",
+          "year": 2025
+        },
+        {
+          "abstract": "Because the number of scientific publications in most disciplines is expanding rapidly, traditional academic search engines can hardly satisfy scholars’ need to retrieve and assimilate the information they are looking for. In this study we investigate a new summarization problem: creating a synopsis “Literature Review” of a collection of candidate cited papers in response to a query, via different methods and indicators. In more detail, we compare the use of different methods and indicators for generating citation clusters and summarized reviews by analyzing publication abstracts, citation contexts, and co-cite relationships. We also validate the usefulness of a user’s query during this process by comparing query-dependent and query-independent clustering and summarization. One interesting outcome of this study is that citation contexts are more suitable for clustering related papers, whereas abstracts are more accurate for generating longer review-like summaries. The initial user query is also helpful for enhancing clustering and summarization performance.",
+          "authors": [
+            "Lin Zhang"
+          ],
+          "canonical_id": "oa:W2551078513",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2016",
+              "state": "contradicted"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we compare the use of different methods and indicators for generating citation clusters and summarized reviews by analyzing publication abstracts, citation contexts, and co-cite relationships.",
+                "original_quote": "we compare the use of different methods and indicators for generating citation clusters and summarized reviews by analyzing publication abstracts, citation contexts, and co-cite relationships.",
+                "page": null,
+                "quote": "we compare the use of different methods and indicators for generating citation clusters and summarized reviews by analyzing publication abstracts, citation contexts, and co-cite relationships.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W2551078513",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions comparing methods and indicators for clustering and summarization, but it does not specify whether those methods require relevance judgments or labeled training data. Absence of such terms is not sufficient to conclude the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 2,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.9776/16147",
+          "fulltext": {
+            "oa_url": "https://www.ideals.illinois.edu/items/91537/bitstreams/238101/data.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05391424614874567,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2551078513"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "Synopsizing \"Literature Review\" for Scientific Publications",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W2551078513",
+          "venue": "iConference",
+          "year": 2016
+        },
+        {
+          "abstract": "Paper aims The purpose of the paper is to offer guidance regarding how to write a Literature Review for empirical papers, that provides adequate background and convincing support. The literature review plays the fundamental role of unveiling the theory, or theories, that underpin the paper argument, sets its limits, and defines and clarifies the main concepts that will be used in the empirical sections of the text. Originality Most papers and books focus on literature review as full articles (systematic reviews, meta analyses and critical analyses) or dissertation, chapters, this paper is focused on literature review for an empirical article. Research method It is a theoretical essay. Main findings The paper summarizes the main steps for performing a literature review and guides how to organize the analyzed literature. Implications for theory and practice Well-crafted literature reviews are the cornerstone of good papers, and this paper offers some guidance on how to write good reviews for empirical papers, and, as a consequence, to produce better quality texts.",
+          "authors": [
+            "Davi Nakano",
+            "Jorge Muniz"
+          ],
+          "canonical_id": "oa:W2794315859",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2018",
+              "state": "contradicted"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Research method It is a theoretical essay.",
+                "original_quote": "Research method It is a theoretical essay.",
+                "page": null,
+                "quote": "Research method It is a theoretical essay.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W2794315859",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract states the research method is a theoretical essay, which does not indicate use of methods requiring relevance judgments or labeled training data.",
+              "state": "no_violation_found"
+            }
+          ],
+          "citation_count": 216,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1590/0103-6513.20170086",
+          "fulltext": {
+            "oa_url": "http://www.scielo.br/pdf/prod/v28/0103-6513-prod-28-e20170086.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04188469573898565,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2794315859"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "Writing the literature review for empirical papers",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W2794315859",
+          "venue": "Production",
+          "year": 2018
+        },
+        {
+          "abstract": "Purpose The purpose of this paper is to provide empirical insight into the use of the term and concept of grey literature in recent scientific papers. Design/methodology/approach The author conducted a scientometric analysis with Scopus data on 1,606 papers mentioning grey (or gray) literature published in 2018. Additionally, the author analysed the evolution between 1999 and 2018, and performed a content analysis on a random subsample of 70 papers in open access. Findings The percentage of papers that mention grey literature is low (0.05%) but steadily rising. They are from over 100 countries and a long tail of institutions, covering, namely, medical and health sciences and related topics. The dominant document type is systematic reviews, defining grey literature generally thought of as “unpublished”, “not peer reviewed” and “not in databases” and meaning, most of the time, all kinds of reports and conference papers. A large variety of sources and options on how to retrieve grey literature is mentioned, including Google and Google Scholar, specialised digital libraries, relevant websites, handsearching in bibliographic references and contact with experts in the field. Research limitations/implications The study is limited to papers indexed in the Scopus database, mainly journals, written in English, with a bias in favour of medical and life sciences. Originality/value There is no recent study on the real usage of the term of grey literature in a large sample of academic papers.",
+          "authors": [
+            "Joachim Schöpfel",
+            "Hélène Prost"
+          ],
+          "canonical_id": "oa:W3011425854",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2020",
+              "state": "contradicted"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "The author conducted a scientometric analysis with Scopus data on 1,606 papers mentioning grey (or gray) literature published in 2018. Additionally, the author analysed the evolution between 1999 and 2018, and performed a content analysis on a random subsample of 70 papers in open access.",
+                "original_quote": "The author conducted a scientometric analysis with Scopus data on 1,606 papers mentioning grey (or gray) literature published in 2018. Additionally, the author analysed the evolution between 1999 and 2018, and performed a content analysis on a random subsample of 70 papers in open access.",
+                "page": null,
+                "quote": "The author conducted a scientometric analysis with Scopus data on 1,606 papers mentioning grey (or gray) literature published in 2018. Additionally, the author analysed the evolution between 1999 and 2018, and performed a content analysis on a random subsample of 70 papers in open access.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3011425854",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes scientometric analysis and content analysis, but it does not explicitly state whether the methods require relevance judgments or labeled training data, and absence of such terms is not sufficient to conclude the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 37,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1108/cc-12-2019-0044",
+          "fulltext": {
+            "oa_url": "https://hal.archives-ouvertes.fr/hal-02320699",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04087200321670529,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3011425854"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "How scientific papers mention grey literature: a scientometric study based on Scopus data",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W3011425854",
+          "venue": "Collection and Curation",
+          "year": 2020
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Zhi Hong",
+            "Logan T. Ward",
+            "Kyle Chard",
+            "Ben J. Blaiszik",
+            "Ian T Foster"
+          ],
+          "canonical_id": "oa:W3202771869",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2021",
+              "state": "contradicted"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is null, so it is impossible to determine whether the paper uses methods that require relevance judgments or labeled training data.",
+              "state": "unreadable"
+            }
+          ],
+          "citation_count": 103,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s11837-021-04902-9",
+          "fulltext": {
+            "oa_url": "https://www.osti.gov/servlets/purl/1869908",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.02700971483812782,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3202771869"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Challenges and Advances in Information Extraction from Scientific Literature: a Review",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W3202771869",
+          "venue": "JOM",
+          "year": 2021
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2023",
+            "text": "published from 2023 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(methods that require relevance judgments or labeled training data)",
+            "text": "exclude papers that use methods that require relevance judgments or labeled training data"
+          }
+        ],
+        "original_query": "Papers since 2023 on retrieving scientific papers for literature reviews, excluding methods that require relevance judgments or labeled training data",
+        "topical_intent": "Papers since 2023 on retrieving scientific papers for literature reviews, excluding methods that require relevance judgments or labeled training data"
+      },
+      "replay_url": "/v1/replay/run_20261127T061002Z_8defff12",
+      "run_id": "run_20261127T061002Z_8defff12",
+      "variant": "generic_fulltext",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure.",
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (1 paper(s) unverified (oa:W4391591686: verifier unavailable: missing_response_text; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-neg-01",
+    "variant": "generic_fulltext"
+  },
+  "run_id": "run_20261127T061002Z_8defff12",
+  "saved_at": "2026-11-27T06:10:02.821831+00:00",
+  "sha256": "287b2a291af7ca44dc31b98b2dad59cc411bd4405e9137b3f5d1cbf1a7ade16a"
+}

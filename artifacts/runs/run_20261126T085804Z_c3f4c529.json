@@ -1,0 +1,61 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 0,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 0,
+      "passages_judged": 0
+    },
+    "query_id": "test-simple-01",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 0,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 0,
+        "passages_judged": 0
+      },
+      "papers": [],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "semantic_scholar",
+          "status": "failed"
+        },
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "openalex",
+          "status": "failed"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Methods for detecting hallucinations in large language model outputs",
+        "topical_intent": "Methods for detecting hallucinations in large language model outputs"
+      },
+      "replay_url": "/v1/replay/run_20261126T085804Z_c3f4c529",
+      "run_id": "run_20261126T085804Z_c3f4c529",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-simple-01",
+    "variant": "refine"
+  },
+  "run_id": "run_20261126T085804Z_c3f4c529",
+  "saved_at": "2026-11-26T08:58:04.822491+00:00",
+  "sha256": "5bb2ae9e25e692953669468e46cdf00367d11c0ad12cd2c24aaed33fc52928f5"
+}

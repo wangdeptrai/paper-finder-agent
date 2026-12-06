@@ -1,0 +1,819 @@
+{
+  "per_query": {
+    "test-comp-01": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8851,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8851,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8092,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.8278,
+          0.8972
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7068,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-02": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.9364,
+          1.0
+        ]
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.9364,
+          1.0
+        ]
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.9364,
+          1.0
+        ]
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 2,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.6602,
+          0.7998
+        ]
+      }
+    },
+    "test-comp-03": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6112,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6112,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6112,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 2,
+        "P@5_bounds": [
+          0.8,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.8365,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.6022,
+          0.6756
+        ]
+      }
+    },
+    "test-comp-04": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5295,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5547,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5245,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.8888,
+          0.9621
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.1192,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-emerging-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          0.8,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.7983,
+          0.9371
+        ]
+      }
+    },
+    "test-emerging-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-meta-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5836,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          0.8,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.9052,
+          1.0
+        ]
+      }
+    },
+    "test-meta-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          0.6,
+          0.8
+        ],
+        "nDCG@10_bounds": [
+          0.6557,
+          0.8841
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          0.0,
+          0.2
+        ],
+        "nDCG@10_bounds": [
+          0.0761,
+          0.1745
+        ]
+      }
+    },
+    "test-meta-03": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 4,
+        "P@5_bounds": [
+          0.6,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.6749,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 5,
+        "P@5_bounds": [
+          0.4,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.5309,
+          0.9636
+        ]
+      }
+    },
+    "test-nav-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 9,
+        "P@5_bounds": [
+          0.2,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.2201,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 6,
+        "P@5_bounds": [
+          0.4,
+          0.8
+        ],
+        "nDCG@10_bounds": [
+          0.3528,
+          0.9354
+        ]
+      }
+    },
+    "test-nav-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 8,
+        "P@5_bounds": [
+          0.4,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.359,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 10,
+        "P@5_bounds": [
+          0.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "test-nav-03": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 7,
+        "P@5_bounds": [
+          0.4,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.3747,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 4,
+        "P@5_bounds": [
+          0.6,
+          0.6
+        ],
+        "nDCG@10_bounds": [
+          0.4998,
+          0.7827
+        ]
+      }
+    },
+    "test-neg-01": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7045,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6781,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6004,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9581,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 5,
+        "P@5_bounds": [
+          0.2,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.305,
+          0.8787
+        ]
+      }
+    },
+    "test-neg-02": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.9337,
+          1.0
+        ]
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          0.8,
+          0.8
+        ],
+        "nDCG@10_bounds": [
+          0.7477,
+          0.8113
+        ]
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 9,
+        "P@5_bounds": [
+          0.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.0694,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 8,
+        "P@5_bounds": [
+          0.4,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.3149,
+          1.0
+        ]
+      }
+    },
+    "test-neg-03": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 2,
+        "P@5_bounds": [
+          0.8,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.6222,
+          0.9207
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.8544,
+          0.9207
+        ]
+      }
+    },
+    "test-neg-04": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7628,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7556,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5916,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 9,
+        "P@5_bounds": [
+          0.2,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.1389,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 9,
+        "P@5_bounds": [
+          0.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.0784,
+          1.0
+        ]
+      }
+    },
+    "test-simple-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.775,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          0.8,
+          0.8
+        ],
+        "nDCG@10_bounds": [
+          0.7477,
+          0.8113
+        ]
+      }
+    },
+    "test-simple-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-simple-03": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 6,
+        "P@5_bounds": [
+          0.4,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.4698,
+          1.0
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 1,
+        "P@5_bounds": [
+          1.0,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.8709,
+          0.9371
+        ]
+      }
+    },
+    "test-simple-04": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 2,
+        "P@5_bounds": [
+          0.8,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.8001,
+          0.9636
+        ]
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 2,
+        "P@5_bounds": [
+          0.8,
+          1.0
+        ],
+        "nDCG@10_bounds": [
+          0.7527,
+          0.9552
+        ]
+      }
+    }
+  },
+  "per_arm_mean": {
+    "agent_baseline_abs": {
+      "n": 7,
+      "nDCG@10": 0.7464,
+      "P@5": 0.8571,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_generic_fulltext": {
+      "n": 6,
+      "nDCG@10": 0.7475,
+      "P@5": 0.8333,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_refine": {
+      "n": 6,
+      "nDCG@10": 0.6763,
+      "P@5": 0.8333,
+      "QuerySuccess@5": 1.0
+    },
+    "asta": {
+      "n": 7,
+      "nDCG@10": 0.8754,
+      "P@5": 0.9143,
+      "QuerySuccess@5": 1.0
+    },
+    "scholar_A_natural": {
+      "n": 4,
+      "nDCG@10": 0.7065,
+      "P@5": 0.8,
+      "QuerySuccess@5": 1.0
+    }
+  },
+  "note": "relevant = grade >= 2; nDCG gain 2^grade-1, ideal = judged pool of the query; point values only for rankings with no unjudged item in the top 10",
+  "common_query_means": {
+    "agent_baseline_abs|agent_generic_fulltext": {
+      "n": 6,
+      "nDCG@10": [
+        0.7356,
+        0.7475
+      ],
+      "P@5": [
+        0.8667,
+        0.8333
+      ]
+    },
+    "agent_baseline_abs|agent_refine": {
+      "n": 6,
+      "nDCG@10": [
+        0.7356,
+        0.6763
+      ],
+      "P@5": [
+        0.8667,
+        0.8333
+      ]
+    },
+    "agent_baseline_abs|asta": {
+      "n": 1,
+      "nDCG@10": [
+        0.7045,
+        0.9581
+      ],
+      "P@5": [
+        1.0,
+        1.0
+      ]
+    },
+    "agent_baseline_abs|scholar_A_natural": {
+      "n": 2,
+      "nDCG@10": [
+        0.7073,
+        0.413
+      ],
+      "P@5": [
+        0.8,
+        0.6
+      ]
+    },
+    "agent_generic_fulltext|agent_refine": {
+      "n": 6,
+      "nDCG@10": [
+        0.7475,
+        0.6763
+      ],
+      "P@5": [
+        0.8333,
+        0.8333
+      ]
+    },
+    "agent_generic_fulltext|asta": {
+      "n": 1,
+      "nDCG@10": [
+        0.6781,
+        0.9581
+      ],
+      "P@5": [
+        1.0,
+        1.0
+      ]
+    },
+    "agent_generic_fulltext|scholar_A_natural": {
+      "n": 2,
+      "nDCG@10": [
+        0.7199,
+        0.413
+      ],
+      "P@5": [
+        0.7,
+        0.6
+      ]
+    },
+    "agent_refine|asta": {
+      "n": 1,
+      "nDCG@10": [
+        0.6004,
+        0.9581
+      ],
+      "P@5": [
+        1.0,
+        1.0
+      ]
+    },
+    "agent_refine|scholar_A_natural": {
+      "n": 2,
+      "nDCG@10": [
+        0.6668,
+        0.413
+      ],
+      "P@5": [
+        0.7,
+        0.6
+      ]
+    },
+    "asta|scholar_A_natural": {
+      "n": 2,
+      "nDCG@10": [
+        1.0,
+        1.0
+      ],
+      "P@5": [
+        1.0,
+        1.0
+      ]
+    }
+  },
+  "label_provenance": {
+    "label_files": [
+      "artifacts\\v5\\full_20261130\\primary\\abstract_backed_labels_sensitivity.jsonl"
+    ],
+    "annotators": {
+      "gateway_qwen3.5:4b_pass1": 230,
+      "gateway_Qwen/Qwen3.8-Flash-Next-FP8_pass1": 68,
+      "ai_researcher_pass1": 24
+    },
+    "pool_pairs": 440,
+    "labeled_pairs": 322
+  }
+}

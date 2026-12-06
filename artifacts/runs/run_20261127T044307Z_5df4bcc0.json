@@ -1,0 +1,585 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 15869,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-nav-02",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W3036613886"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 15869,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Current Information Seeking (InfoSeeking) agents struggle to maintain focus and coherence during long-horizon exploration, as tracking search states, including planning procedure and massive search results, within one plain-text context is inherently fragile.To address this, we introduce Table-as-Search (TaS) , a structured planning framework that reformulates the InfoSeeking task as a Table Completion task.TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.This table precisely manages the search states: filled cells strictly record the history and search results, while empty cells serve as an explicit search plan.Crucially, TaS unifies three distinct InfoSeeking tasks: Deep Search, Wide Search, and the challenging DeepWide Search.Extensive experiments demonstrate that TaS significantly outperforms numerous state-of-the-art baselines across three kinds of benchmarks, including multi-agent framework and commercial systems.Furthermore, our analysis validates the TaS’s superior robustness in long-horizon InfoSeeking, alongside its efficiency, scalability and flexibility.Code and datasets are publicly released at https://github.com/AIDC-AI/Marco-Search-Agent .",
+          "authors": [
+            "Tian Lan",
+            "Félix Henry",
+            "Bin Zhu",
+            "Qianghuai Jia",
+            "Junyang Ren",
+            "Qihang Pu",
+            "Haijun Li",
+            "Longyue Wang",
+            "Zhao Xu",
+            "Weihua Luo"
+          ],
+          "canonical_id": "oa:W7166861133",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "original_quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "page": null,
+                "quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7166861133",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes Table-as-Search as reformulating information seeking as table completion, with rows representing search candidates and columns representing constraints or required information.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 3,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2026.findings-acl.743",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2026.findings-acl.743.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05306107638477058,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7166861133"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Table-as-Search: Agentic Information Seeking is Table Completion",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7166861133",
+          "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+          "year": 2026
+        },
+        {
+          "abstract": "Current Information Seeking (InfoSeeking) agents struggle to maintain focus and coherence during long-horizon exploration, as tracking search states, including planning procedure and massive search results, within one plain-text context is inherently fragile. To address this, we introduce \\textbf{Table-as-Search (TaS)}, a structured planning framework that reformulates the InfoSeeking task as a Table Completion task. TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information. This table precisely manages the search states: filled cells strictly record the history and search results, while empty cells serve as an explicit search plan. Crucially, TaS unifies three distinct InfoSeeking tasks: Deep Search, Wide Search, and the challenging DeepWide Search. Extensive experiments demonstrate that TaS significantly outperforms numerous state-of-the-art baselines across three kinds of benchmarks, including multi-agent framework and commercial systems. Furthermore, our analysis validates the TaS's superior robustness in long-horizon InfoSeeking, alongside its efficiency, scalability and flexibility. Code and datasets are publicly released at https://github.com/AIDC-AI/Marco-Search-Agent.",
+          "authors": [
+            "Tian Lan",
+            "Félix Henry",
+            "Bin Zhu",
+            "Qianghuai Jia",
+            "Junyang Ren",
+            "Qihang Pu",
+            "Haijun Li",
+            "Longyue Wang",
+            "Zhao Xu",
+            "Weihua Luo"
+          ],
+          "canonical_id": "oa:W7128374677",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "original_quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "page": null,
+                "quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7128374677",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes Table-as-Search as reformulating information seeking as table completion, with rows representing search candidates and columns representing constraints or required information.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 5,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2602.06724",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2602.06724",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05219631414395637,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7128374677"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "Table-as-Search: Formulate Long-Horizon Agentic Information Seeking as Table Completion",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7128374677",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "Current Information Seeking (InfoSeeking) agents struggle to maintain focus and coherence during long-horizon exploration, as tracking search states, including planning procedure and massive search results, within one plain-text context is inherently fragile. To address this, we introduce \\textbf{Table-as-Search (TaS)}, a structured planning framework that reformulates the InfoSeeking task as a Table Completion task. TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information. This table precisely manages the search states: filled cells strictly record the history and search results, while empty cells serve as an explicit search plan. Crucially, TaS unifies three distinct InfoSeeking tasks: Deep Search, Wide Search, and the challenging DeepWide Search. Extensive experiments demonstrate that TaS significantly outperforms numerous state-of-the-art baselines across three kinds of benchmarks, including multi-agent framework and commercial systems. Furthermore, our analysis validates the TaS's superior robustness in long-horizon InfoSeeking, alongside its efficiency, scalability and flexibility. Code and datasets are publicly released at \\url{https://github.com/AIDC-AI/Marco-Search-Agent}.",
+          "authors": [
+            "Association for Computational Linguistics 2026",
+            "Félix Henry",
+            "Qianghuai Jia",
+            "Tian Lan",
+            "Haijun Li",
+            "Weihua Luo",
+            "Qihang Pu",
+            "Junyang Ren",
+            "Longyue Wang",
+            "Zhao Xu",
+            "Bin Zhu"
+          ],
+          "canonical_id": "oa:W7168699618",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "original_quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "page": null,
+                "quote": "TaS maps each query into a structured table schema maintained in an external database, where rows represent search candidates and columns denote constraints or required information.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7168699618",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes Table-as-Search as a framework that reformulates information seeking as table completion, with rows representing search candidates and columns representing constraints or required information.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "other",
+          "doi": "https://doi.org/10.48448/g739-5038",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.48448/g739-5038",
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.05193019566367001,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7168699618"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "Table-as-Search: Agentic Information Seeking is Table Completion",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7168699618",
+          "venue": "Underline Science Inc.",
+          "year": 2026
+        },
+        {
+          "abstract": "Tables are one of those “universal tools” that are practical and useful in many application scenarios. Tables can be used to collect and organize information from multiple sources and then turn that information into knowledge (and, ultimately, support decision-making) by performing various operations, like sorting, filtering, and joins. Because of this, a large number of tables exist already out there on the Web, which represent a vast and rich source of structured information that could be utilized. The focus of the thesis is on developing methods for assisting the user in completing a complex task by providing intelligent assistance for working with tables. Specifically, our interest is in relational tables, which describe a set of entities along with their attributes. Imagine the scenario that a user is working with a table, and has already entered some data in the table. Intelligent assistance can include providing recommendations for the empty table cells, searching for similar tables that can serve as a blueprint, or even generating automatically the entire a table that the user needs. The table-making task can thus be simplified into just a few button clicks. Motivated by the above scenario, we propose a set of novel tasks such as table search, table generation, and table completion. Table search is the task of returning a ranked list of tables in response to a query. Google, for instance, can now provide tables as direct answers to plenty of queries, especially when users are searching for a list of things. Figure 1.1 shows an example. Table generation is about automatically organizing entities and their attributes in a tabular format to facilitate a better overview. Table completion is concerned with the task of augmenting the input table with additional tabular data. Figure 1.2 illustrates a scenario that recommends row and column headings to populate the table with and automatically completes table values from verifiable sources. In this thesis, we propose methods and evaluation resources for addressing these tasks.",
+          "authors": [
+            "Shuo Zhang"
+          ],
+          "canonical_id": "oa:W3036613886",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Table search is the task of returning a ranked list of tables in response to a query.",
+                "original_quote": "Table search is the task of returning a ranked list of tables in response to a query.",
+                "page": null,
+                "quote": "Table search is the task of returning a ranked list of tables in response to a query.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3036613886",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is clearly about table search and related table-centric assistance tasks, but it does not explicitly state that information seeking is represented as candidate and constraint tables, so the specific Table-as-Search framing cannot be confirmed from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "dissertation",
+          "doi": null,
+          "fulltext": {
+            "oa_url": "https://hdl.handle.net/11250/2652307",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05044136191677175,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3036613886"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "Table Search, Generation and Completion",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W3036613886",
+          "venue": "NVA (Nasjonalt vitenarkiv)",
+          "year": 2019
+        },
+        {
+          "abstract": "Modern data lakes contain heterogeneous tables, and the information needed for a task is often scattered across many tables with different schemas, sources, and naming conventions. Table union search (TUS) retrieves tables whose rows are semantically compatible with a query table for union, supporting data discovery, enrichment, and downstream analytics. Existing TUS methods follow an encode-search-refine pipeline: they embed tables or columns, retrieve a candidate pool from a vector index, and refine it by query-candidate matching or reranking. As a result, a unionable table missed by candidate retrieval cannot be recovered later, and searching and refining a pool for every query adds latency and storage costs that grow with the data lake. We propose GenTUS, a generative retrieval framework that reformulates TUS as constrained generation over discrete semantic table identifiers. GenTUS assigns each data-lake table a compact identifier learned under pairwise unionability supervision, which encourages unionable tables to share identifier prefixes, and trains a generator to produce the identifiers of unionable tables directly from the query table. At query time, prefix-constrained beam search guarantees that every generated identifier maps to an existing table, and its output order serves directly as the ranking, with no candidate pool to search or rerank. Experiments on seven public TUS benchmarks show that GenTUS achieves the best overall retrieval quality, with the largest gains on the larger and more diverse benchmarks, while requiring substantially lower online retrieval time and retrieval-artifact storage than prior TUS methods.",
+          "authors": [
+            "Shulun Zhang",
+            "Linting Wang",
+            "Yan Xu",
+            "Yingli Zhou",
+            "Jieming Shi",
+            "Chenhao Ma"
+          ],
+          "canonical_id": "oa:W7167095785",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Table union search (TUS) retrieves tables whose rows are semantically compatible with a query table for union, supporting data discovery, enrichment, and downstream analytics.",
+                "original_quote": "Table union search (TUS) retrieves tables whose rows are semantically compatible with a query table for union, supporting data discovery, enrichment, and downstream analytics.",
+                "page": null,
+                "quote": "Table union search (TUS) retrieves tables whose rows are semantically compatible with a query table for union, supporting data discovery, enrichment, and downstream analytics.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7167095785",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes table union search and constrained generation over semantic table identifiers, but it does not provide enough evidence that the paper is about Table-as-Search representing information seeking as candidate and constraint tables.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2607.00833",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2607.00833",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.053554879970825434,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7167095785"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "GenTUS: Table Union Search via Constrained Generation of Semantic Table Identifiers",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W7167095785",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "Large language models (LLMs) are transforming web search by shifting from document ranking to synthesizing answers, and are increasingly deployed as autonomous agentic search systems that iteratively interact with external knowledge sources. Despite this progress, building effective search agents remains challenging because high-quality intermediate search steps are difficult to generate. Previous approaches have primarily relied on outcome supervision, rewarding agents only for producing correct final answers. This often leads to reward hacking and excessive dependence on parametric memory, limiting generalization to out-of-domain tasks. To address these limitations, we introduce RAG-Gym, a framework that shifts supervision from final answers to the search process itself. With RAG-Gym, we systematically investigate architecture design, parameter optimization, and action evaluation, identifying reasoning reflection as a critical capability for search agents. Building on this insight, we propose Re 2 Search++, a process-supervised agent that achieves substantial improvements on multi-hop information-seeking benchmarks, especially in out-of-domain settings. Performance gains are driven primarily by higher-quality search queries rather than answer optimization alone, and the learned search critics transfer across models, including proprietary LLMs. These findings show that supervising the search process produces more reliable and generalizable information-seeking agents.",
+          "authors": [
+            "Guangzhi Xiong",
+            "Qiao Jin",
+            "Xiao Wang",
+            "Fang Yin",
+            "Haolin Liu",
+            "Yifan Yang",
+            "Fangyuan Chen",
+            "Zhixing Song",
+            "Dengyu Wang",
+            "Minjia Zhang",
+            "Zhiyong Lu",
+            "Aidong Zhang"
+          ],
+          "canonical_id": "oa:W4407785632",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we introduce RAG-Gym, a framework that shifts supervision from final answers to the search process itself.",
+                "original_quote": "we introduce RAG-Gym, a framework that shifts supervision from final answers to the search process itself.",
+                "page": null,
+                "quote": "we introduce RAG-Gym, a framework that shifts supervision from final answers to the search process itself.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4407785632",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes LLM-based information-seeking agents, process supervision, RAG-Gym, and Re2Search++, but it does not mention Table-as-Search, candidate tables, constraint tables, or representing information seeking as tables. The abstract is insufficient to determine whether the paper satisfies the specific Table-as-Search constraint.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 63,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1038/s41467-026-78807-z",
+          "fulltext": {
+            "oa_url": "https://www.nature.com/articles/s41467-026-78807-z_reference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04944962259693471,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4407785632"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Supervising the search process produces reliable and generalizable information-seeking agents",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4407785632",
+          "venue": "Nature Communications",
+          "year": 2026
+        },
+        {
+          "abstract": "Avoiding redundancy in query results has been extensively studied in relational databases and information retrieval, yet its implications for data lakes remain largely unexplored. We bridge this gap by investigating how to discover unionable tables that contribute new information for a given query table in large-scale data lakes. We formally define Novel Table Search (NTS) as the problem of finding tables that are novel with respect to a given query table and identify two desirable properties that any scoring function for NTS should satisfy. We introduce a concrete scoring mechanism designed to maximize syntactic novelty, prove that it satisfies the proposed properties, and show that the associated optimization problem is NP-hard. To address this challenge, we develop an efficient approximation technique based on penalization, i.e., Attribute-Based Novel Table Search (ANTs). We propose three additional NTS variants to achieve syntactic novelty and introduce two evaluation metrics for syntactic novelty. Through extensive experiments, we demonstrate that ANTs outperforms other methods in capturing syntactic novelty across evaluation metrics and various benchmarks, while also achieving the lowest execution time.",
+          "authors": [
+            "Besat Kassaie",
+            "Renée J. Miller"
+          ],
+          "canonical_id": "oa:W7134852721",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We bridge this gap by investigating how to discover unionable tables that contribute new information for a given query table in large-scale data lakes.",
+                "original_quote": "We bridge this gap by investigating how to discover unionable tables that contribute new information for a given query table in large-scale data lakes.",
+                "page": null,
+                "quote": "We bridge this gap by investigating how to discover unionable tables that contribute new information for a given query table in large-scale data lakes.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7134852721",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes Novel Table Search for discovering unionable tables relative to a query table in data lakes, but it does not explicitly state that the paper is about Table-as-Search or that information seeking is represented as candidate and constraint tables.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2603.07235",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2603.07235",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04938492584908732,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7134852721"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "Novel Table Search [Technical Report]",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W7134852721",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "In an expert search task, the users' need is to identify people who have relevant expertise to a topic of interest. An expert search system predicts and ranks the expertise of a set of candidate persons with respect to the users' query. In this paper, we propose a novel approach for predicting and ranking candidate expertise with respect to a query. We see the problem of ranking experts as a voting problem, which we model by adapting eleven data fusion techniques.We investigate the effectiveness of the voting approach and the associated data fusion techniques across a range of document weighting models, in the context of the TREC 2005 Enterprise track. The evaluation results show that the voting paradigm is very effective, without using any collection specific heuristics. Moreover, we show that improving the quality of the underlying document representation can significantly improve the retrieval performance of the data fusion techniques on an expert search task. In particular, we demonstrate that applying field-based weighting models improves the ranking of candidates. Finally, we demonstrate that the relative performance of the adapted data fusion techniques for the proposed approach is stable regardless of the used weighting models.",
+          "authors": [
+            "Craig Macdonald",
+            "Iadh Ounis"
+          ],
+          "canonical_id": "oa:W1970461679",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We see the problem of ranking experts as a voting problem, which we model by adapting eleven data fusion techniques.",
+                "original_quote": "We see the problem of ranking experts as a voting problem, which we model by adapting eleven data fusion techniques.",
+                "page": null,
+                "quote": "We see the problem of ranking experts as a voting problem, which we model by adapting eleven data fusion techniques.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W1970461679",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes expert search as a voting problem solved with data fusion techniques, not as Table-as-Search or as candidate and constraint tables.",
+              "state": "contradicted"
+            }
+          ],
+          "citation_count": 282,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1145/1183614.1183671",
+          "fulltext": {
+            "oa_url": "http://eprints.gla.ac.uk/3547/1/macdonald3547.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.044552047780261755,
+          "source_ids": {
+            "openalex": "https://openalex.org/W1970461679"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Voting for candidates: adapting data fusion techniques for an expert search task",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W1970461679",
+          "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+          "year": 2006
+        },
+        {
+          "abstract": "The goal of community search in heterogeneous information networks (HINs) is to identify a set of closely related target nodes that includes a query target node. In practice, a size constraint is often imposed due to limited resources, which has been overlooked by most existing HIN community search works. In this paper, we introduce the size-bounded community search problem to HIN data. Specifically, we propose a refined (k, P)-truss model to measure community cohesiveness, aiming to identify the most cohesive community of size s that contains the query node. We prove that this problem is NP-hard. To solve this problem, we develop a novel B\\&B framework that efficiently generates target node sets of size s. We then tailor novel bounding, branching, total ordering, and candidate reduction optimisations, which enable the framework to efficiently lead to an optimum result. We also design a heuristic algorithm leveraging structural properties of HINs to efficiently obtain a high-quality initial solution, which serves as a global lower bound to further enhance the above optimisations. Building upon these, we propose two exact algorithms that enumerate combinations of edges and nodes, respectively. Extensive experiments on real-world datasets demonstrate the effectiveness and efficiency of the proposed methods.",
+          "authors": [
+            "Xinjian Zhang",
+            "Chengfei Liu",
+            "Lu Chen",
+            "Rui Zhou",
+            "Bo Ning"
+          ],
+          "canonical_id": "oa:W4415238847",
+          "certificates": [],
+          "citation_count": 0,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1109/icde65706.2026.00244",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2508.14356",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04744990892531876,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415238847"
+          },
+          "source_ranks": {
+            "openalex": 12
+          },
+          "title": "Efficient Size Constraint Community Search Over Heterogeneous Information Networks",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4415238847",
+          "venue": "IEEE International Conference on Data Engineering (ICDE)",
+          "year": 2026
+        },
+        {
+          "abstract": "Open-domain question answering over datalakes requires retrieving and composing information from multiple tables, a challenging subtask that demands semantic relevance and structural coherence (e.g., joinability). While exact optimization methods like Mixed-Integer Programming (MIP) can ensure coherence, their computational complexity is often prohibitive. Conversely, simpler greedy heuristics that optimize for query coverage alone often fail to find these coherent, joinable sets. This paper frames multi-table retrieval as an iterative search process, arguing this approach offers advantages in scalability, interpretability, and flexibility. We propose a general framework and a concrete instantiation: a fast, effective Greedy Join-Aware Retrieval algorithm that holistically balances relevance, coverage, and joinability. Experiments across 5 NL2SQL benchmarks demonstrate that our iterative method achieves competitive retrieval performance compared to the MIP-based approach while being 4-400x faster depending on the benchmark and search space settings. This work highlights the potential of iterative heuristics for practical, scalable, and composition-aware retrieval.",
+          "authors": [
+            "Allaa Boutaleb",
+            "Bernd Amann",
+            "Rafael Angarita",
+            "Hubert Naacke"
+          ],
+          "canonical_id": "oa:W4416363403",
+          "certificates": [],
+          "citation_count": 6,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2511.13418",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2511.13418",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.047183895854221905,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416363403"
+          },
+          "source_ranks": {
+            "openalex": 15
+          },
+          "title": "Exploring Multi-Table Retrieval Through Iterative Search",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4416363403",
+          "venue": "arXiv",
+          "year": 2025
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Table-as-Search representing information seeking as candidate and constraint tables",
+        "topical_intent": "Table-as-Search representing information seeking as candidate and constraint tables"
+      },
+      "replay_url": "/v1/replay/run_20261127T044307Z_5df4bcc0",
+      "run_id": "run_20261127T044307Z_5df4bcc0",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-nav-02",
+    "variant": "refine"
+  },
+  "run_id": "run_20261127T044307Z_5df4bcc0",
+  "saved_at": "2026-11-27T04:43:07.014187+00:00",
+  "sha256": "5dd1298bcaf483b0b9051ac91474d98eb3320cc9eade6e731b7c4e21d88b9f2c"
+}

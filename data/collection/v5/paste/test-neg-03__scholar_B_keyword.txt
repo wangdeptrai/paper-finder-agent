@@ -1,0 +1,19 @@
+# System: Google Scholar (frozen keyword query)
+# Query (paste exactly): test-time compute scaling reasoning tool-free
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:06:07Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?hl=vi&as_sdt=0%2C5&q=test-time+compute+scaling+reasoning+tool-free&btnG=
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+Plan and budget: Effective and efficient test-time scaling on reasoning large language models | https://proceedings.iclr.cc/paper_files/paper/2026/hash/ae8d4084f418bb51575c2ca6c658a05b-Abstract-Conference.html | 2026
+BrowseComp-: A Visual, Vertical, and Verifiable Benchmark for Multimodal Browsing Agents | https://arxiv.org/abs/2602.12876 | 2026
+VisionCoach: Reinforcing Grounded Video Reasoning via Visual-Perception Prompting | https://link.springer.com/chapter/10.1007/978-3-032-37432-5_35 | 2026
+Mm-browsecomp: A comprehensive benchmark for multimodal browsing agents | https://aclanthology.org/2026.emnlp-main.1169/ | 2026
+ReVision: Selective Intrinsic Reasoning for Tool-Augmented, Reasoning-Intensive VQA | https://arxiv.org/abs/2611.18637 | 2026
+PG-LLM: Benchmarking general-purpose language models for protein variant ranking | https://www.biorxiv.org/content/10.64898/2026.07.27.741045.abstract | 2026
+To aggregate or Not to Aggregate? Test-Time Aggregation Beyond Verifier-Friendly Benchmarks | https://openreview.net/forum?id=lDg0x629Zp | 2026
+Towards self-evolving benchmarks: Synthesizing agent trajectories via test-time exploration under validate-by-reproduce paradigm | https://arxiv.org/abs/2510.00415 | 2025
+Towards self-evolving agent benchmarks: Validatable agent trajectory via test-time exploration | https://openreview.net/forum?id=2H03gm4Rq6 | 2026
+PLAN AND BUDGET: EFFECTIVE AND EFFICIENT TEST-TIME SCALING ON LARGE LANGUAGE MODEL REA | https://jshun.csail.mit.edu/PlanBudget.pdf |

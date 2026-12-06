@@ -1,0 +1,11 @@
+{
+  "payload": {
+    "kind": "dev_candidate_collection",
+    "pair_count": 48,
+    "provider_scope": "openalex_only",
+    "query_count": 12
+  },
+  "run_id": "run_20261124T050237Z_45c29110",
+  "saved_at": "2026-11-24T05:02:37.192473+00:00",
+  "sha256": "82ed38307503cd0532c8a768579031a4686984b770b79087e6e790627e554b17"
+}

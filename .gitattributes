@@ -1,0 +1,2 @@
+# Keep bytes as they are: frozen files are SHA-256 locked with CRLF endings.
+* -text

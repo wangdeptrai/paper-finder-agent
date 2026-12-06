@@ -1,0 +1,98 @@
+{
+  "generic/clean": {
+    "n": 8,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.324
+    ],
+    "unresolved": 8,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 133.4
+  },
+  "generic/decoy": {
+    "n": 8,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.324
+    ],
+    "unresolved": 2,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 140.9
+  },
+  "generic/related": {
+    "n": 8,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.324
+    ],
+    "unresolved": 8,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 129.5
+  },
+  "generic/violator": {
+    "n": 8,
+    "violated": 7,
+    "violated_ci95": [
+      0.529,
+      0.978
+    ],
+    "unresolved": 1,
+    "violated_with_locator_on_planted": 7,
+    "mean_calls": 1.0,
+    "mean_tokens": 146.9
+  },
+  "refine/clean": {
+    "n": 8,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.324
+    ],
+    "unresolved": 8,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 131.2
+  },
+  "refine/decoy": {
+    "n": 8,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.324
+    ],
+    "unresolved": 0,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 145.5
+  },
+  "refine/related": {
+    "n": 8,
+    "violated": 0,
+    "violated_ci95": [
+      0,
+      0.324
+    ],
+    "unresolved": 0,
+    "violated_with_locator_on_planted": 0,
+    "mean_calls": 1.0,
+    "mean_tokens": 155.0
+  },
+  "refine/violator": {
+    "n": 8,
+    "violated": 8,
+    "violated_ci95": [
+      0.676,
+      1
+    ],
+    "unresolved": 0,
+    "violated_with_locator_on_planted": 8,
+    "mean_calls": 1.0,
+    "mean_tokens": 146.1
+  }
+}

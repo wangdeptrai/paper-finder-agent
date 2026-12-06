@@ -1,0 +1,76 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 0,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 0,
+      "passages_judged": 0
+    },
+    "query_id": "test-comp-02",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 0,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 0,
+        "passages_judged": 0
+      },
+      "papers": [],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "semantic_scholar",
+          "status": "failed"
+        },
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "openalex",
+          "status": "failed"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2023",
+            "text": "published from 2023 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(surveys and position papers)",
+            "text": "exclude papers that use surveys and position papers"
+          }
+        ],
+        "original_query": "Retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers",
+        "topical_intent": "Retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers"
+      },
+      "replay_url": "/v1/replay/run_20261126T085804Z_e60ada4c",
+      "run_id": "run_20261126T085804Z_e60ada4c",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-comp-02",
+    "variant": "refine"
+  },
+  "run_id": "run_20261126T085804Z_e60ada4c",
+  "saved_at": "2026-11-26T08:58:04.913567+00:00",
+  "sha256": "dbc1c9dfc9fd68246fd4ddef378e7119de716b2e34d2e659daf0920d564a02f9"
+}

@@ -1,0 +1,19 @@
+# System: Google Scholar (same text)
+# Query (paste exactly): Retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:03:59Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?hl=vi&as_sdt=0%2C5&q=Retrieval-augmented+generation+for+scientific+question+answering+since+2023%2C+excluding+surveys+and+position+papers&btnG=
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+Retrieval‐Augmented Generation for Large Language Models: Evolution, Architectures, Applications, and Challenges (2020–2025) | https://wires.onlinelibrary.wiley.com/doi/abs/10.1002/widm.70122 | 2026
+Retrieval Augmented Generation for Large Language Models: A Methodological Survey | https://www.mdpi.com/2227-7080/14/11/715 | 2026
+Automating systematic literature reviews with retrieval-augmented generation: A comprehensive overview | https://www.mdpi.com/2076-3417/14/19/9103 | 2024
+Squai: Scientific question-answering with multi-agent retrieval-augmented generation | https://dl.acm.org/doi/abs/10.1145/3746252.3761471 | 2025
+Paperqa: Retrieval-augmented generative agent for scientific research | https://arxiv.org/abs/2312.07559 | 2023
+Retrieval-augmented generation for natural language processing: A survey | https://link.springer.com/article/10.1007/s10462-026-11605-7 | 2026
+A survey on knowledge-oriented retrieval-augmented generation | https://dl.acm.org/doi/abs/10.1145/3833415 | 2026
+Retrieval-augmented generation for ai-generated content: A survey | https://link.springer.com/article/10.1007/s41019-025-00335-5 | 2026
+Advancing Question-Answering in Ophthalmology with Retrieval-Augmented Generations (RAG): Benchmarking Open-source and Proprietary Large Language Models | https://www.medrxiv.org/content/10.1101/2024.11.18.24317510.abstract | 2024
+A systematic literature review of retrieval-augmented generation: Techniques, metrics, and challenges | https://arxiv.org/abs/2508.06401 | 2025

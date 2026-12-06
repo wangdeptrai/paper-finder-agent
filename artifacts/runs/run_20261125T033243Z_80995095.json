@@ -1,0 +1,74 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 0,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 12,
+      "max_passages": 6,
+      "model_calls": 0,
+      "passages_judged": 0
+    },
+    "raw_provider_payloads": {
+      "openalex": {
+        "error": "All connection attempts failed"
+      },
+      "semantic_scholar": {
+        "error": "All connection attempts failed"
+      }
+    },
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "papers": [],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "semantic_scholar",
+          "status": "failed"
+        },
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "openalex",
+          "status": "failed"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2022",
+            "text": "published from 2022 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(citation-network edges)",
+            "text": "exclude papers that use citation-network edges"
+          }
+        ],
+        "original_query": "Papers since 2022 on GNN ranking excluding citation-network edges",
+        "topical_intent": "Papers since 2022 on GNN ranking excluding citation-network edges"
+      },
+      "replay_url": "/v1/replay/run_20261125T033243Z_80995095",
+      "run_id": "run_20261125T033243Z_80995095",
+      "variant": "baseline_abs",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure.",
+        "Absence of a keyword is never treated as proof that an exclusion is satisfied.",
+        "NO_VIOLATION_FOUND and UNREADABLE map to user-visible UNKNOWN."
+      ]
+    },
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261125T033243Z_80995095",
+  "saved_at": "2026-11-25T03:32:43.419810+00:00",
+  "sha256": "e85de00de4499b04c900e170bd6046be7c66f79c33a89c7466e2d1dae1532abf"
+}

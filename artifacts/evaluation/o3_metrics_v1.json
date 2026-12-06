@@ -1,0 +1,58 @@
+{
+  "per_query": {
+    "test-comp-02": {
+      "violated_in_pool": 3,
+      "arms": {
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.4,
+          "violated_ids_in_top5": [
+            "W4409348640",
+            "W4411203672"
+          ],
+          "ViolationRecall@5": 0.3333
+        }
+      }
+    },
+    "test-neg-01": {
+      "violated_in_pool": 1,
+      "arms": {
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        }
+      }
+    },
+    "test-neg-03": {
+      "violated_in_pool": 1,
+      "arms": {
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        },
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        }
+      }
+    }
+  },
+  "pool_unknown_rate": 0.431,
+  "caveats": [
+    "single AI annotator (self-consistency); owner review pending",
+    "O3 paired agent comparisons not computable in the pilot subset (see missingness)"
+  ],
+  "pool_violated_count": 5
+}

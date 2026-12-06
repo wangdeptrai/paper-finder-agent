@@ -1,0 +1,45 @@
+{
+  "model": "Qwen/Qwen3.5-122B-A10B-FP8",
+  "model_digest": "gateway:10.221.58.70:8401/v1:Qwen/Qwen3.5-122B-A10B-FP8",
+  "pairs": 48,
+  "json_validity": 0.646,
+  "state_accuracy": 0.484,
+  "unknown_rate": 0.548,
+  "asserted_state_count": 14,
+  "asserted_locator_validity": 1.0,
+  "state_confusion": {
+    "contradicted->contradicted": 6,
+    "contradicted->unknown": 4,
+    "no_violation_found->unknown": 2,
+    "no_violation_found->violated": 2,
+    "supported->supported": 3,
+    "supported->unknown": 5,
+    "unknown->supported": 2,
+    "unknown->unknown": 5,
+    "unreadable->unknown": 1,
+    "violated->violated": 1
+  },
+  "violation_precision": 0.333,
+  "violation_recall": 1.0,
+  "violation_caveat": "exploratory: the dev set contains a single violated pair",
+  "topical_exact_agreement": 0.387,
+  "topical_mean_abs_error": 0.645,
+  "latency_ms_mean": 37305.7,
+  "latency_ms_p50": 37584.1,
+  "eval_tokens_total": 157321,
+  "gate_thresholds": {
+    "json_validity_min": 0.95,
+    "state_accuracy_min": 0.7,
+    "asserted_locator_validity_min": 0.95,
+    "unknown_rate_max": 0.6
+  },
+  "gate_decision": "NO-GO",
+  "gate_reasons": [
+    "json validity below threshold",
+    "state accuracy below threshold",
+    "semantic verification unusable"
+  ],
+  "single_annotator_caveat": "human labels are one annotator plus owner review; treat accuracy as agreement with that labeling, not ground-truth precision",
+  "api": "openai",
+  "deviation_note": "TEMPORARY DEVIATION from the frozen local-model config: benchmarked via OpenAI-compatible gateway http://10.221.58.70:8401/v1 (max_tokens=4000) because no local Ollama is installed on this machine. The frozen qwen3.5:4b Ollama benchmark must still be run before any final reliability claim that names the local model."
+}

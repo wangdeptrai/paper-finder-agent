@@ -1,0 +1,302 @@
+{
+  "pairs": 58,
+  "abstracts_present": 58,
+  "review_status": {
+    "null": 24,
+    "needs_owner_review": 34
+  },
+  "flag_counts": {
+    "uninspected_exclusion_downgraded": 2,
+    "unsupported_assertion_downgraded": 34,
+    "year_conflict": 1
+  },
+  "corrections": {
+    "unsupported_assertion_downgraded": 35,
+    "uninspected_exclusion_downgraded": 2
+  },
+  "flagged_items": [
+    {
+      "pair_id": "pair_f65fc49edabed958",
+      "query_id": "test-comp-03",
+      "title": "Self-Prompting Small Language Models for Privacy-Sensitive Clinical Information Extraction",
+      "flags": [
+        "uninspected_exclusion_downgraded",
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_59fa0d2e865c6410",
+      "query_id": "test-meta-03",
+      "title": "Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_f802743855c61704",
+      "query_id": "test-meta-03",
+      "title": "How Do Large Language Models Capture the Ever-changing World Knowledge? A Review of Recent Advances",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_82711e16709aca76",
+      "query_id": "test-meta-03",
+      "title": "A Survey on Knowledge Editing of Neural Networks",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_19a6444c11a41391",
+      "query_id": "test-meta-03",
+      "title": "Model Editing at Scale leads to Gradual and Catastrophic Forgetting",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_7492eb63da6185c0",
+      "query_id": "test-nav-01",
+      "title": "System for systematic literature review using multiple AI agents: Concept and an empirical evaluation",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_34cedcd4f0fd5e57",
+      "query_id": "test-nav-01",
+      "title": "Rethinking Literature Search Evaluation: Deep Research Helps, and Human Citation Lists Are Not a Ground Truth",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_96a51fcd3c4690d0",
+      "query_id": "test-nav-01",
+      "title": "Agentic AutoSurvey: Let LLMs Survey LLMs",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_0f61721120e9ed11",
+      "query_id": "test-nav-01",
+      "title": "Optimist Deep Research: An Iterative, State-Centric Agent for Autonomous Literature Research",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_cc32451098dbe332",
+      "query_id": "test-nav-01",
+      "title": "ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_d57f19bff797a390",
+      "query_id": "test-nav-01",
+      "title": "A Survey of Large Language Model-Empowered Agents for Recommendation and Search: Towards Next-Generation Information Retrieval",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_fd3899bf74ac07d8",
+      "query_id": "test-nav-02",
+      "title": "Contextual word embeddings for tabular data search and integration",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_af37e9c10a0cea41",
+      "query_id": "test-nav-02",
+      "title": "Empowering Tabular Data Preparation with Language Models: Why and How?",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_48f67d5f311a7444",
+      "query_id": "test-nav-02",
+      "title": "A Large Scale Test Corpus for Semantic Table Search",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_c837ca5177945d64",
+      "query_id": "test-nav-02",
+      "title": "Semantic Table Retrieval using Keyword and Table Queries",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_eea1dc36c32f0360",
+      "query_id": "test-nav-02",
+      "title": "Exploring Multi-Table Retrieval Through Iterative Search",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_4b1454a7cb0d13fa",
+      "query_id": "test-nav-02",
+      "title": "StruBERT: Structure-aware BERT for Table Search and Matching",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_1f89d0866f6e77af",
+      "query_id": "test-nav-03",
+      "title": "Fact in Fragments: Deconstructing Complex Claims via LLM-based Atomic Fact Extraction and Verification",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_70bd539ffbc40b7d",
+      "query_id": "test-nav-03",
+      "title": "Diagnosing judgment flip risk of large language models in fact verification under conflicting evidence",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_cc2a632a02e015c0",
+      "query_id": "test-nav-03",
+      "title": "MAD-Fact: A Multi-Agent Debate Framework for Long-Form Factuality Evaluation in LLMs",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_bd0749b3386872a8",
+      "query_id": "test-nav-03",
+      "title": "Generating Biomedical Fact-Checking Reports with RL-Enhanced Agentic Search",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_3f5b62715f961d7b",
+      "query_id": "test-nav-03",
+      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_79bf0d50a6e963e0",
+      "query_id": "test-neg-02",
+      "title": "Standing on the Shoulders of Giant Frozen Language Models",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_d677a4d39e5cee59",
+      "query_id": "test-neg-02",
+      "title": "Drilling Down into the Discourse Structure with LLMs for Long Document Question Answering",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_ad300373b1efba9d",
+      "query_id": "test-neg-02",
+      "title": "Efficient Context Selection for Long-Context QA: No Tuning, No Iteration, Just Adaptive-k",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_8782485d15f3490d",
+      "query_id": "test-neg-02",
+      "title": "AWM: Answerable Working Memory for Long-Document VQA Agents",
+      "flags": [
+        "uninspected_exclusion_downgraded",
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_ae6a51ba31d04e5c",
+      "query_id": "test-neg-04",
+      "title": "Addressing the Challenges of Mental Health Conversations with Large Language Models",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_c0b94bbde2d38ed8",
+      "query_id": "test-neg-04",
+      "title": "Efficient and responsible transformer based conversational agents for emotionally supportive dialogue",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_d90369a148f03fa4",
+      "query_id": "test-neg-04",
+      "title": "Towards Privacy-Preserving Mental Health Support with Large Language Models",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_78ce5f4902c80a9e",
+      "query_id": "test-neg-04",
+      "title": "Structured Dialogue System for Mental Health: An LLM Chatbot Leveraging the PM+ Guidelines",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_7c0fc4bffe1efdcd",
+      "query_id": "test-neg-04",
+      "title": "PAIR-SAFE: A Paired-Agent Approach for Runtime Auditing and Refining AI-Mediated Mental Health Support",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_7aa7b29ffb532254",
+      "query_id": "test-simple-03",
+      "title": "CE-CoLLM: Efficient and Adaptive Large Language Models Through Cloud-Edge Collaboration",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_202c0957942e6ba0",
+      "query_id": "test-simple-03",
+      "title": "Intelligent data analysis in edge computing with large language models: applications, challenges, and future directions",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_630cf0da96d26aa2",
+      "query_id": "test-simple-03",
+      "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    },
+    {
+      "pair_id": "pair_f4245d11b5f1c59f",
+      "query_id": "test-simple-04",
+      "title": "Prompt Engineering a Prompt Engineer",
+      "flags": [
+        "unsupported_assertion_downgraded"
+      ]
+    }
+  ],
+  "scope": "Mechanical evidence audit of AI draft; owner adjudication still required"
+}

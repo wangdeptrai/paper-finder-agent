@@ -1,0 +1,213 @@
+{
+  "per_query": {
+    "test-comp-01": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        }
+      }
+    },
+    "test-comp-02": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.2
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.2
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.4
+        },
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 1.0
+        }
+      }
+    },
+    "test-comp-03": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        }
+      }
+    },
+    "test-comp-04": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        }
+      }
+    },
+    "test-neg-01": {
+      "violated_in_pool": 1,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": true,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": 0.0,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": 0.0,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": 0.0,
+          "UsefulVerified@5": 0.0
+        },
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 1.0
+        }
+      }
+    },
+    "test-neg-02": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        }
+      }
+    },
+    "test-neg-03": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.2
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.2
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.2
+        },
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 1.0
+        }
+      }
+    },
+    "test-neg-04": {
+      "violated_in_pool": 0,
+      "unjudged_in_pool": 0,
+      "informative_for_exclusion": false,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "ViolationRecall": null,
+          "UsefulVerified@5": 0.0
+        }
+      }
+    }
+  },
+  "pool_violated_count": 1,
+  "definitions": {
+    "FalseAccept@5": "human-confirmed violations among top-5 papers the system did not flag",
+    "ViolationRecall": "human-confirmed violations in the judged pool that the system flagged",
+    "UsefulVerified@5": "top-5 with grade>=2, topic constraints supported, no violation"
+  },
+  "label_provenance": {
+    "label_files": [
+      "data\\annotations\\test_pool_labels.jsonl"
+    ],
+    "annotators": {
+      "gateway_Qwen/Qwen3.8-Flash-Next-FP8_pass1": 200,
+      "ai_researcher_pass1": 45,
+      "gateway_degraded_fallback": 13
+    },
+    "pool_pairs": 258,
+    "labeled_pairs": 258
+  }
+}

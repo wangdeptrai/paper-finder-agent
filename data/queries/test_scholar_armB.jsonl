@@ -1,0 +1,20 @@
+{"arm": "scholar_B_keyword", "query_id": "test-simple-01", "reformulation": "hallucination detection large language models"}
+{"arm": "scholar_B_keyword", "query_id": "test-simple-02", "reformulation": "low-resource machine translation benchmark dataset"}
+{"arm": "scholar_B_keyword", "query_id": "test-simple-03", "reformulation": "large language model compression edge devices"}
+{"arm": "scholar_B_keyword", "query_id": "test-simple-04", "reformulation": "automatic prompt optimization large language models"}
+{"arm": "scholar_B_keyword", "query_id": "test-nav-01", "reformulation": "PaSa paper search agent"}
+{"arm": "scholar_B_keyword", "query_id": "test-nav-02", "reformulation": "\"Table-as-Search\" information seeking"}
+{"arm": "scholar_B_keyword", "query_id": "test-nav-03", "reformulation": "FIRE retrieval verification fact-checking"}
+{"arm": "scholar_B_keyword", "query_id": "test-meta-01", "reformulation": "data contamination evaluation NeurIPS 2024"}
+{"arm": "scholar_B_keyword", "query_id": "test-meta-02", "reformulation": "chain-of-thought reasoning EMNLP 2023"}
+{"arm": "scholar_B_keyword", "query_id": "test-meta-03", "reformulation": "knowledge editing language models survey"}
+{"arm": "scholar_B_keyword", "query_id": "test-comp-01", "reformulation": "knowledge graph hallucination question answering -fine-tuning"}
+{"arm": "scholar_B_keyword", "query_id": "test-comp-02", "reformulation": "retrieval-augmented generation scientific question answering -survey"}
+{"arm": "scholar_B_keyword", "query_id": "test-comp-03", "reformulation": "small language model fine-tuning medical information extraction -GPT-4"}
+{"arm": "scholar_B_keyword", "query_id": "test-comp-04", "reformulation": "synthetic data code generation 2024 -human"}
+{"arm": "scholar_B_keyword", "query_id": "test-neg-01", "reformulation": "scientific paper retrieval literature review unlabeled"}
+{"arm": "scholar_B_keyword", "query_id": "test-neg-02", "reformulation": "long document question answering training-free"}
+{"arm": "scholar_B_keyword", "query_id": "test-neg-03", "reformulation": "test-time compute scaling reasoning tool-free"}
+{"arm": "scholar_B_keyword", "query_id": "test-neg-04", "reformulation": "mental health dialogue system -RLHF"}
+{"arm": "scholar_B_keyword", "query_id": "test-emerging-01", "reformulation": "LLM agent autonomous materials discovery"}
+{"arm": "scholar_B_keyword", "query_id": "test-emerging-02", "reformulation": "watermarking LLM-generated text robustness"}

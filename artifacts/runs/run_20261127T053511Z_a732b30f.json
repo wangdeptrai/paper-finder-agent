@@ -1,0 +1,615 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 10604,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-simple-04",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 10604,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Accurate identification of crop diseases is a core challenge in promoting precision agriculture and reducing yield losses. Current deep learning-based recognition methods heavily rely on large-scale annotated data, which limits their scalability across diverse crop scenarios. While large language models (LLMs) show potential for zero-shot classification, their performance on fine-grained disease recognition tasks is often inadequate due to a lack of domain-specific expertise and cross-modal alignment capabilities. To address these issues, this paper proposes a multimodal, automatic prompt-optimization-based method for crop disease classification (AgriMAPO) that enhances the discriminative power of LLMs through automated prompt engineering, enabling high-accuracy, few-shot disease recognition. The AgriMAPO framework integrates three core components: a deep learning-based, dual-stage screening strategy to construct a high-quality few-shot image-label example library; an Automatic Prompt Optimization (APO) agent that uses an evolutionary algorithm to generate a library of fine-grained disease symptom descriptions; and a GPT-4o-based classification agent guided by chain-of-thought (CoT) reasoning. Experimental results on an eight-class soybean disease dataset demonstrate that the proposed method achieves an overall classification accuracy of 90.3%, significantly outperforming the native GPT-4o model, which scored 40.3%. Further analysis showed that the optimized multimodal prompts exhibit excellent generalization, transferring effectively across different datasets and models. This study provides a training-free, highly generalizable solution for few-shot, fine-grained disease recognition in agriculture, significantly reducing reliance on annotated data and expert knowledge.",
+          "authors": [
+            "Luyu Shuai",
+            "Linchao Zhu",
+            "Yi Yang",
+            "Tao Lin"
+          ],
+          "canonical_id": "oa:W7152016394",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "this paper proposes a multimodal, automatic prompt-optimization-based method for crop disease classification (AgriMAPO) that enhances the discriminative power of LLMs through automated prompt engineering",
+                "original_quote": "this paper proposes a multimodal, automatic prompt-optimization-based method for crop disease classification (AgriMAPO) that enhances the discriminative power of LLMs through automated prompt engineering",
+                "page": null,
+                "quote": "this paper proposes a multimodal, automatic prompt-optimization-based method for crop disease classification (AgriMAPO) that enhances the discriminative power of LLMs through automated prompt engineering",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7152016394",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a multimodal automatic prompt-optimization method that enhances large language models through automated prompt engineering, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 5,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1016/j.aiia.2026.04.002",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1016/j.aiia.2026.04.002",
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.06209628021740242,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7152016394"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "AgriMAPO: A multimodal automatic prompt optimization approach for crop disease classification using large language models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7152016394",
+          "venue": "Artificial Intelligence in Agriculture",
+          "year": 2026
+        },
+        {
+          "abstract": "Large Language Models (LLMs) perform best with well-crafted prompts, yet prompt engineering remains manual, inconsistent, and inaccessible to non-experts. We introduce Promptomatix, an automatic prompt optimization framework that transforms natural language task descriptions into high-quality prompts without requiring manual tuning or domain expertise. Promptomatix supports both a lightweight meta-prompt-based optimizer and a DSPy-powered compiler, with modular design enabling future extension to more advanced frameworks. The system analyzes user intent, generates synthetic training data, selects prompting strategies, and refines prompts using cost-aware objectives. Evaluated across 5 task categories, Promptomatix achieves competitive or superior performance compared to existing libraries, while reducing prompt length and computational overhead making prompt optimization scalable and efficient.",
+          "authors": [
+            "Rithesh Murthy",
+            "Ming Qiao Zhu",
+            "Liangwei Yang",
+            "Jielin Qiu",
+            "Juntao Tan",
+            "Shelby Heinecke",
+            "Caiming Xiong",
+            "Silvio Savarese",
+            "Huan Wang"
+          ],
+          "canonical_id": "oa:W4417262486",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We introduce Promptomatix, an automatic prompt optimization framework that transforms natural language task descriptions into high-quality prompts without requiring manual tuning or domain expertise.",
+                "original_quote": "We introduce Promptomatix, an automatic prompt optimization framework that transforms natural language task descriptions into high-quality prompts without requiring manual tuning or domain expertise.",
+                "page": null,
+                "quote": "We introduce Promptomatix, an automatic prompt optimization framework that transforms natural language task descriptions into high-quality prompts without requiring manual tuning or domain expertise.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4417262486",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes Promptomatix as an automatic prompt optimization framework for large language models, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 24,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2507.14241",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2507.14241",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06163142237330195,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417262486"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Promptomatix: An Automatic Prompt Optimization Framework for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4417262486",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "Prompt optimization is a crucial task for improving the performance of large language models for downstream tasks. In this paper, a prompt is a sequence of n-grams selected from a vocabulary. Consequently, the aim is to select the optimal prompt concerning a certain performance metric. Prompt optimization can be considered as a combinatorial optimization problem, with the number of possible prompts (i.e., the combinatorial search space) given by the size of the vocabulary (i.e., all the possible n-grams) raised to the power of the length of the prompt. Exhaustive search is impractical; thus, an efficient search strategy is needed. We propose a Bayesian Optimization method performed over a continuous relaxation of the combinatorial search space. Bayesian Optimization is the dominant approach in black-box optimization for its sample efficiency, along with its modular structure and versatility. We use BoTorch, a library for Bayesian Optimization research built on top of PyTorch. Specifically, we focus on Hard Prompt Tuning, which directly searches for an optimal prompt to be added to the text input without requiring access to the Large Language Model, using it as a black-box (such as for GPT-4 which is available as a Model as a Service). Albeit preliminary and based on “vanilla” Bayesian Optimization algorithms, our experiments with RoBERTa as a large language model, on six benchmark datasets, show good performances when compared against other state-of-the-art black-box prompt optimization methods and enable an analysis of the trade-off between the size of the search space, accuracy, and wall-clock time.",
+          "authors": [
+            "Antonio Sabbatella",
+            "Andrea Ponti",
+            "Ilaria Giordani",
+            "Antonio Candelieri",
+            "Francesco Archetti"
+          ],
+          "canonical_id": "oa:W4393034763",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We propose a Bayesian Optimization method performed over a continuous relaxation of the combinatorial search space.",
+                "original_quote": "We propose a Bayesian Optimization method performed over a continuous relaxation of the combinatorial search space.",
+                "page": null,
+                "quote": "We propose a Bayesian Optimization method performed over a continuous relaxation of the combinatorial search space.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4393034763",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes prompt optimization for large language models and proposes an automatic Bayesian Optimization method for searching prompts.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 80,
+          "doctype": "article",
+          "doi": "https://doi.org/10.3390/math12060929",
+          "fulltext": {
+            "oa_url": "https://www.mdpi.com/2227-7390/12/6/929/pdf?version=1711034267",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06114738274337095,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4393034763"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "Prompt Optimization in Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4393034763",
+          "venue": "Mathematics",
+          "year": 2024
+        },
+        {
+          "abstract": "By conditioning on natural language instructions, large language models (LLMs) have displayed impressive capabilities as general-purpose computers. However, task performance depends significantly on the quality of the prompt used to steer the model, and most effective prompts have been handcrafted by humans. Inspired by classical program synthesis and the human approach to prompt engineering, we propose Automatic Prompt Engineer (APE) for automatic instruction generation and selection. In our method, we treat the instruction as the \"program,\" optimized by searching over a pool of instruction candidates proposed by an LLM in order to maximize a chosen score function. To evaluate the quality of the selected instruction, we evaluate the zero-shot performance of another LLM following the selected instruction. Experiments on 24 NLP tasks show that our automatically generated instructions outperform the prior LLM baseline by a large margin and achieve better or comparable performance to the instructions generated by human annotators on 19/24 tasks. We conduct extensive qualitative and quantitative analyses to explore the performance of APE. We show that APE-engineered prompts can be applied to steer models toward truthfulness and/or informativeness, as well as to improve few-shot learning performance by simply prepending them to standard in-context learning prompts. Please check out our webpage at https://sites.google.com/view/automatic-prompt-engineer.",
+          "authors": [
+            "Yongchao Zhou",
+            "Andrei Ioan Muresanu",
+            "Ziwen Han",
+            "Keiran Paster",
+            "Silviu Pitis",
+            "Harris Chan",
+            "Jimmy Lei Ba"
+          ],
+          "canonical_id": "oa:W4308244910",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we propose Automatic Prompt Engineer (APE) for automatic instruction generation and selection.",
+                "original_quote": "we propose Automatic Prompt Engineer (APE) for automatic instruction generation and selection.",
+                "page": null,
+                "quote": "we propose Automatic Prompt Engineer (APE) for automatic instruction generation and selection.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4308244910",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes an automatic prompt engineering method for large language models that optimizes instructions by searching over candidate prompts proposed by an LLM.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 2164,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2211.01910",
+          "fulltext": {
+            "oa_url": "https://openreview.net/forum?id=92gvk82DE-",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.058870711344005906,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4308244910"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "Large Language Models Are Human-Level Prompt Engineers",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4308244910",
+          "venue": "International Conference on Learning Representations",
+          "year": 2023
+        },
+        {
+          "abstract": "LLM-based Automatic Prompt Optimization, which typically utilizes LLMs as Prompt Optimizers to self-reflect and refine prompts, has shown promising performance in recent studies. Despite the success, the underlying mechanism of this approach remains unexplored, and the true effectiveness of LLMs as Prompt Optimizers requires further validation. In this work, we conducted a comprehensive study to uncover the actual mechanism of LLM-based Prompt Optimization. Our findings reveal that the LLM optimizers struggle to identify the true causes of errors during reflection, tending to be biased by their own prior knowledge rather than genuinely reflecting on the errors. Furthermore, even when the reflection is semantically valid, the LLM optimizers often fail to generate appropriate prompts for the target models with a single prompt refinement step, partly due to the unpredictable behaviors of the target models. Based on the observations, we introduce a new \"Automatic Behavior Optimization\" paradigm, which directly optimizes the target model's behavior in a more controllable manner. We hope our study can inspire new directions for automatic prompt optimization development.",
+          "authors": [
+            "Ruotian Ma",
+            "Xiaolei Wang",
+            "Xin Zhou",
+            "Jian Li",
+            "Nan Du",
+            "Tao Gui",
+            "Qi Zhang",
+            "Xuanjing Huang"
+          ],
+          "canonical_id": "oa:W4391590724",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "LLM-based Automatic Prompt Optimization, which typically utilizes LLMs as Prompt Optimizers to self-reflect and refine prompts, has shown promising performance in recent studies.",
+                "original_quote": "LLM-based Automatic Prompt Optimization, which typically utilizes LLMs as Prompt Optimizers to self-reflect and refine prompts, has shown promising performance in recent studies.",
+                "page": null,
+                "quote": "LLM-based Automatic Prompt Optimization, which typically utilizes LLMs as Prompt Optimizers to self-reflect and refine prompts, has shown promising performance in recent studies.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391590724",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly discusses LLM-based automatic prompt optimization and studies the mechanism of LLMs as prompt optimizers, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 68,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2402.02101",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2402.02101",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05797098270345758,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391590724"
+          },
+          "source_ranks": {
+            "openalex": 16
+          },
+          "title": "Are Large Language Models Good Prompt Optimizers?",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4391590724",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Optimization is ubiquitous. While derivative-based algorithms have been powerful tools for various problems, the absence of gradient imposes challenges on many real-world applications. In this work, we propose Optimization by PROmpting (OPRO), a simple and effective approach to leverage large language models (LLMs) as optimizers, where the optimization task is described in natural language. In each optimization step, the LLM generates new solutions from the prompt that contains previously generated solutions with their values, then the new solutions are evaluated and added to the prompt for the next optimization step. We first showcase OPRO on linear regression and traveling salesman problems, then move on to our main application in prompt optimization, where the goal is to find instructions that maximize the task accuracy. With a variety of LLMs, we demonstrate that the best prompts optimized by OPRO outperform human-designed prompts by up to 8% on GSM8K, and by up to 50% on Big-Bench Hard tasks. Code at https://github.com/google-deepmind/opro.",
+          "authors": [
+            "Chengrun Yang",
+            "Xuezhi Wang",
+            "Yifeng Lu",
+            "Liu, Hanxiao",
+            "Quoc Viet Le",
+            "Denny Zhou",
+            "Xinyun Chen"
+          ],
+          "canonical_id": "oa:W4386554921",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "then move on to our main application in prompt optimization, where the goal is to find instructions that maximize the task accuracy.",
+                "original_quote": "then move on to our main application in prompt optimization, where the goal is to find instructions that maximize the task accuracy.",
+                "page": null,
+                "quote": "then move on to our main application in prompt optimization, where the goal is to find instructions that maximize the task accuracy.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4386554921",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes OPRO as a method that uses large language models to optimize prompts, with the goal of finding instructions that maximize task accuracy.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 2095,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2309.03409",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3339f19c5fcee3ad74502947a32be9e6-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05705928636129515,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4386554921"
+          },
+          "source_ranks": {
+            "openalex": 11
+          },
+          "title": "Large Language Models as Optimizers",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4386554921",
+          "venue": "International Conference on Learning Representations",
+          "year": 2024
+        },
+        {
+          "abstract": "We introduce Directional Stimulus Prompting, a novel framework for guiding black-box large language models (LLMs) toward specific desired outputs. Instead of directly adjusting LLMs, our method employs a small tunable policy model (e.g., T5) to generate an auxiliary directional stimulus prompt for each input instance. These directional stimulus prompts act as nuanced, instance-specific hints and clues to guide LLMs in generating desired outcomes, such as including specific keywords in the generated summary. Our approach sidesteps the challenges of direct LLM tuning by optimizing the policy model to explore directional stimulus prompts that align LLMs with desired behaviors. The policy model can be optimized through 1) supervised fine-tuning using labeled data and 2) reinforcement learning from offline or online rewards based on the LLM's output. We assess our method across summarization, dialogue response generation, and chain-of-thought reasoning tasks. Our experiments demonstrate that the framework consistently improves LLMs' (e.g., ChatGPT, Codex, InstructGPT) performance on these supervised tasks using minimal labeled data. Notably, using just 80 dialogues on the MultiWOZ dataset, our approach enhances ChatGPT's performance by an impressive 41.4%, matching or surpassing some fully supervised start-of-the-art models. Additionally, the instance-specific chain-of-thought prompt generated by our approach improves InstructGPT's reasoning accuracy compared to human-crafted or automatically generated prompts. The code and data are publicly available at \\url{https://github.com/Leezekun/Directional-Stimulus-Prompting}.",
+          "authors": [
+            "Zekun Li",
+            "Baolin Peng",
+            "Pengcheng He",
+            "Michel Galley",
+            "Jianfeng Gao",
+            "Xifeng Yan"
+          ],
+          "canonical_id": "oa:W7133204675",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "optimizing the policy model to explore directional stimulus prompts that align LLMs with desired behaviors",
+                "original_quote": "optimizing the policy model to explore directional stimulus prompts that align LLMs with desired behaviors",
+                "page": null,
+                "quote": "optimizing the policy model to explore directional stimulus prompts that align LLMs with desired behaviors",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7133204675",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes an automatic method for generating and optimizing prompts for black-box large language models using a tunable policy model.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 196,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.52202/075280-2735",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.52202/075280-2735",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05036987048727974,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7133204675"
+          },
+          "source_ranks": {
+            "openalex": 19
+          },
+          "title": "Guiding Large Language Models via Directional Stimulus Prompting",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7133204675",
+          "venue": "neural information processing systems",
+          "year": 2023
+        },
+        {
+          "abstract": "Prepending model inputs with safety prompts is a common practice for safeguarding large language models (LLMs) against queries with harmful intents. However, the underlying working mechanisms of safety prompts have not been unraveled yet, restricting the possibility of automatically optimizing them to improve LLM safety. In this work, we investigate how LLMs' behavior (i.e., complying with or refusing user queries) is affected by safety prompts from the perspective of model representation. We find that in the representation space, the input queries are typically moved by safety prompts in a \"higher-refusal\" direction, in which models become more prone to refusing to provide assistance, even when the queries are harmless. On the other hand, LLMs are naturally capable of distinguishing harmful and harmless queries without safety prompts. Inspired by these findings, we propose a method for safety prompt optimization, namely DRO (Directed Representation Optimization). Treating a safety prompt as continuous, trainable embeddings, DRO learns to move the queries' representations along or opposite the refusal direction, depending on their harmfulness. Experiments with eight LLMs on out-of-domain and jailbreak benchmarks demonstrate that DRO remarkably improves the safeguarding performance of human-crafted safety prompts, without compromising the models' general performance.",
+          "authors": [
+            "Chujie Zheng",
+            "Fan Yin",
+            "Hao Zhou",
+            "Fandong Meng",
+            "Jie Zhou",
+            "Kai-Wei Chang",
+            "Minlie Huang",
+            "Nanyun Peng"
+          ],
+          "canonical_id": "oa:W4391463145",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Inspired by these findings, we propose a method for safety prompt optimization, namely DRO (Directed Representation Optimization).",
+                "original_quote": "Inspired by these findings, we propose a method for safety prompt optimization, namely DRO (Directed Representation Optimization).",
+                "page": null,
+                "quote": "Inspired by these findings, we propose a method for safety prompt optimization, namely DRO (Directed Representation Optimization).",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391463145",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a method for optimizing safety prompts for large language models, which is a specialized form of prompt optimization for LLMs, though not a general-purpose automatic prompt optimization method.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 310,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2401.18018",
+          "fulltext": {
+            "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zheng24n/zheng24n.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.057661822549410116,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391463145"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "On Prompt-Driven Safeguarding for Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4391463145",
+          "venue": "International Conference on Machine Learning",
+          "year": 2024
+        },
+        {
+          "abstract": "Large Language Models (LLMs) excel in processing and generating human language, powered by their ability to interpret and follow instructions. However, their capabilities can be exploited through prompt injection attacks. These attacks manipulate LLM-integrated applications into producing responses aligned with the attacker's injected content, deviating from the user's actual requests. The substantial risks posed by these attacks underscore the need for a thorough understanding of the threats. Yet, research in this area faces challenges due to the lack of a unified goal for such attacks and their reliance on manually crafted prompts, complicating comprehensive assessments of prompt injection robustness. We introduce a unified framework for understanding the objectives of prompt injection attacks and present an automated gradient-based method for generating highly effective and universal prompt injection data, even in the face of defensive measures. With only five training samples (0.3% relative to the test data), our attack can achieve superior performance compared with baselines. Our findings emphasize the importance of gradient-based testing, which can avoid overestimation of robustness, especially for defense mechanisms.",
+          "authors": [
+            "Xiaogeng Liu",
+            "Zhiyuan Yu",
+            "Yizhe Zhang",
+            "Zhang, Ning",
+            "Chaowei Xiao"
+          ],
+          "canonical_id": "oa:W4392678053",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We introduce a unified framework for understanding the objectives of prompt injection attacks and present an automated gradient-based method for generating highly effective and universal prompt injection data, even in the face of defensive measures.",
+                "original_quote": "We introduce a unified framework for understanding the objectives of prompt injection attacks and present an automated gradient-based method for generating highly effective and universal prompt injection data, even in the face of defensive measures.",
+                "page": null,
+                "quote": "We introduce a unified framework for understanding the objectives of prompt injection attacks and present an automated gradient-based method for generating highly effective and universal prompt injection data, even in the face of defensive measures.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4392678053",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes an automated method for generating prompt injection attacks, not automatic prompt optimization methods for improving or adapting large language model behavior. It is topically adjacent through automatic prompt generation for LLMs, but the stated objective is adversarial prompt injection rather than prompt optimization.",
+              "state": "contradicted"
+            }
+          ],
+          "citation_count": 301,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2403.04957",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2403.04957",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.055109386563657894,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4392678053"
+          },
+          "source_ranks": {
+            "openalex": 15
+          },
+          "title": "Automatic and Universal Prompt Injection Attacks against Large Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4392678053",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Ggaliwango Marvin",
+            "Nakayiza Hellen",
+            "Daudi Jjingo",
+            "Joyce Nakatumba Nabende"
+          ],
+          "canonical_id": "oa:W4390638022",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": null,
+                "original_quote": null,
+                "page": null,
+                "quote": "",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4390638022",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is null, so there is no abstract text available to verify whether the paper is about automatic prompt optimization methods for large language models.",
+              "state": "unreadable"
+            }
+          ],
+          "citation_count": 799,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1007/978-981-99-7962-2_30",
+          "fulltext": {
+            "oa_url": null,
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.05107459061750898,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4390638022"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "Prompt Engineering in Large Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4390638022",
+          "venue": "Algorithms for intelligent systems",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Automatic prompt optimization methods for large language models",
+        "topical_intent": "Automatic prompt optimization methods for large language models"
+      },
+      "replay_url": "/v1/replay/run_20261127T053511Z_a732b30f",
+      "run_id": "run_20261127T053511Z_a732b30f",
+      "variant": "baseline_abs",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-simple-04",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T053511Z_a732b30f",
+  "saved_at": "2026-11-27T05:35:11.946900+00:00",
+  "sha256": "01677d0ccbfdc56ee3c920363295ed8f22a3abec1f69b700508ced16b9d55631"
+}

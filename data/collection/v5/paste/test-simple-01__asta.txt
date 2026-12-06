@@ -1,0 +1,19 @@
+# System: Asta Find Papers
+# Query (paste exactly): Methods for detecting hallucinations in large language model outputs
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T03:55:55Z
+collected_by: agent_browser
+source_url: https://asta.allen.ai/chat/fa91dc84-e5d1-4ca8-944b-76fa74d45067
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions | https://api.semanticscholar.org/CorpusId:265067168 | 2023
+SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models | https://api.semanticscholar.org/CorpusId:257557820 | 2023
+Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models | https://api.semanticscholar.org/CorpusId:268351309 | 2024
+Hallucination Detection: Robustly Discerning Reliable Answers in Large Language Models | https://api.semanticscholar.org/CorpusId:264350686 | 2023
+LLM-Check: Investigating Detection of Hallucinations in Large Language Models | https://api.semanticscholar.org/CorpusId:276185315 | 2024
+Enhancing Uncertainty-Based Hallucination Detection with Stronger Focus | https://api.semanticscholar.org/CorpusId:265351856 | 2023
+Detecting Hallucinations in Large Language Model Generation: A Token Probability Approach | https://api.semanticscholar.org/CorpusId:270123170 | 2024
+ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs | https://api.semanticscholar.org/CorpusId:280017020 | 2025
+InterrogateLLM: Zero-Resource Hallucination Detection in LLM-Generated Answers | https://api.semanticscholar.org/CorpusId:268248107 | 2024
+Unified Hallucination Detection for Multimodal Large Language Models | https://api.semanticscholar.org/CorpusId:267412532 | 2024

@@ -1,0 +1,46 @@
+{
+  "treatment": "agent_refine",
+  "note": "exploratory (at most 8 queries); positive difference = refine is higher",
+  "comparisons": [
+    {
+      "metric": "FalseAccept@5",
+      "control": "agent_baseline_abs",
+      "n": 0
+    },
+    {
+      "metric": "FalseAccept@5",
+      "control": "agent_generic_fulltext",
+      "n": 0
+    },
+    {
+      "metric": "ViolationRecall",
+      "control": "agent_baseline_abs",
+      "n": 0
+    },
+    {
+      "metric": "ViolationRecall",
+      "control": "agent_generic_fulltext",
+      "n": 0
+    },
+    {
+      "metric": "UsefulVerified@5",
+      "control": "agent_baseline_abs",
+      "n": 0
+    },
+    {
+      "metric": "UsefulVerified@5",
+      "control": "agent_generic_fulltext",
+      "n": 0
+    },
+    {
+      "metric": "nDCG@10",
+      "control": "agent_baseline_abs",
+      "n": 0
+    },
+    {
+      "metric": "nDCG@10",
+      "control": "agent_generic_fulltext",
+      "n": 0
+    }
+  ]
+}

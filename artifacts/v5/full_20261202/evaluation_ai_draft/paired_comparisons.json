@@ -1,0 +1,142 @@
+{
+  "treatment": "agent_refine",
+  "note": "exploratory (at most 8 queries); positive difference = refine is higher",
+  "comparisons": [
+    {
+      "metric": "FalseAccept@5",
+      "control": "agent_baseline_abs",
+      "n": 8,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        0,
+        8,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "FalseAccept@5",
+      "control": "agent_generic_fulltext",
+      "n": 8,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        0,
+        8,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "ViolationRecall",
+      "control": "agent_baseline_abs",
+      "n": 3,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        0,
+        3,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "ViolationRecall",
+      "control": "agent_generic_fulltext",
+      "n": 3,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        0,
+        3,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "UsefulVerified@5",
+      "control": "agent_baseline_abs",
+      "n": 8,
+      "mean_difference": 0.025,
+      "win_tie_loss": [
+        1,
+        7,
+        0
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.075
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "UsefulVerified@5",
+      "control": "agent_generic_fulltext",
+      "n": 8,
+      "mean_difference": 0.0,
+      "win_tie_loss": [
+        1,
+        6,
+        1
+      ],
+      "bootstrap_95": [
+        -0.075,
+        0.075
+      ],
+      "exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    {
+      "metric": "nDCG@10",
+      "control": "agent_baseline_abs",
+      "n": 8,
+      "mean_difference": -0.0425,
+      "win_tie_loss": [
+        0,
+        4,
+        4
+      ],
+      "bootstrap_95": [
+        -0.0869,
+        -0.0095
+      ],
+      "exact_p": 0.125,
+      "holm_p": 0.875
+    },
+    {
+      "metric": "nDCG@10",
+      "control": "agent_generic_fulltext",
+      "n": 8,
+      "mean_difference": -0.0751,
+      "win_tie_loss": [
+        0,
+        2,
+        6
+      ],
+      "bootstrap_95": [
+        -0.122,
+        -0.0335
+      ],
+      "exact_p": 0.0312,
+      "holm_p": 0.2496
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "per_query": {
+    "test-comp-01": {
+      "violated_in_pool": 0,
+      "arms": {
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    },
+    "test-comp-02": {
+      "violated_in_pool": 0,
+      "arms": {
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    },
+    "test-comp-03": {
+      "violated_in_pool": 0,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    },
+    "test-comp-04": {
+      "violated_in_pool": 0,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    },
+    "test-neg-01": {
+      "violated_in_pool": 1,
+      "arms": {
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        },
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        },
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": 1.0
+        }
+      }
+    },
+    "test-neg-02": {
+      "violated_in_pool": 0,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    },
+    "test-neg-03": {
+      "violated_in_pool": 0,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "asta": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    },
+    "test-neg-04": {
+      "violated_in_pool": 0,
+      "arms": {
+        "agent_baseline_abs": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_generic_fulltext": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        },
+        "agent_refine": {
+          "FalseAccept@5": 0.0,
+          "violated_ids_in_top5": [],
+          "ViolationRecall@5": null
+        }
+      }
+    }
+  },
+  "pool_unknown_rate": 0.065,
+  "caveats": [
+    "single AI annotator (self-consistency); owner review pending",
+    "O3 paired agent comparisons not computable in the pilot subset (see missingness)"
+  ],
+  "pool_violated_count": 1
+}

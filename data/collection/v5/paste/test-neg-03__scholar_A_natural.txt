@@ -1,0 +1,19 @@
+# System: Google Scholar (same text)
+# Query (paste exactly): Test-time scaling methods for language model reasoning that do not use external tools
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:03:59Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?hl=vi&as_sdt=0%2C5&q=Test-time+scaling+methods+for+language+model+reasoning+that+do+not+use+external+tools&btnG=
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+Reasoning-as-logic-units: Scaling test-time reasoning in large language models through logic unit alignment | https://arxiv.org/abs/2502.07803 | 2025
+A survey on test-time scaling in large language models: What, how, where, and how well? | https://arxiv.org/abs/2503.24235 | 2025
+Efficient test-time scaling for small vision-language models | https://proceedings.iclr.cc/paper_files/paper/2026/hash/ec3d49763c653ad7c8d587f52220c129-Abstract-Conference.html | 2026
+Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models | https://aclanthology.org/2026.acl-long.536/ | 2026
+Towards thinking-optimal scaling of test-time compute for llm reasoning | https://proceedings.neurips.cc/paper_files/paper/2025/hash/3e22bea3b170f4c2aebb9c48d98ae64d-Abstract-Conference.html | 2026
+Test-time scaling in reasoning models is not effective for knowledge-intensive tasks yet | https://arxiv.org/abs/2509.06861 | 2025
+Does thinking more always help? mirage of test-time scaling in reasoning models | https://proceedings.neurips.cc/paper_files/paper/2025/hash/fc067ac218430c409d6f65403328f740-Abstract-Conference.html | 2026
+Scaling over scaling: Exploring test-time scaling plateau in large reasoning models | https://arxiv.org/abs/2505.20522 | 2025
+Fasttts: Accelerating test-time scaling for edge LLM reasoning | https://dl.acm.org/doi/abs/10.1145/3779212.3790161 | 2026
+The Inference Revolution: Test-Time Compute Scaling for Enhanced Reasoning in Large Language Models | https://ieeexplore.ieee.org/abstract/document/11731720/ | 2026

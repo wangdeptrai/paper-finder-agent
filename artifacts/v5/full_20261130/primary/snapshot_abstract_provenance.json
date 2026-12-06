@@ -1,0 +1,142 @@
+[
+  {
+    "pair_id": "pair_6e559161b1f53987",
+    "snapshot": "test-comp-01.json"
+  },
+  {
+    "pair_id": "pair_f22788c5e0fa576e",
+    "snapshot": "test-comp-01.json"
+  },
+  {
+    "pair_id": "pair_7af239c94e5a7400",
+    "snapshot": "test-comp-01.json"
+  },
+  {
+    "pair_id": "pair_774008152b696ad8",
+    "snapshot": "test-comp-01.json"
+  },
+  {
+    "pair_id": "pair_28611b25b5dc47d8",
+    "snapshot": "test-comp-03.json"
+  },
+  {
+    "pair_id": "pair_96ef7fe9ae799926",
+    "snapshot": "test-comp-03.json"
+  },
+  {
+    "pair_id": "pair_487516589578769f",
+    "snapshot": "test-comp-03.json"
+  },
+  {
+    "pair_id": "pair_159cb5937c19a7af",
+    "snapshot": "test-comp-04.json"
+  },
+  {
+    "pair_id": "pair_781a884ad9f6086f",
+    "snapshot": "test-comp-04.json"
+  },
+  {
+    "pair_id": "pair_206df1eb77fc8ece",
+    "snapshot": "test-comp-04.json"
+  },
+  {
+    "pair_id": "pair_c499aa26c16390c3",
+    "snapshot": "test-comp-04.json"
+  },
+  {
+    "pair_id": "pair_76f801e24533674b",
+    "snapshot": "test-comp-04.json"
+  },
+  {
+    "pair_id": "pair_fc838f9651043f4a",
+    "snapshot": "test-emerging-01.json"
+  },
+  {
+    "pair_id": "pair_00b4614ff48eb5c4",
+    "snapshot": "test-emerging-01.json"
+  },
+  {
+    "pair_id": "pair_92304d37f61f1c1c",
+    "snapshot": "test-emerging-02.json"
+  },
+  {
+    "pair_id": "pair_5a5811ef34313ca0",
+    "snapshot": "test-emerging-02.json"
+  },
+  {
+    "pair_id": "pair_51a161b7fb174c73",
+    "snapshot": "test-emerging-02.json"
+  },
+  {
+    "pair_id": "pair_00c2c9b59810055e",
+    "snapshot": "test-meta-01.json"
+  },
+  {
+    "pair_id": "pair_9ab7d00268bdd282",
+    "snapshot": "test-meta-01.json"
+  },
+  {
+    "pair_id": "pair_160cddb3cf24db7a",
+    "snapshot": "test-meta-01.json"
+  },
+  {
+    "pair_id": "pair_87bb9f7fbf4f1a74",
+    "snapshot": "test-meta-01.json"
+  },
+  {
+    "pair_id": "pair_9cc754b0d0c41be9",
+    "snapshot": "test-meta-01.json"
+  },
+  {
+    "pair_id": "pair_3480daf793e39c11",
+    "snapshot": "test-meta-03.json"
+  },
+  {
+    "pair_id": "pair_e1f23690f93cf914",
+    "snapshot": "test-meta-03.json"
+  },
+  {
+    "pair_id": "pair_987090a23ffe853b",
+    "snapshot": "test-meta-03.json"
+  },
+  {
+    "pair_id": "pair_d5e03db17c183dbf",
+    "snapshot": "test-meta-03.json"
+  },
+  {
+    "pair_id": "pair_1df3bd6c6845c417",
+    "snapshot": "test-nav-03.json"
+  },
+  {
+    "pair_id": "pair_95150c687f708923",
+    "snapshot": "test-nav-03.json"
+  },
+  {
+    "pair_id": "pair_baccf326477e2963",
+    "snapshot": "test-nav-03.json"
+  },
+  {
+    "pair_id": "pair_6f68baa35b69574e",
+    "snapshot": "test-nav-03.json"
+  },
+  {
+    "pair_id": "pair_3a224d72909c82ac",
+    "snapshot": "test-neg-02.json"
+  },
+  {
+    "pair_id": "pair_929f0c7899a9ac9f",
+    "snapshot": "test-neg-04.json"
+  },
+  {
+    "pair_id": "pair_fed5acaf5abddc56",
+    "snapshot": "test-simple-04.json"
+  },
+  {
+    "pair_id": "pair_1674f01dc58b06cf",
+    "snapshot": "test-simple-04.json"
+  },
+  {
+    "pair_id": "pair_75f14b9eb9062bf8",
+    "snapshot": "test-simple-04.json"
+  }
+]

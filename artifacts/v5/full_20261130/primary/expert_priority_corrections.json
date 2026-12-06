@@ -1,0 +1,652 @@
+[
+  {
+    "pair_id": "pair_6e559161b1f53987",
+    "query_id": "test-comp-01",
+    "title": "KG-CoT: Chain-of-Thought Prompting of Large Language Models over Knowledge Graphs for Knowledge-Aware Question Answering",
+    "changes": [
+      {
+        "field": "exclude_finetune",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "without fine-tuning LLMs",
+        "rationale": "The abstract explicitly states that the method does not fine-tune LLMs."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_d1af0a73e69f8935",
+    "query_id": "test-comp-01",
+    "title": "Harnessing Large Language Models for Knowledge Graph Question Answering via Adaptive Multi-Aspect Retrieval-Augmentation",
+    "changes": [
+      {
+        "field": "topic_kg_hallu_qa",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "struggle with hallucination and outdated knowledge when tasked with complex knowledge reasoning",
+        "rationale": "The abstract links KG retrieval to question answering and hallucination mitigation."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_17b1fbf7b9cf87d5",
+    "query_id": "test-comp-01",
+    "title": "Improving Neural Language Models for Question Answering: Fine-Tuning Techniques and Applications in Knowledge Graph Completion and Web Search",
+    "changes": [
+      {
+        "field": "exclude_finetune",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "une méthode de fine-tuning",
+        "rationale": "The abstract explicitly describes fine-tuning for the QA approach."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_5a3897a98fa88a0f",
+    "query_id": "test-comp-01",
+    "title": "Reducing Hallucinations in Complex Question Answering using Simple Graph-based Retrieval-Augmented Generation (long version)",
+    "changes": [
+      {
+        "field": "exclude_finetune",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "without resorting to expensive model fine-tuning",
+        "rationale": "The abstract explicitly states that the method avoids model fine-tuning."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_3fd188ca85a45e75",
+    "query_id": "test-comp-01",
+    "title": "Mitigating Hallucinations in Knowledge Graph Completion via Embedding-Guided Instruction Tuning",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "exclude_finetune",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "fine-tuning the LLM with these structure-aware instructions",
+        "rationale": "The abstract explicitly fine-tunes the language model."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_8aa28b200869935d",
+    "query_id": "test-comp-02",
+    "title": "CG-RAG: Research Question Answering by Citation Graph Retrieval-Augmented LLMs",
+    "changes": [
+      {
+        "field": "topic_rag_sciqa",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "Research question answering requires accurate retrieval and contextual understanding of scientific literature",
+        "rationale": "The abstract directly concerns RAG for scientific-literature research QA."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_a1bc8d4f25e46096",
+    "query_id": "test-comp-02",
+    "title": "SF-RAG: Structure-Fidelity Retrieval-Augmented Generation for Academic Question Answering",
+    "changes": [
+      {
+        "field": "topic_rag_sciqa",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "over extensive scientific literature",
+        "rationale": "The abstract directly concerns RAG over scientific literature."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_271389e6d80e0281",
+    "query_id": "test-comp-02",
+    "title": "Retrieval‐Augmented Generation for Large Language Models: Evolution, Architectures, Applications, and Challenges (2020–2025)",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "This Advanced Review presents a PRISMA‐guided synthesis",
+        "rationale": "The abstract explicitly calls the paper a review."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_3884ed948249c417",
+    "query_id": "test-comp-02",
+    "title": "MuISQA: Multi-Intent Retrieval-Augmented Generation for Scientific Question Answering",
+    "changes": [
+      {
+        "field": "topic_rag_sciqa",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "Multi-Intent Scientific Question Answering",
+        "rationale": "The abstract names scientific question answering and its RAG framework."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_87f14ca68fa0e7b0",
+    "query_id": "test-comp-02",
+    "title": "Evidence-Aware Retrieval-Augmented Generation for Reliable Scientific Literature Question Answering",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "a systematic survey and architectural synthesis",
+        "rationale": "The abstract identifies a systematic survey."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_aae7cc229c09f865",
+    "query_id": "test-comp-02",
+    "title": "Retrieval Augmented Generation for Large Language Models: A Methodological Survey",
+    "changes": [
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "Methodological Survey",
+        "rationale": "The title explicitly identifies a survey."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_98097612c2ad194e",
+    "query_id": "test-comp-02",
+    "title": "Automating systematic literature reviews with retrieval-augmented generation: A comprehensive overview",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "We review in detail",
+        "rationale": "The abstract describes a review rather than a primary method study."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_ca28353d52a55ab4",
+    "query_id": "test-comp-02",
+    "title": "Retrieval-augmented generation for natural language processing: A survey",
+    "changes": [
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "A survey",
+        "rationale": "The title explicitly identifies a survey."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_7ed0ad2a643792c0",
+    "query_id": "test-comp-02",
+    "title": "Retrieval-augmented generation for ai-generated content: A survey",
+    "changes": [
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "A survey",
+        "rationale": "The title explicitly identifies a survey."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_cab94d6f3495c48f",
+    "query_id": "test-comp-02",
+    "title": "A systematic literature review of retrieval-augmented generation: Techniques, metrics, and challenges",
+    "changes": [
+      {
+        "field": "exclude_surveys",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "A systematic literature review",
+        "rationale": "The title explicitly identifies a literature review."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_fcddea87d0819f8d",
+    "query_id": "test-comp-03",
+    "title": "Medical Feature Extraction From Clinical Examination Notes: Development and Evaluation of a Two-Phase Large Language Model Framework",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_d93eb9142d936849",
+    "query_id": "test-comp-03",
+    "title": "Beyond the Basics: Leveraging Large Language Model for Fine-Grained Medical Entity Recognition",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_856f5d01d6e9aa91",
+    "query_id": "test-comp-04",
+    "title": "Verification Limits Code LLM Training",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 0,
+        "new": 3
+      },
+      {
+        "field": "topic_synth_code",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "Large language models for code generation increasingly rely on synthetic data",
+        "rationale": "The abstract directly states synthetic data for code-generation models."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_f15ffdad2eb42d49",
+    "query_id": "test-comp-04",
+    "title": "Learning to Solve and Verify: A Self-Play Framework for Code and Test Generation",
+    "changes": [
+      {
+        "field": "exclude_human_writers",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "without relying on human annotations",
+        "rationale": "The self-play data-generation framework explicitly does not rely on human annotations."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_e4d173afd140f2c4",
+    "query_id": "test-meta-02",
+    "title": "Automatic Prompt Augmentation and Selection with Chain-of-Thought from Labeled Data",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      },
+      {
+        "field": "topic_cot",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "Chain-of-thought (CoT) advances the reasoning abilities",
+        "rationale": "The abstract centrally studies automatic CoT prompt augmentation and selection."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_59fa0d2e865c6410",
+    "query_id": "test-meta-03",
+    "title": "Trends in Integration of Knowledge and Large Language Models: A Survey and Taxonomy of Methods, Benchmarks, and Applications",
+    "changes": [
+      {
+        "field": "topic_kedit",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "knowledge editing and retrieval augmentation",
+        "rationale": "The survey explicitly includes knowledge editing for LMs."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_82711e16709aca76",
+    "query_id": "test-meta-03",
+    "title": "A Survey on Knowledge Editing of Neural Networks",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "topic_kedit",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN",
+        "quote": "",
+        "rationale": "The surveyed target is neural networks generally, not language models specifically."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_619f76c65dff8dc4",
+    "query_id": "test-neg-01",
+    "title": "Cross-Pollination Retrieval: Finding Transferable Ideas Across Fields in Scientific Literature",
+    "changes": [
+      {
+        "field": "exclude_labels",
+        "old": "UNKNOWN",
+        "new": "VIOLATED",
+        "quote": "training split CPR-train has 10,573 pairs",
+        "rationale": "The method uses a named training split of query-paper pairs for contrastive fine-tuning."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_bc6ec45a5a5e0651",
+    "query_id": "test-neg-02",
+    "title": "Multi-view Content-aware Indexing for Long Document Retrieval",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      },
+      {
+        "field": "topic_longdoc_qa",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "Long document question answering (DocQA)",
+        "rationale": "The abstract explicitly defines long-document QA."
+      },
+      {
+        "field": "exclude_reader_ft",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "requires neither training nor fine-tuning",
+        "rationale": "The method explicitly excludes fine-tuning."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_a9e79cc5f093aafd",
+    "query_id": "test-neg-02",
+    "title": "LLMs for LLMs: A Structured Prompting Methodology for Long Legal Documents",
+    "changes": [
+      {
+        "field": "exclude_reader_ft",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "a viable alternative to the often expensive fine-tuning",
+        "rationale": "The structured-prompting method is stated as an alternative to fine-tuning."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_79bf0d50a6e963e0",
+    "query_id": "test-neg-02",
+    "title": "Standing on the Shoulders of Giant Frozen Language Models",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 1
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_77add03a2297db1a",
+    "query_id": "test-neg-02",
+    "title": "SAGE: Selective Attention-Guided Extraction for Token-Efficient Document Indexing",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      },
+      {
+        "field": "topic_longdoc_qa",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "answering many heterogeneous questions over long document(s)",
+        "rationale": "The abstract directly addresses QA over long documents."
+      },
+      {
+        "field": "exclude_reader_ft",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "without the need for model fine-tuning",
+        "rationale": "The authors explicitly state that their framework needs no model fine-tuning."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_d677a4d39e5cee59",
+    "query_id": "test-neg-02",
+    "title": "Drilling Down into the Discourse Structure with LLMs for Long Document Question Answering",
+    "changes": [
+      {
+        "field": "topic_longdoc_qa",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "long document question answering",
+        "rationale": "The abstract explicitly defines the long-document QA task."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_c0a9101bc0fc83bb",
+    "query_id": "test-neg-02",
+    "title": "UncertaintyRAG: Span-Level Uncertainty Enhanced Long-Context Modeling for Retrieval-Augmented Generation",
+    "changes": [
+      {
+        "field": "exclude_reader_ft",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "without the need for fine-tuning",
+        "rationale": "The abstract explicitly states no fine-tuning is needed."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_ae6a51ba31d04e5c",
+    "query_id": "test-neg-04",
+    "title": "Addressing the Challenges of Mental Health Conversations with Large Language Models",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_0cf5a62d94437f7f",
+    "query_id": "test-neg-04",
+    "title": "Empathy Through Multimodality in Conversational Interfaces",
+    "changes": [
+      {
+        "field": "topic_mh_dialog",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "in the realm of mental health support",
+        "rationale": "The abstract explicitly identifies mental-health dialogue support."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_c0b94bbde2d38ed8",
+    "query_id": "test-neg-04",
+    "title": "Efficient and responsible transformer based conversational agents for emotionally supportive dialogue",
+    "changes": [
+      {
+        "field": "exclude_rlhf",
+        "old": "UNKNOWN",
+        "new": "EXPLICITLY_EXCLUDED",
+        "quote": "operates without reinforcement learning",
+        "rationale": "The method explicitly operates without reinforcement learning; this covers the narrower RLHF exclusion."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_d90369a148f03fa4",
+    "query_id": "test-neg-04",
+    "title": "Towards Privacy-Preserving Mental Health Support with Large Language Models",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      },
+      {
+        "field": "topic_mh_dialog",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "synthetic multi-turn counseling dataset",
+        "rationale": "The abstract directly describes multi-turn counseling support."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_78ce5f4902c80a9e",
+    "query_id": "test-neg-04",
+    "title": "Structured Dialogue System for Mental Health: An LLM Chatbot Leveraging the PM+ Guidelines",
+    "changes": [
+      {
+        "field": "topic_mh_dialog",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "chatbot designed to provide psychological counseling",
+        "rationale": "The abstract directly describes a counseling dialogue system."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_7bdec73328e31e0d",
+    "query_id": "test-neg-04",
+    "title": "CPsyCoun: A Report-based Multi-turn Dialogue Reconstruction and Evaluation Framework for Chinese Psychological Counseling",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      },
+      {
+        "field": "topic_mh_dialog",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "multi-turn dialogue reconstruction and evaluation framework for Chinese psychological counseling",
+        "rationale": "The abstract directly targets multi-turn psychological counseling dialogues."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_15ef4013b8acaec3",
+    "query_id": "test-neg-04",
+    "title": "TheraMind: A Strategic and Adaptive Agent for Longitudinal Psychological Counseling",
+    "changes": [
+      {
+        "field": "topic_mh_dialog",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "online longitudinal counseling",
+        "rationale": "The abstract directly describes a counseling dialogue agent."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_13ea8e795eb15241",
+    "query_id": "test-simple-03",
+    "title": "Federated and edge learning for large language models",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 1
+      },
+      {
+        "field": "topic_llm_compress",
+        "old": "SUPPORTED",
+        "new": "UNREADABLE",
+        "quote": "",
+        "rationale": "Only a placeholder abstract is available, and the title does not establish compression."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_7aa7b29ffb532254",
+    "query_id": "test-simple-03",
+    "title": "CE-CoLLM: Efficient and Adaptive Large Language Models Through Cloud-Edge Collaboration",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "topic_llm_compress",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN",
+        "quote": "",
+        "rationale": "Cloud-edge collaboration is not itself a model-compression technique."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_202c0957942e6ba0",
+    "query_id": "test-simple-03",
+    "title": "Intelligent data analysis in edge computing with large language models: applications, challenges, and future directions",
+    "changes": [
+      {
+        "field": "topic_llm_compress",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "model compression, distributed learning, and edge-friendly architectures",
+        "rationale": "The survey directly covers compression for LLM edge deployment."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_630cf0da96d26aa2",
+    "query_id": "test-simple-03",
+    "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration",
+    "changes": [
+      {
+        "field": "topic_llm_compress",
+        "old": "SUPPORTED",
+        "new": "SUPPORTED",
+        "quote": "significantly reducing model size",
+        "rationale": "The abstract directly describes LLM quantization and model-size reduction for edge deployment."
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_f4245d11b5f1c59f",
+    "query_id": "test-simple-04",
+    "title": "Prompt Engineering a Prompt Engineer",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 2,
+        "new": 3
+      },
+      {
+        "field": "topic_auto_prompt",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED",
+        "quote": "automatic prompt engineering",
+        "rationale": "The abstract explicitly describes automatic prompt engineering."
+      }
+    ]
+  }
+]

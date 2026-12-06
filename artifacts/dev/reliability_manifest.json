@@ -1,0 +1,19 @@
+{
+  "schema_version": "dev-reliability/1.0",
+  "status": "complete",
+  "query_file_sha256": "7a03d3e82fc73c756ca563535ca24a279cd9217915735cc9d85c63f4661ecffc",
+  "query_manifest_sha256": "ad06ecdddc386433b4ffe76c58f7266a65b6ceba224c41dff14d15b4fdbc0523",
+  "candidate_pool_sha256": "0ffd21d5a27780a5b91217fb7c39f149ec3c18d0f769b316c76f2c528f81987a",
+  "pair_file_sha256": "e83173b8d0c91e3f5d6fb63117548b59892a4a694bfa53961faee79d8d4e390a",
+  "pair_key_map_sha256": "1c0e383ccb577da5b697f401cf68ea516915b276e52a1968ad370bda53440272",
+  "rubric_sha256": "9502a2c62cb041251c9174254dbfc84f6fde2d85bc4762aacada525123af571d",
+  "prompt_template_sha256": "98600025453c5a35ba82d551735007e8dd296e63d42146ec703ae353e0d2e741",
+  "model_digests": [
+    "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04"
+  ],
+  "annotator_count": 1,
+  "pair_count": 48,
+  "provider_scope": "openalex_only",
+  "annotation_count": 48,
+  "notes": "Single-annotator set (ai_annotator_A, AI-generated and personally reviewed by the project owner on 2026-11-25). Per the frozen plan this is labeled self-consistency, not inter-annotator agreement; O3 claims must be narrowed accordingly. Validation report: artifacts/dev/label_validation_report.json (48/48 coverage, 0 missing, 0 duplicates, 0 polarity violations, 13/13 asserted-state quotes valid, 0 full-text-depth violations)."
+}

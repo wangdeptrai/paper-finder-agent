@@ -1,0 +1,628 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 17619,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-neg-02",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 17619,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "We deal with the problem of Question Answering (QA) over a long document, which poses a challenge for modern Large Language Models (LLMs). Although LLMs can handle increasingly longer context windows, they struggle to effectively utilize the long content. To address this issue, we introduce the concept of a virtual document (VDoc). A VDoc is created by selecting chunks from the original document that are most likely to contain the information needed to answer the user’s question, while ensuring they fit within the LLM’s context window. We hypothesize that providing a short and focused VDoc to the LLM is more effective than filling the entire context window with less relevant information. Our experiments confirm this hypothesis and demonstrate that using VDocs improves results on the QA task.",
+          "authors": [
+            "Y. Mass",
+            "Boaz Carmeli",
+            "Asaf Yehudai",
+            "Assaf Toledo",
+            "Nathaniel Mills"
+          ],
+          "canonical_id": "s2:e27367807b97cd7cb67d517ce8aeff9883e5ba94",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "A VDoc is created by selecting chunks from the original document that are most likely to contain the information needed to answer the user’s question, while ensuring they fit within the LLM’s context window.",
+                "original_quote": "A VDoc is created by selecting chunks from the original document that are most likely to contain the information needed to answer the user’s question, while ensuring they fit within the LLM’s context window.",
+                "page": null,
+                "quote": "A VDoc is created by selecting chunks from the original document that are most likely to contain the information needed to answer the user’s question, while ensuring they fit within the LLM’s context window.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/e27367807b97cd7cb67d517ce8aeff9883e5ba94",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a virtual-document selection method for QA over long documents with LLMs, but it does not state whether the reader model is fine-tuned. The absence of an explicit mention of fine-tuning is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 2,
+          "doctype": "JournalArticle",
+          "doi": "10.18653/v1/2024.findings-emnlp.757",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.findings-emnlp.757.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06605089174652294,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404780926",
+            "semantic_scholar": "e27367807b97cd7cb67d517ce8aeff9883e5ba94"
+          },
+          "source_ranks": {
+            "openalex": 1,
+            "semantic_scholar": 1
+          },
+          "title": "More Bang for your Context: Virtual Documents for Question Answering over Long Documents",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/e27367807b97cd7cb67d517ce8aeff9883e5ba94",
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "year": 2024
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have issues with document question answering (QA) in situations where the document is unable to fit in the small context length of an LLM. To overcome this issue, most existing works focus on retrieving the relevant context from the document, representing them as plain text. However, documents such as PDFs, web pages, and presentations are naturally structured with different pages, tables, sections, and so on. Representing such structured documents as plain text is incongruous with the user’s mental model of these documents with rich structure. When a system has to query the document for context, this incongruity is brought to the fore, and seemingly trivial questions can trip up the QA system. To bridge this fundamental gap in handling structured documents, we propose an approach called PDFTriage that enables models to retrieve the context based on either structure or content. Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail. To facilitate further research on this fundamental problem, we release our benchmark dataset consisting of 900+ human-generated questions over 80 structured documents from 10 different categories of question types for document QA. Our code and datasets will be released soon on Github.",
+          "authors": [
+            "Jon Saad-Falcon",
+            "Joe Barrow",
+            "A. Siu",
+            "A. Nenkova",
+            "Seunghyun Yoon",
+            "Ryan A. Rossi",
+            "Franck Dernoncourt"
+          ],
+          "canonical_id": "s2:3de4c6545e535562a9b6770eac1c52513aa72694",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail.",
+                "original_quote": "Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail.",
+                "page": null,
+                "quote": "Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/3de4c6545e535562a9b6770eac1c52513aa72694",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes retrieval-augmented LLMs and PDFTriage-augmented models for document QA, but it does not state whether the reader model is fine-tuned. The absence of an explicit mention of fine-tuning is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 56,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2309.08872",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2309.08872",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06654480823265452,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4386875117",
+            "semantic_scholar": "3de4c6545e535562a9b6770eac1c52513aa72694"
+          },
+          "source_ranks": {
+            "openalex": 2,
+            "semantic_scholar": 3
+          },
+          "title": "PDFTriage: Question Answering over Long, Structured Documents",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/3de4c6545e535562a9b6770eac1c52513aa72694",
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "year": 2023
+        },
+        {
+          "abstract": "We propose a new model, DocHopper, that iteratively attends to different parts of long, hierarchically structured documents to answer complex questions. Similar to multi-hop question-answering (QA) systems, at each step, DocHopper uses a query $q$ to attend to information from a document, combines this ``retrieved'' information with $q$ to produce the next query. However, in contrast to most previous multi-hop QA systems, DocHopper is able to ``retrieve'' either short passages or long sections of the document, thus emulating a multi-step process of ``navigating'' through a long document to answer a question. To enable this novel behavior, DocHopper does not combine document information with $q$ by concatenating text to the text of $q$, but by combining a compact neural representation of $q$ with a compact neural representation of a hierarchical part of the document, which can potentially be quite large. We experiment with DocHopper on four different QA tasks that require reading long and complex documents to answer multi-hop questions, and show that DocHopper achieves state-of-the-art results on three of the datasets. Additionally, DocHopper is efficient at inference time, being 3--10 times faster than the baselines.",
+          "authors": [
+            "Haitian Sun",
+            "William W. Cohen",
+            "R. Salakhutdinov"
+          ],
+          "canonical_id": "s2:2f7c03f0d3c6f51728e925a874c49a25559cc6b3",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We propose a new model, DocHopper, that iteratively attends to different parts of long, hierarchically structured documents to answer complex questions.",
+                "original_quote": "We propose a new model, DocHopper, that iteratively attends to different parts of long, hierarchically structured documents to answer complex questions.",
+                "page": null,
+                "quote": "We propose a new model, DocHopper, that iteratively attends to different parts of long, hierarchically structured documents to answer complex questions.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/2f7c03f0d3c6f51728e925a874c49a25559cc6b3",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes question answering over long documents but does not state whether the reader model is fine-tuned. Absence of the term is insufficient to conclude that fine-tuning is not used.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 15,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2106.00200",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2106.00200",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06574503748662207,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3209173397",
+            "semantic_scholar": "2f7c03f0d3c6f51728e925a874c49a25559cc6b3"
+          },
+          "source_ranks": {
+            "openalex": 4,
+            "semantic_scholar": 2
+          },
+          "title": "End-to-End Multihop Retrieval for Compositional Question Answering over Long Documents",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/2f7c03f0d3c6f51728e925a874c49a25559cc6b3",
+          "venue": "arXiv.org",
+          "year": 2021
+        },
+        {
+          "abstract": "We present a framework for question answering that can efficiently scale to longer documents while maintaining or even improving performance of state-of-the-art models. While most successful approaches for reading comprehension rely on recurrent neural networks (RNNs), running them over long documents is prohibitively slow because it is difficult to parallelize over sequences. Inspired by how people first skim the document, identify relevant parts, and carefully read these parts to produce an answer, we combine a coarse, fast model for selecting relevant sentences and a more expensive RNN for producing the answer from those sentences. We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning. Experiments demonstrate state-of-the-art performance on a challenging subset of the WikiReading dataset and on a new dataset, while speeding up the model by 3.5x-6.7x.",
+          "authors": [
+            "Eunsol Choi",
+            "Daniel Hewlett",
+            "J. Uszkoreit",
+            "I. Polosukhin",
+            "Alexandre Lacoste",
+            "Jonathan Berant"
+          ],
+          "canonical_id": "s2:5256b6d0ffe5b0dbcd979e2a8404326732b5ed51",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning.",
+                "original_quote": "We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning.",
+                "page": null,
+                "quote": "We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/5256b6d0ffe5b0dbcd979e2a8404326732b5ed51",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes training sentence selection jointly from the answer using reinforcement learning, but it does not specify whether the reader model is fine-tuned. The absence of the term 'fine-tuning' is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 173,
+          "doctype": "JournalArticle",
+          "doi": "10.18653/v1/P17-1020",
+          "fulltext": {
+            "oa_url": "https://www.aclweb.org/anthology/P17-1020.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06510432278002776,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2741263286",
+            "semantic_scholar": "5256b6d0ffe5b0dbcd979e2a8404326732b5ed51"
+          },
+          "source_ranks": {
+            "openalex": 6,
+            "semantic_scholar": 7
+          },
+          "title": "Coarse-to-Fine Question Answering for Long Documents",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/5256b6d0ffe5b0dbcd979e2a8404326732b5ed51",
+          "venue": "Annual Meeting of the Association for Computational Linguistics",
+          "year": 2016
+        },
+        {
+          "abstract": "Large language models (LLMs) have achieved tremendous success in understanding language and processing text. However, question-answering (QA) on lengthy documents faces challenges of resource constraints and a high propensity for errors, even for the most advanced models such as GPT-4 and Claude2.In this paper, we introduce _LongAgent_, a multi-agent collaboration method that enables efficient and effective QA over 128k-token-long documents. _LongAgent_ adopts a _divide-and-conquer_ strategy, breaking down lengthy documents into shorter, more manageable text chunks. A leader agent comprehends the user’s query and organizes the member agents to read their assigned chunks, reasoning a final answer through multiple rounds of discussion.Due to members’ hallucinations, it’s difficult to guarantee that every response provided by each member is accurate.To address this, we develop an _inter-member communication_ mechanism that facilitates information sharing, allowing for the detection and mitigation of hallucinatory responses.Experimental results show that a LLaMA-2 7B driven by _LongAgent_ can effectively support QA over 128k-token documents, achieving 16.42% and 1.63% accuracy gains over GPT-4 on single-hop and multi-hop QA settings, respectively.",
+          "authors": [
+            "Jun Zhao",
+            "Can Zu",
+            "Xu Hao",
+            "Yi Lu",
+            "Wei He",
+            "Yi-Wen Ding",
+            "Tao Gui",
+            "Qi Zhang",
+            "Xuan-Jing Huang"
+          ],
+          "canonical_id": "s2:be5658be10be6300967ca4906a8c862a8f76cf30",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this paper, we introduce _LongAgent_, a multi-agent collaboration method that enables efficient and effective QA over 128k-token-long documents.",
+                "original_quote": "In this paper, we introduce _LongAgent_, a multi-agent collaboration method that enables efficient and effective QA over 128k-token-long documents.",
+                "page": null,
+                "quote": "In this paper, we introduce _LongAgent_, a multi-agent collaboration method that enables efficient and effective QA over 128k-token-long documents.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/be5658be10be6300967ca4906a8c862a8f76cf30",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract confirms that the paper addresses question answering over very long documents, but it does not state whether the reader model is fine-tuned. The absence of an explicit fine-tuning mention is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 29,
+          "doctype": "JournalArticle",
+          "doi": "10.18653/v1/2024.emnlp-main.912",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.emnlp-main.912.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06438176012380971,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404782824",
+            "semantic_scholar": "be5658be10be6300967ca4906a8c862a8f76cf30"
+          },
+          "source_ranks": {
+            "openalex": 9,
+            "semantic_scholar": 4
+          },
+          "title": "LONGAGENT: Achieving Question Answering for 128k-Token-Long Documents through Multi-Agent Collaboration",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/be5658be10be6300967ca4906a8c862a8f76cf30",
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "year": 2024
+        },
+        {
+          "abstract": "We introduce the first large-scale corpus for long form question answering, a task requiring elaborate and in-depth answers to open-ended questions. The dataset comprises 270K threads from the Reddit forum “Explain Like I’m Five” (ELI5) where an online community provides answers to questions which are comprehensible by five year olds. Compared to existing datasets, ELI5 comprises diverse questions requiring multi-sentence answers. We provide a large set of web documents to help answer the question. Automatic and human evaluations show that an abstractive model trained with a multi-task objective outperforms conventional Seq2Seq, language modeling, as well as a strong extractive baseline.However, our best model is still far from human performance since raters prefer gold responses in over 86% of cases, leaving ample opportunity for future improvement.",
+          "authors": [
+            "Angela Fan",
+            "Yacine Jernite",
+            "Ethan Perez",
+            "D. Grangier",
+            "J. Weston",
+            "M. Auli"
+          ],
+          "canonical_id": "s2:ebf59587f8f170ff4241c42263bbfb9da5bd2135",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "an abstractive model trained with a multi-task objective",
+                "original_quote": "an abstractive model trained with a multi-task objective",
+                "page": null,
+                "quote": "an abstractive model trained with a multi-task objective",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/ebf59587f8f170ff4241c42263bbfb9da5bd2135",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions that an abstractive model is trained with a multi-task objective, but it does not specify whether this involves fine-tuning a reader model. Therefore, the abstract is insufficient to determine whether the exclusion is violated or not.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 910,
+          "doctype": "JournalArticle",
+          "doi": "10.18653/v1/P19-1346",
+          "fulltext": {
+            "oa_url": "https://www.aclweb.org/anthology/P19-1346.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0638296714940451,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2950681488",
+            "semantic_scholar": "ebf59587f8f170ff4241c42263bbfb9da5bd2135"
+          },
+          "source_ranks": {
+            "openalex": 7,
+            "semantic_scholar": 16
+          },
+          "title": "ELI5: Long Form Question Answering",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/ebf59587f8f170ff4241c42263bbfb9da5bd2135",
+          "venue": "Annual Meeting of the Association for Computational Linguistics",
+          "year": 2019
+        },
+        {
+          "abstract": "We present a framework for question answering that can efficiently scale to longer documents while maintaining or even improving performance of state-of-the-art models. While most successful approaches for reading comprehension rely on recurrent neural networks (RNNs), running them over long documents is prohibitively slow because it is difficult to parallelize over sequences. Inspired by how people first skim the document, identify relevant parts, and carefully read these parts to produce an answer, we combine a coarse, fast model for selecting relevant sentences and a more expensive RNN for producing the answer from those sentences. We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning. Experiments demonstrate the state of the art performance on a challenging subset of the Wikireading and on a new dataset, while speeding up the model by 3.5x-6.7x.",
+          "authors": [
+            "Eunsol Choi",
+            "Daniel Hewlett",
+            "Alexandre Lacoste",
+            "I. Polosukhin",
+            "J. Uszkoreit",
+            "Jonathan Berant"
+          ],
+          "canonical_id": "s2:62a7fc51bcca0f242cfadedff98a553afc3a1704",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning.",
+                "original_quote": "We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning.",
+                "page": null,
+                "quote": "We treat sentence selection as a latent variable trained jointly from the answer only using reinforcement learning.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/62a7fc51bcca0f242cfadedff98a553afc3a1704",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes training sentence selection jointly from the answer using reinforcement learning, but it does not state whether the reader model is fine-tuned. The absence of the term 'fine-tuning' is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 20,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.1611.01839",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/1611.01839",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06289949393583026,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2555025048",
+            "semantic_scholar": "62a7fc51bcca0f242cfadedff98a553afc3a1704"
+          },
+          "source_ranks": {
+            "openalex": 8,
+            "semantic_scholar": 11
+          },
+          "title": "Hierarchical Question Answering for Long Documents",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/62a7fc51bcca0f242cfadedff98a553afc3a1704",
+          "venue": "arXiv.org",
+          "year": 2016
+        },
+        {
+          "abstract": "Existing long-document question answering systems typically process texts as flat sequences or use heuristic chunking, which overlook the discourse structures that naturally guide human comprehension. We present a discourse-aware hierarchical framework that leverages rhetorical structure theory (RST) for long document question answering. Our approach converts discourse trees into sentence-level representations and employs LLM-enhanced node representations to bridge structural and semantic information. The framework involves three key innovations: language-universal discourse parsing for lengthy documents, LLM-based enhancement of discourse relation nodes, and structure-guided hierarchical retrieval. Extensive experiments on four datasets demonstrate consistent improvements over existing approaches through the incorporation of discourse structure, across multiple genres and languages. Moreover, the proposed framework exhibits strong robustness across diverse document types and linguistic settings.",
+          "authors": [
+            "Huiyao Chen",
+            "Yi Yang",
+            "Yinghui Li",
+            "Mei-Shan Zhang",
+            "Bao-Tian Hu",
+            "Min Zhang"
+          ],
+          "canonical_id": "s2:9a67cc9ec8c01d0087f408f414d1c130a456c624",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "LLM-based enhancement of discourse relation nodes",
+                "original_quote": "LLM-based enhancement of discourse relation nodes",
+                "page": null,
+                "quote": "LLM-based enhancement of discourse relation nodes",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/9a67cc9ec8c01d0087f408f414d1c130a456c624",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a discourse-aware hierarchical framework for long-document question answering and mentions LLM-based enhancement, but it does not state whether the reader model is fine-tuned. Absence of the term is insufficient to conclude that fine-tuning is not used.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 15,
+          "doctype": "JournalArticle",
+          "doi": "10.18653/v1/2026.acl-long.829",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2026.acl-long.829.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06151740040201156,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4414812773",
+            "semantic_scholar": "9a67cc9ec8c01d0087f408f414d1c130a456c624"
+          },
+          "source_ranks": {
+            "openalex": 18,
+            "semantic_scholar": 8
+          },
+          "title": "Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/9a67cc9ec8c01d0087f408f414d1c130a456c624",
+          "venue": "Annual Meeting of the Association for Computational Linguistics",
+          "year": 2025
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have issues with document question answering (QA) in situations where the document is unable to fit in the small context length of an LLM. To overcome this issue, most existing works focus on retrieving the relevant context from the document, representing them as plain text. However, documents such as PDFs, web pages, and presentations are naturally structured with different pages, tables, sections, and so on. Representing such structured documents as plain text is incongruous with the user’s mental model of these documents with rich structure. When a system has to query the document for context, this incongruity is brought to the fore, and seemingly trivial questions can trip up the QA system. To bridge this fundamental gap in handling structured documents, we propose an approach called PDFTriage that enables models to retrieve the context based on either structure or content. Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail. To facilitate further research on this fundamental problem, we release our benchmark dataset consisting of 900+ human-generated questions over 80 structured documents from 10 different categories of question types for document QA. Our code and datasets will be released soon on Github.",
+          "authors": [
+            "Jon Saad-Falcon",
+            "Joe Barrow",
+            "Alexa Fay Siu",
+            "Ani Nenkova",
+            "Seunghyun Yoon",
+            "Ryan A. Rossi",
+            "Franck Dernoncourt"
+          ],
+          "canonical_id": "oa:W4404783839",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail.",
+                "original_quote": "Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail.",
+                "page": null,
+                "quote": "Our experiments demonstrate the effectiveness of the proposed PDFTriage-augmented models across several classes of questions where existing retrieval-augmented LLMs fail.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4404783839",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses document QA over long structured documents and PDFTriage-augmented/retrieval-augmented LLMs, but it does not state whether the reader model is fine-tuned. The absence of an explicit fine-tuning mention is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 41,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.emnlp-industry.13",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.emnlp-industry.13.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.050283150409315414,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404783839"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "PDFTriage: Question Answering over Long, Structured Documents",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4404783839",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2024
+        },
+        {
+          "abstract": "Answering questions over long multimodal documents requires locating relevant evidence across pages containing text, tables, and figures. When the document exceeds the model's context window, selective retrieval becomes necessary. We introduce VistaTree, a document question-answering agent that builds a summary tree directly from rendered page images. VistaTree segments documents into contiguous page spans, recursively groups them into a topic hierarchy, and refines sibling summaries to distinguish neighboring sections. At query time, the agent uses node summaries to select relevant nodes and reads the corresponding pages, using hierarchical navigation when the full outline exceeds the context budget. Experiments on MMLongBench-Doc and LongDocURL evaluate answer quality and retrieval cost using a locally hosted vision-language model, and quantify the performance gap between global and hierarchical access to the index.",
+          "authors": [
+            "Ye-Xiang Cheng",
+            "Xiao-Chen Zheng",
+            "David Tokar",
+            "T. Doktorova"
+          ],
+          "canonical_id": "s2:bb1ff89b969f6314452dd1f8cfebb87f1c843aa2",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Experiments on MMLongBench-Doc and LongDocURL evaluate answer quality and retrieval cost using a locally hosted vision-language model, and quantify the performance gap between global and hierarchical access to the index.",
+                "original_quote": "Experiments on MMLongBench-Doc and LongDocURL evaluate answer quality and retrieval cost using a locally hosted vision-language model, and quantify the performance gap between global and hierarchical access to the index.",
+                "page": null,
+                "quote": "Experiments on MMLongBench-Doc and LongDocURL evaluate answer quality and retrieval cost using a locally hosted vision-language model, and quantify the performance gap between global and hierarchical access to the index.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/bb1ff89b969f6314452dd1f8cfebb87f1c843aa2",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes using a locally hosted vision-language model for experiments but does not state whether the reader model is fine-tuned. Absence of an explicit fine-tuning mention is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": null,
+          "doi": null,
+          "fulltext": null,
+          "rrf_score": 0.048171500630517027,
+          "source_ids": {
+            "semantic_scholar": "bb1ff89b969f6314452dd1f8cfebb87f1c843aa2"
+          },
+          "source_ranks": {
+            "semantic_scholar": 5
+          },
+          "title": "VistaTree: Question Answering over Long Multimodal Documents with Image-Derived Summary Trees",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/bb1ff89b969f6314452dd1f8cfebb87f1c843aa2",
+          "venue": "",
+          "year": 2026
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(fine-tuning the reader model)",
+            "text": "exclude papers that use fine-tuning the reader model"
+          }
+        ],
+        "original_query": "Question answering over long documents without fine-tuning the reader model",
+        "topical_intent": "Question answering over long documents without fine-tuning the reader model"
+      },
+      "replay_url": "/v1/replay/run_20261127T052653Z_f6e97f2c",
+      "run_id": "run_20261127T052653Z_f6e97f2c",
+      "variant": "baseline_abs",
+      "warnings": []
+    },
+    "run_id": "pending_test-neg-02",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T052653Z_f6e97f2c",
+  "saved_at": "2026-11-27T05:26:53.519254+00:00",
+  "sha256": "68306acd91b0cddbd2683526766d0d7ca1147f1c697385e4b92c4b2e854367ac"
+}

@@ -1,0 +1,551 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 17386,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-meta-03",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 17386,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Large Language Models (LLMs) have shown extraordinary capabilities in understanding and generating text that closely mirrors human communication. However, a primary limitation lies in the significant computational demands during training, arising from their extensive parameterization. This challenge is further intensified by the dynamic nature of the world, necessitating frequent updates to LLMs to correct outdated information or integrate new knowledge, thereby ensuring their continued relevance. Note that many applications demand continual model adjustments post-training to address deficiencies or undesirable behaviors. There is an increasing interest in efficient, lightweight methods for on-the-fly model modifications. To this end, recent years have seen a burgeoning in the techniques of knowledge editing for LLMs, which aim to efficiently modify LLMs' behaviors within specific domains while preserving overall performance across various inputs. In this paper, we first define the knowledge editing problem and then provide a comprehensive review of cutting-edge approaches. Drawing inspiration from educational and cognitive research theories, we propose a unified categorization criterion that classifies knowledge editing methods into three groups: resorting to external knowledge, merging knowledge into the model, and editing intrinsic knowledge. Furthermore, we introduce a new benchmark, KnowEdit, for a comprehensive empirical evaluation of representative knowledge editing approaches. Additionally, we provide an in-depth analysis of knowledge location, which can give a deeper understanding of the knowledge structures inherent within LLMs. Finally, we discuss several potential applications of knowledge editing, outlining its broad and impactful implications.",
+          "authors": [
+            "Ningyu Zhang",
+            "Yunzhi Yao",
+            "Bozhong Tian",
+            "Peng Wang",
+            "Shumin Deng",
+            "Mengru Wang",
+            "Zekun Xi",
+            "Shengyu Mao",
+            "Jintian Zhang",
+            "Yuansheng Ni",
+            "Siyuan Cheng",
+            "Ziwen Xu",
+            "Xin Xu",
+            "Jia-Chen Gu",
+            "Yong Jiang",
+            "Pengjun Xie",
+            "Fei Huang",
+            "Lei Liang",
+            "Zhang, Zhiqiang",
+            "Xiao‐Wei Zhu",
+            "Zhou, Jun",
+            "Huajun Chen"
+          ],
+          "canonical_id": "oa:W4390572883",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 429,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2401.01286",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2401.01286",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.056749456468976375,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4390572883"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "A Comprehensive Study of Knowledge Editing for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4390572883",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Even with their remarkable capabilities, Large Language Models (LLMs) like ChatGPT are not without challenges, particularly in maintaining factual accuracy and logical consistency.A primary concern is the ability to efficiently update these LLMs to rectify inaccuracies without undergoing comprehensive retraining or continuous training processes, which can be resource-intensive and time-consuming.The ability to edit LLMs presents a promising solution, allowing for modifications in specific areas of interest while preserving the model's overall performance across various tasks.This tutorial is designed to familiarize NLP researchers with the latest advancements and emerging techniques in editing LLMs.Our goal is to offer a thorough and up-to-date review of state-of-the-art methodologies, complemented by practical tools, and to highlight new avenues for research within the community.All referenced resources are available at https://github.com/zjunlp/KnowledgeEditingPapers.",
+          "authors": [
+            "Ningyu Zhang",
+            "Yunzhi Yao",
+            "Shumin Deng"
+          ],
+          "canonical_id": "oa:W7131788864",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 18,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.63317/2igni6uj3xpq",
+          "fulltext": {
+            "oa_url": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/tutorials/pdf/2024.tutorials-1.6.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.050743689848675964,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7131788864"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Knowledge Editing for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7131788864",
+          "venue": "Language Resources and Evaluation Conference (LREC)",
+          "year": 2024
+        },
+        {
+          "abstract": "Neural language models (LMs) represent facts about the world described by text. Sometimes these facts derive from training data (in most LMs, a representation of the word \"banana\" encodes the fact that bananas are fruits). Sometimes facts derive from input text itself (a representation of the sentence \"I poured out the bottle\" encodes the fact that the bottle became empty). We describe REMEDI, a method for learning to map statements in natural language to fact encodings in an LM's internal representation system. REMEDI encodings can be used as knowledge editors: when added to LM hidden representations, they modify downstream generation to be consistent with new facts. REMEDI encodings may also be used as probes: when compared to LM representations, they reveal which properties LMs already attribute to mentioned entities, in some cases making it possible to predict when LMs will generate outputs that conflict with background knowledge or input text. REMEDI thus links work on probing, prompting, and LM editing, and offers steps toward general tools for fine-grained inspection and control of knowledge in LMs.",
+          "authors": [
+            "Evan J. Hernandez",
+            "Belinda Z. Li",
+            "Jacob Andreas"
+          ],
+          "canonical_id": "oa:W4362598605",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 249,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2304.00740",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2304.00740",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05704274875184144,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4362598605"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Inspecting and Editing Knowledge Representations in Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4362598605",
+          "venue": "arXiv",
+          "year": 2023
+        },
+        {
+          "abstract": "This survey article delves into the emerging and critical area of symbolic knowledge distillation in large language models (LLMs). As LLMs such as generative pretrained transformer-3 (GPT-3) and bidirectional encoder representations from transformers (BERT) continue to expand in scale and complexity, the challenge of effectively harnessing their extensive knowledge becomes paramount. This survey concentrates on the process of distilling the intricate, often implicit knowledge contained within these models into a more symbolic, explicit form. This transformation is crucial for enhancing the interpretability, efficiency, and applicability of LLMs. We categorize the existing research based on methodologies and applications, focusing on how symbolic knowledge distillation can be used to improve the transparency and functionality of smaller, more efficient artificial intelligence (AI) models. The survey discusses the core challenges, including maintaining the depth of knowledge in a comprehensible format, and explores the various approaches and techniques that have been developed in this field. We identify gaps in current research and potential opportunities for future advancements. This survey aims to provide a comprehensive overview of symbolic knowledge distillation in LLMs, spotlighting its significance in the progression toward more accessible and efficient AI systems.",
+          "authors": [
+            "Acharya Kamal",
+            "Alvaro Velasquez",
+            "Houbing Song"
+          ],
+          "canonical_id": "oa:W4400644218",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 83,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1109/tai.2024.3428519",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2408.10210",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05408523308635994,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4400644218"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "A Survey on Symbolic Knowledge Distillation of Large Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4400644218",
+          "venue": "IEEE Transactions on Artificial Intelligence",
+          "year": 2024
+        },
+        {
+          "abstract": "A major factor in the recent success of large language models is the use of enormous and ever-growing text datasets for unsupervised pre-training. However, naively training a model on all available data may not be optimal (or feasible), as the quality of available text data can vary. Filtering out data can also decrease the carbon footprint and financial costs of training models by reducing the amount of training required. Data selection methods aim to determine which candidate data points to include in the training dataset and how to appropriately sample from the selected data points. The promise of improved data selection methods has caused the volume of research in the area to rapidly expand. However, because deep learning is mostly driven by empirical evidence and experimentation on large-scale data is expensive, few organizations have the resources for extensive data selection research. Consequently, knowledge of effective data selection practices has become concentrated within a few organizations, many of which do not openly share their findings and methodologies. To narrow this gap in knowledge, we present a comprehensive review of existing literature on data selection methods and related research areas, providing a taxonomy of existing approaches. By describing the current landscape of research, this work aims to accelerate progress in data selection by establishing an entry point for new and established researchers. Additionally, throughout this review we draw attention to noticeable holes in the literature and conclude the paper by proposing promising avenues for future research.",
+          "authors": [
+            "Alon Albalak",
+            "Yanai Elazar",
+            "Sang Michael Xie",
+            "Shayne Longpre",
+            "Nathan Lambert",
+            "Xinyi Wang",
+            "Niklas Muennighoff",
+            "Bairu Hou",
+            "Liangming Pan",
+            "Haewon Jeong",
+            "Colin Raffel",
+            "Shiyu Chang",
+            "Tatsunori Hashimoto",
+            "William Yang Wang"
+          ],
+          "canonical_id": "oa:W4392223203",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 393,
+          "doctype": "article",
+          "doi": "https://doi.org/10.48550/arxiv.2402.16827",
+          "fulltext": {
+            "oa_url": "https://openreview.net/forum?id=XfHWcNTSHp",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05408467520636287,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4392223203"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "A Survey on Data Selection for Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4392223203",
+          "venue": "Transactions on machine learning research",
+          "year": 2024
+        },
+        {
+          "abstract": "When the world changes, so does the text that people write about it. How do we build language models that can be easily updated to reflect these changes? One popular approach is retrieval-augmented generation (RAG), in which new documents are inserted into a knowledge base and retrieved during prediction for downstream tasks. Most prior work on RAG has focused on improving model behavior during *prediction* through better retrieval or reasoning. This paper introduces ERASE, which instead improves model behavior **when new documents are acquired**, by incrementally deleting or rewriting other entries in the knowledge base each time a document is added. In two new datasets evaluating models’ ability to answer questions about a stream of news articles or conversations, ERASE improves accuracy relative to conventional retrieval-augmented generation by 7-13% (Mixtral-8x7B) and 6-10% (Llama-3-8B) absolute. This improvement is complementary to improved retrieval or reasoning for RAG: we demonstrate an 11% improvement by applying ERASE to SelfRAG.",
+          "authors": [
+            "Belinda Z. Li",
+            "Emmy Liu",
+            "Alexis Ross",
+            "A. Zeitoun",
+            "Graham Neubig",
+            "Jacob Andreas"
+          ],
+          "canonical_id": "oa:W4411113084",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 19,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.168",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.findings-naacl.168.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05028519701261789,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411113084"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "Language Modeling with Editable External Knowledge",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4411113084",
+          "venue": "Findings of the Association for Computational Linguistics: NAACL",
+          "year": 2025
+        },
+        {
+          "abstract": "The rapid evolution of large language models (LLMs) has driven a transformative shift in artificial intelligence (AI), reshaping both research paradigms and practical applications. Distinguished from their predecessors by unprecedented scale and advanced capabilities, LLMs necessitate new frameworks for understanding their development, behavior, and societal impact. This survey systematically reviews recent advancements in LLM techniques across four key dimensions: (1) pre-training methodologies, which establish core model capabilities through large-scale self-supervised training, architectural innovations, and data curation strategies; (2) post-training techniques, including supervised fine-tuning and reinforcement learning, which adapt foundational models to downstream tasks and enhance their alignment and safety; (3) utilization strategies, such as in-context learning, prompt engineering, and agentic reasoning, that optimize real-world deployment and enable effective interaction with external environments; and (4) evaluation methods, encompassing benchmarks for key ability dimensions such as core language capabilities, reasoning, and safety, which support comprehensive and reliable assessment of model performance. Additionally, we identify critical research issues, including those concerning theoretical foundations, efficient scaling, alignment, and agentic capability, and highlight the open challenges they present. By synthesizing state-of-the-art insights and emerging trends, this survey aims to provide a systematic and comprehensive framework for understanding the trajectory, current limitations, and future directions of LLM progress.",
+          "authors": [
+            "Wayne Xin Zhao",
+            "Kun Zhou",
+            "Junyi Li",
+            "Tianyi Tang",
+            "Zican Dong",
+            "Yupeng Hou",
+            "Beichen Zhang",
+            "Yingqian Min",
+            "Junjie Zhang",
+            "Peiyu Liu",
+            "Xiaolei Wang",
+            "Yifan Du",
+            "Chen Yang",
+            "Yushuo Chen",
+            "Zhipeng Chen",
+            "Jinhao Jiang",
+            "Ruiyang Ren",
+            "Yifan Li",
+            "Xinyu Tang",
+            "Zikang Liu",
+            "Yiwen Hu",
+            "Jian‐Yun Nie",
+            "Ji-Rong Wen"
+          ],
+          "canonical_id": "oa:W4362515116",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 8681,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s11704-026-60308-3",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-026-60308-3.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04931798074421025,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4362515116"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "A Survey of Large Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4362515116",
+          "venue": "Frontiers of Computer Science",
+          "year": 2026
+        },
+        {
+          "abstract": "Recent years have witnessed remarkable progress made in large language models (LLMs). Such advancements, while garnering significant attention, have concurrently elicited various concerns. The potential of these models is undeniably vast; however, they may yield texts that are imprecise, misleading, or even detrimental. Consequently, it becomes paramount to employ alignment techniques to ensure these models to exhibit behaviors consistent with human values. This survey endeavors to furnish an extensive exploration of alignment methodologies designed for LLMs, in conjunction with the extant capability research in this domain. Adopting the lens of AI alignment, we categorize the prevailing methods and emergent proposals for the alignment of LLMs into outer and inner alignment. We also probe into salient issues including the models' interpretability, and potential vulnerabilities to adversarial attacks. To assess LLM alignment, we present a wide variety of benchmarks and evaluation methodologies. After discussing the state of alignment research for LLMs, we finally cast a vision toward the future, contemplating the promising avenues of research that lie ahead. Our aspiration for this survey extends beyond merely spurring research interests in this realm. We also envision bridging the gap between the AI alignment research community and the researchers engrossed in the capability exploration of LLMs for both capable and safe LLMs.",
+          "authors": [
+            "Tianhao Shen",
+            "Renren Jin",
+            "Yufei Huang",
+            "Chuang Liu",
+            "Weilong Dong",
+            "Zishan Guo",
+            "Xinwei Wu",
+            "Yan Liu",
+            "Deyi Xiong"
+          ],
+          "canonical_id": "oa:W4387156634",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 481,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2309.15025",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2309.15025",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04603346394532005,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4387156634"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Large Language Model Alignment: A Survey",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4387156634",
+          "venue": "arXiv",
+          "year": 2023
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have garnered remarkable advancements across diverse code-related tasks, known as Code LLMs, particularly in code generation that generates source code with LLM from natural language descriptions. This burgeoning field has captured significant interest from both academic researchers and industry professionals due to its practical significance in software development, e.g., GitHub Copilot. Despite the active exploration of LLMs for a variety of code tasks, either from the perspective of Natural Language Processing (NLP) or Software Engineering (SE) or both, there is a noticeable absence of a comprehensive and up-to-date literature review dedicated to LLM for code generation. In this survey, we aim to bridge this gap by providing a systematic literature review that serves as a valuable reference for researchers investigating the cutting-edge progress in LLMs for code generation. We introduce a taxonomy to categorize and discuss the recent developments in LLMs for code generation, covering aspects such as data curation, latest advances, performance evaluation, ethical implications, environmental impact, and real-world applications. In addition, we present a historical overview of the evolution of LLMs for code generation and provide a quantitative and qualitative comparative analysis of experimental results of code LLMs, sourced from their original papers to ensure a fair comparison on the HumanEval, MBPP, and BigCodeBench benchmarks, across various levels of difficulty and types of programming tasks, to highlight the progressive enhancements in LLM capabilities for code generation. We identify critical challenges and promising opportunities regarding the gap between academia and practical development. Furthermore, we have established a dedicated resource GitHub page (https://github.com/juyongjiang/CodeLLMSurvey) to continuously document and disseminate the most recent advances in the field.",
+          "authors": [
+            "Juyong Jiang",
+            "Fan Wang",
+            "Jiasi Shen",
+            "Sungju Kim",
+            "Sunghun Kim"
+          ],
+          "canonical_id": "oa:W7125135101",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1546,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1145/3747588",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2406.00515",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05386780367384964,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7125135101"
+          },
+          "source_ranks": {
+            "openalex": 11
+          },
+          "title": "A Survey on Large Language Models for Code Generation",
+          "topical_grade": 0,
+          "url": "https://openalex.org/W7125135101",
+          "venue": "ACM Transactions on Software Engineering and Methodology",
+          "year": 2026
+        },
+        {
+          "abstract": "Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in human-level intelligence, leading to a surge in research on LLM-based autonomous agents. In this paper, we present a comprehensive survey of these studies, delivering a systematic review of LLM-based autonomous agents from a holistic perspective. We first discuss the construction of LLM-based autonomous agents, proposing a unified framework that encompasses much of previous work. Then, we present a overview of the diverse applications of LLM-based autonomous agents in social science, natural science, and engineering. Finally, we delve into the evaluation strategies commonly used for LLM-based autonomous agents. Based on the previous studies, we also present several challenges and future directions in this field.",
+          "authors": [
+            "Lei Wang",
+            "Chen Ma",
+            "Xueyang Feng",
+            "Zeyu Zhang",
+            "Hao Yang",
+            "Jingsen Zhang",
+            "Zhiyuan Chen",
+            "Jiakai Tang",
+            "Xu Chen",
+            "Yankai Lin",
+            "Wayne Xin Zhao",
+            "Zhewei Wei",
+            "Ji-Rong Wen"
+          ],
+          "canonical_id": "oa:W4393065402",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 5682,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s11704-024-40231-1",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s11704-024-40231-1.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.052445442523142954,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4393065402"
+          },
+          "source_ranks": {
+            "openalex": 12
+          },
+          "title": "A survey on large language model based autonomous agents",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4393065402",
+          "venue": "Frontiers of Computer Science",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2023",
+            "text": "published from 2023 onward"
+          }
+        ],
+        "original_query": "Survey papers on knowledge editing for language models published since 2023",
+        "topical_intent": "Survey papers on knowledge editing for language models published since 2023"
+      },
+      "replay_url": "/v1/replay/run_20261127T043949Z_87688a10",
+      "run_id": "run_20261127T043949Z_87688a10",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-meta-03",
+    "variant": "refine"
+  },
+  "run_id": "run_20261127T043949Z_87688a10",
+  "saved_at": "2026-11-27T04:39:49.931722+00:00",
+  "sha256": "44646d46157563ddf17f351db0812eb0d446c9bfa2ec23b8216129a03946ed05"
+}

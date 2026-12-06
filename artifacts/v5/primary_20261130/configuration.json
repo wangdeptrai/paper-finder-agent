@@ -1,0 +1,29 @@
+{
+  "verifier": {
+    "api": "ollama",
+    "model": "qwen3.5:4b",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "think": false,
+    "num_ctx": 4096,
+    "num_predict": 1536,
+    "temperature": 0.0
+  },
+  "planner": "llm",
+  "search_wider_enabled": false,
+  "refine_top_k": 5,
+  "abstract_verify_top_n": 10,
+  "semantic_scholar_enabled": true,
+  "budgets": {
+    "max_fulltexts": 4,
+    "max_inspection_calls": 8,
+    "max_inspection_tokens": 8000,
+    "max_passages_per_doc": 6,
+    "max_passage_chars_per_doc": 6000
+  },
+  "source_sha256": "4600449fa415b572a57987d4322af084b3b78ff5e575af1190846b3429cb80a3",
+  "prompt_sha256": {
+    "b4_abs_v1.txt": "98600025453c5a35ba82d551735007e8dd296e63d42146ec703ae353e0d2e741",
+    "ft_exclusion_v1.txt": "bbf96581aecfb3606d2fac686cdad7467e35224750b33b65c103fdc5e6ce812a",
+    "query_plan_v1.txt": "c4a70afce935a39255d0374aa8a9e2e020fc424a240675442c8bd35288221cae"
+  }
+}

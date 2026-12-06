@@ -1,0 +1,679 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 0,
+      "fulltexts_opened": 4,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 14,
+      "passages_judged": 24
+    },
+    "query_id": "test-comp-02",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "s2:bc7b3eef9d53de7c32f3a16733be0c3ba98194c4"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "s2:d6c3fe64cef9add8f0d4069d0b13d8c5638f1abb"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "s2:3e12b98380483357b1a9160168d652b529c6b602"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "s2:f5055df69bba712fe0a6077bd4002f4ba99e70f3"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "oa:W4416544882"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 4,
+          "model_calls": 14,
+          "passages_judged": 24,
+          "reason": "budget exhausted before full-text inspection"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 0,
+        "fulltexts_opened": 4,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 14,
+        "passages_judged": 24
+      },
+      "papers": [
+        {
+          "abstract": "We present SQuAI (https://squai.scads.ai/), a scalable and trustworthy multi-agent retrieval-augmented generation (RAG) framework for scientific question answering (QA) with large language models (LLMs). SQuAI addresses key limitations of existing RAG systems in the scholarly domain, where complex, open-domain questions demand accurate answers, explicit claims with citations, and retrieval across millions of scientific documents. Built on over 2.3 million full-text papers from arXiv.org, SQuAI employs four collaborative agents to decompose complex questions into sub-questions, retrieve targeted evidence via hybrid sparse-dense retrieval, and adaptively filter documents to improve contextual relevance. To ensure faithfulness and traceability, SQuAI integrates in-line citations for each generated claim and provides supporting sentences from the source documents. Our system improves faithfulness, answer relevance, and contextual relevance by up to +0.088 (12%) over a strong RAG baseline. We further release a benchmark of 1,000 scientific question-answer-evidence triplets to support reproducibility. With transparent reasoning, verifiable citations, and domain-wide scalability, SQuAI demonstrates how multi-agent RAG enables more trustworthy scientific QA with LLMs.",
+          "authors": [
+            "Ines Besrour",
+            "Jingbo He",
+            "Tobias Schreieder",
+            "Michael Färber"
+          ],
+          "canonical_id": "s2:d6c3fe64cef9add8f0d4069d0b13d8c5638f1abb",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "surveys and position papers",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "669feec5913f7a6cd08ecf8ff326cb135108f60f7e5b2b3b8e5a1e5e5cf3f553",
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 13,
+          "doctype": "JournalArticle",
+          "doi": "10.1145/3746252.3761471",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1145/3746252.3761471",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.09820151990862697,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415883171",
+            "semantic_scholar": "d6c3fe64cef9add8f0d4069d0b13d8c5638f1abb"
+          },
+          "source_ranks": {
+            "openalex": 2,
+            "semantic_scholar": 1
+          },
+          "title": "SQuAI: Scientific Question-Answering with Multi-Agent Retrieval-Augmented Generation",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/d6c3fe64cef9add8f0d4069d0b13d8c5638f1abb",
+          "venue": "International Conference on Information and Knowledge Management",
+          "year": 2025
+        },
+        {
+          "abstract": "Complex scientific questions often entail multiple intents, such as identifying gene mutations and linking them to related diseases. These tasks require evidence from diverse sources and multi-hop reasoning, while conventional retrieval-augmented generation (RAG) systems are usually single-intent oriented, leading to incomplete evidence coverage. To assess this limitation, we introduce the Multi-Intent Scientific Question Answering (MuISQA) benchmark, which is designed to evaluate RAG systems on heterogeneous evidence coverage across sub-questions. In addition, we propose an intent-aware retrieval framework that leverages large language models (LLMs) to hypothesize potential answers, decompose them into intent-specific queries, and retrieve supporting passages for each underlying intent. The retrieved fragments are then aggregated and re-ranked via Reciprocal Rank Fusion (RRF) to balance coverage across diverse intents while reducing redundancy. Experiments on both MuISQA benchmark and other general RAG datasets demonstrate that our method consistently outperforms conventional approaches, particularly in retrieval accuracy and evidence coverage.",
+          "authors": [
+            "Zhi-Yuan Li",
+            "Hai-Sheng Yu",
+            "Guang-Chuan Guo",
+            "Nan Zhou",
+            "Jiajun Zhang"
+          ],
+          "canonical_id": "s2:bc7b3eef9d53de7c32f3a16733be0c3ba98194c4",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "surveys and position papers",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "43268ebd091f53ee21b9319f2b1e541c726166c7f49a72e322fd8f60a0b0d73e",
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 3,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2511.16283",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2511.16283",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.09791346824932533,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7106276628",
+            "semantic_scholar": "bc7b3eef9d53de7c32f3a16733be0c3ba98194c4"
+          },
+          "source_ranks": {
+            "openalex": 3,
+            "semantic_scholar": 2
+          },
+          "title": "MuISQA: Multi-Intent Retrieval-Augmented Generation for Scientific Question Answering",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/bc7b3eef9d53de7c32f3a16733be0c3ba98194c4",
+          "venue": "arXiv.org",
+          "year": 2025
+        },
+        {
+          "abstract": "Research question answering requires accurate retrieval and contextual understanding of scientific literature. However, current Retrieval-Augmented Generation (RAG) methods often struggle to balance complex document relationships with precise information retrieval. In this paper, we introduce Contextualized Graph Retrieval-Augmented Generation (CG-RAG), a novel framework that integrates sparse and dense retrieval signals within graph structures to enhance retrieval efficiency and subsequently improve generation quality for research question answering. First, we propose a contextual graph representation for citation graphs, effectively capturing both explicit and implicit connections within and across documents. Next, we introduce Lexical-Semantic Graph Retrieval (LeSeGR), which seamlessly integrates sparse and dense retrieval signals with graph encoding. It bridges the gap between lexical precision and semantic understanding in citation graph retrieval, demonstrating generalizability to existing graph retrieval and hybrid retrieval methods. Finally, we present a context-aware generation strategy that utilizes the retrieved graph-structured information to generate precise and contextually enriched responses using large language models (LLMs). Extensive experiments on research question answering benchmarks across multiple domains demonstrate that our CG-RAG framework significantly outperforms RAG methods combined with various state-of-the-art retrieval approaches, delivering superior retrieval accuracy and generation quality.",
+          "authors": [
+            "Yun-Tong Hu",
+            "Zhihan Lei",
+            "Zhong-Jie Dai",
+            "Allen Zhang",
+            "Abhinav Angirekula",
+            "Zheng Zhang",
+            "Liang Zhao"
+          ],
+          "canonical_id": "s2:3e12b98380483357b1a9160168d652b529c6b602",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "surveys and position papers",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "0c1811fc0632ce8926713a33e2412c20ad7118a2fa48e3a7c7cf62294cf95dd5",
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 24,
+          "doctype": "JournalArticle",
+          "doi": "10.1145/3726302.3729920",
+          "fulltext": {
+            "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3726302.3729920",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.08533461428410954,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4412396168",
+            "semantic_scholar": "3e12b98380483357b1a9160168d652b529c6b602"
+          },
+          "source_ranks": {
+            "openalex": 19,
+            "semantic_scholar": 15
+          },
+          "title": "CG-RAG: Research Question Answering by Citation Graph Retrieval-Augmented LLMs",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/3e12b98380483357b1a9160168d652b529c6b602",
+          "venue": "Annual International ACM SIGIR Conference on Research and Development in Information Retrieval",
+          "year": 2025
+        },
+        {
+          "abstract": "Large language models have become central to modern coding assistants, but state-of-the-art systems such as Claude Code or Codex rely on very large, cloud-hosted models with significant computational cost and data-privacy implications. This work investigates whether a useful, fully local coding agent can be built around small open-source models by shifting the computational burden away from inference. We develop a Retrieval-Augmented Generation (RAG) system for scientific code understanding that strictly separates an expensive offline ingestion stage parsing, structural graph construction, LLM-generated entity explanations, and embedding from a lightweight online answering stage. The system is evaluated on a 100-question benchmark spanning eleven categories over the IPPL scientific codebase written in C++, with answers scored by an independent frontier model as the judge. Across seven answering models, we find that model family and retrieval quality matter more than parameter count, i.e. a 9B model achieves the highest average score (0.795), outperforming both larger models within our pipeline and the same models embedded in the Claude Code retrieval architecture. The results indicate that front-loading code understanding into a reusable, codebase-specialised vector store enables small local models to deliver grounded and repository-specific answers, making the agent well suited as a privacy-preserving development tool for in-house scientific codebases.",
+          "authors": [
+            "Aaron Nobile",
+            "Andreas Adelmann",
+            "Mohsen Sadr"
+          ],
+          "canonical_id": "s2:f5055df69bba712fe0a6077bd4002f4ba99e70f3",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "surveys and position papers",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "1cb258eb805014907d2fcec2254821da2a9dcc0466cb57e5d6ac023bf5116a61",
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2609.12190",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2609.12190",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07167577413479054,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7213183091",
+            "semantic_scholar": "f5055df69bba712fe0a6077bd4002f4ba99e70f3"
+          },
+          "source_ranks": {
+            "openalex": 20,
+            "semantic_scholar": 12
+          },
+          "title": "Retrieval-Augmented Generation for Scientific Code Understanding",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/f5055df69bba712fe0a6077bd4002f4ba99e70f3",
+          "venue": "arXiv.org",
+          "year": 2026
+        },
+        {
+          "abstract": "Large language models (LLMs) often need to incorporate external knowledge to solve theme-specific problems. Retrieval-augmented generation (RAG) has shown its high promise, empowering LLMs to generate more qualified responses with retrieved external data and knowledge. However, most RAG methods retrieve relevant documents based on either sparse or dense retrieval methods or their combinations, which overlooks the essential, multi-dimensional, and structured semantic information present in documents. This structured information plays a critical role in finding concise yet highly relevant information for domain knowledge-intensive tasks, such as scientific question-answering (QA). In this work, we introduce a multi-dimensional (cube) structure, Hypercube, which can index and allocate documents in a pre-defined multi-dimensional space. Built on the hypercube, we further propose Hypercube-RAG, a novel RAG framework for precise and efficient retrieval. Given a query, Hypercube-RAG first decomposes it based on its entities, phrases, and topics along with pre-defined hypercube dimensions, and then retrieves relevant documents from cubes by aligning these decomposed components with corresponding dimensions. Experiments on three datasets across different domains demonstrate that our method improves response accuracy by 3.7% and retrieval accuracy by 5.3% over the strongest RAG baseline. It also boosts retrieval efficiency (speed) by one or two magnitudes faster than graph-based RAG. Notably, our Hypercube-RAG inherently offers explainability by revealing those underlying dimensions used for retrieval. The code and data are available at https://github.com/JimengShi/Hypercube-RAG.",
+          "authors": [
+            "Jimeng Shi",
+            "Sizhe Zhou",
+            "Bowen Jin",
+            "Wei Hu",
+            "Runchu Tian",
+            "Shaowen Wang",
+            "Giri Narasimhan",
+            "Jiawei Han"
+          ],
+          "canonical_id": "oa:W4416544882",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 16,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2505.19288",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2505.19288",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06680421941318156,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416544882"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Hypercube-Based Retrieval-Augmented Generation for Scientific Question-Answering",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4416544882",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "Large Language Models (LLMs) generalize well across language tasks, but suffer from hallucinations and uninterpretability, making it difficult to assess their accuracy without ground-truth. Retrieval-Augmented Generation (RAG) models have been proposed to reduce hallucinations and provide provenance for how an answer was generated. Applying such models to the scientific literature may enable large-scale, systematic processing of scientific knowledge. We present PaperQA, a RAG agent for answering questions over the scientific literature. PaperQA is an agent that performs information retrieval across full-text scientific articles, assesses the relevance of sources and passages, and uses RAG to provide answers. Viewing this agent as a question answering model, we find it exceeds performance of existing LLMs and LLM agents on current science QA benchmarks. To push the field closer to how humans perform research on scientific literature, we also introduce LitQA, a more complex benchmark that requires retrieval and synthesis of information from full-text scientific papers across the literature. Finally, we demonstrate PaperQA's matches expert human researchers on LitQA.",
+          "authors": [
+            "Jakub Lála",
+            "Odhran O’Donoghue",
+            "Aleksandar Shtedritski",
+            "Sam Cox",
+            "Samuel G. Rodriques",
+            "Andrew D. White"
+          ],
+          "canonical_id": "oa:W4389761608",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 394,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2312.07559",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2312.07559",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06615271311075888,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4389761608"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4389761608",
+          "venue": "arXiv",
+          "year": 2023
+        },
+        {
+          "abstract": "Large language models (LLMs) often need to incorporate external knowledge to solve theme-specific problems. Retrieval-augmented generation (RAG) has shown its high promise, empowering LLMs to generate more qualified responses with retrieved external data and knowledge. However, most RAG methods retrieve relevant documents based on either sparse or dense retrieval methods or their combinations, which overlooks the essential, multi-dimensional, and structured semantic information present in documents. This structured information plays a critical role in finding concise yet highly relevant information for domain knowledge-intensive tasks, such as scientific question-answering (QA). In this work, we introduce a multi-dimensional (cube) structure, Hypercube, which can index and allocate documents in a pre-defined multi-dimensional space. Built on the hypercube, we further propose Hypercube-RAG, a novel RAG framework for precise and efficient retrieval. Given a query, Hypercube-RAG first decomposes it based on its entities, phrases, and topics along with pre-defined hypercube dimensions, and then retrieves relevant documents from cubes by aligning these decomposed components with corresponding dimensions. Experiments on three datasets across different domains demonstrate that our method improves response accuracy by 3.7% and retrieval accuracy by 5.3% over the strongest RAG baseline. It also boosts retrieval efficiency (speed) by one or two magnitudes faster than graph-based RAG. Notably, our Hypercube-RAG inherently offers explainability by revealing those underlying dimensions used for retrieval. The code and data are available at https://github.com/JimengShi/Hypercube-RAG.",
+          "authors": [
+            "Ji-Meng Shi",
+            "Sizhe Zhou",
+            "Bowen Jin",
+            "Wei Hu",
+            "Run-Chu Tian",
+            "Shao-Wen Wang",
+            "G. Narasimhan",
+            "Jia-Wei Han"
+          ],
+          "canonical_id": "s2:da6a5c65b32b7fb8f25a28902b3d2bcc50373a84",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 2,
+          "doctype": null,
+          "doi": null,
+          "fulltext": null,
+          "rrf_score": 0.06526605463170168,
+          "source_ids": {
+            "semantic_scholar": "da6a5c65b32b7fb8f25a28902b3d2bcc50373a84"
+          },
+          "source_ranks": {
+            "semantic_scholar": 3
+          },
+          "title": "Hypercube-Based Retrieval-Augmented Generation for Scientific Question-Answering",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/da6a5c65b32b7fb8f25a28902b3d2bcc50373a84",
+          "venue": "",
+          "year": 2025
+        },
+        {
+          "abstract": "The volume of scientific literature is growing exponentially, leading to underutilized discoveries, duplicated efforts, and limited cross-disciplinary collaboration. Retrieval-Augmented Generation (RAG) offers a way to assist scientists by improving the factuality of Large Language Models (LLMs) in processing this influx of information. However, scaling RAG to handle millions of articles introduces significant challenges, including the high computational costs associated with parsing documents and embedding scientific knowledge, as well as the algorithmic complexity of aligning these representations with the nuanced semantics of scientific content. To address these issues, we introduce HiPerRAG, a RAG workflow powered by high performance computing (HPC) to index and retrieve knowledge from more than 3.6 million scientific articles. At its core are Oreo, a high-throughput model for multimodal document parsing, and ColTrast, a query-aware encoder fine-tuning algorithm that enhances retrieval accuracy by using contrastive learning and late-interaction techniques. HiPerRAG delivers robust performance on existing scientific question answering (Q/A) benchmarks and two new benchmarks introduced in this work, achieving 90% accuracy on SciQ and 76% on PubMedQA—outperforming both domain-specific models like PubMedGPT and commercial LLMs such as GPT-4. Scaling to thousands of GPUs on the Polaris, Sunspot, and Frontier supercomputers, HiPerRAG delivers million document-scale RAG workflows for unifying scientific knowledge and fostering interdisciplinary innovation.",
+          "authors": [
+            "Ozan Gökdemir",
+            "Carlo Siebenschuh",
+            "Alexander Brace",
+            "Azton I. Wells",
+            "Brian Hsu",
+            "Kyle Hippe",
+            "Priyanka V. Setty",
+            "Aswathy Ajith",
+            "J. Gregory Pauloski",
+            "Varuni Katti Sastry",
+            "Sam Foreman",
+            "Huihuo Zheng",
+            "Heng Ma",
+            "Bharat Kale",
+            "Nicholas Chia",
+            "Tom Gibbs",
+            "Michael E. Papka",
+            "Thomas Scott Brettin",
+            "Francis J. Alexander",
+            "Animashree Anandkumar",
+            "Ian T Foster",
+            "Rick L. Stevens",
+            "Venkatram Vishwanath",
+            "Arvind Ramanathan"
+          ],
+          "canonical_id": "oa:W4411490478",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 27,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1145/3732775.3733586",
+          "fulltext": {
+            "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3732775.3733586",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06453707358027418,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411490478"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "HiPerRAG: High-Performance Retrieval Augmented Generation for Scientific Insights",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4411490478",
+          "venue": "Platform for Advanced Scientific Computing Conference (PASC)",
+          "year": 2025
+        },
+        {
+          "abstract": "Overview This notebook implements an end-to-end Retrieval-Augmented Generation (RAG) system for scientific literature. Given a topic of interest, it retrieves relevant open-access research papers, converts them into clean, structured text, and builds a searchable knowledge base that a large language model (LLM) can query. Unlike a general-purpose chatbot, every answer produced by this pipeline is grounded in the retrieved source documents and accompanied by citations (title and DOI where available), so claims can be traced back to their origin rather than relying on the model's internal training data alone. The pipeline was developed as a teaching resource for the FSCI (Force11 Scholarly Communication Institute) programme, to give researchers and information professionals hands-on experience with modern LLM/RAG tooling applied directly to their own domain literature, without requiring prior machine-learning expertise. Motivation The volume of published scientific literature makes manual review increasingly impractical: millions of new papers are indexed each year, far outpacing what any individual researcher can read. Keyword search tools locate exact-match terms but miss conceptually related material phrased differently, and general-purpose LLMs, while fluent, are limited by a fixed training cutoff and cannot answer questions about documents they were never shown — nor can they reliably cite a source for a given claim. This notebook addresses both limitations by combining semantic retrieval over a live, user-defined document collection with a generation step that is explicitly constrained to answer only from retrieved passages. Pipeline Architecture The notebook is organised into thirteen sequential steps, run top to bottom in Google Colab: 1. Install all required Python dependencies (pygetpapers, lxml, langchain, chromadb, sentence-transformers, langchain-huggingface, langchain-community, langchain-groq, langchain-core, pymupdf, markdown2, weasyprint, langchain-chroma). 2. Set a Groq API key (entered securely; never written to the notebook file). 3. Download open-access papers on a user-specified topic using pygetpapers, an automated literature-retrieval tool for EuropePMC and related sources. 4. Parse each downloaded PDF or XML file into clean Markdown text, extracting title, authors, and DOI metadata. Each paper is written to its own uniquely-named file, avoiding the filename collisions that occur when multiple papers share a generic source filename. 5. Build corpus-level statistics (document count, titles, DOIs) so that questions about the collection itself e.g. “how many papers are in the corpus?” can be answered deterministically, without an LLM call. 6. Split documents into overlapping chunks and embed them (all-mpnet-base-v2) into a persistent Chroma vector database. 7. Add a semantic query cache that recognises previously-asked (or closely paraphrased) questions and returns the prior answer instantly. 8. Add a cross-encoder re-ranking step (ms-marco-MiniLM-L-6-v2) that re-scores an initial candidate set of retrieved chunks for higher precision. 9. Add multi-query transformation: the LLM generates alternative phrasings of the user's question before retrieval, widening the search before re-ranking narrows it back down. 10. Combine the above into a single smart_ask() function: check for a corpus meta-question → check the cache → generate query variants → retrieve → re-rank → generate a cited answer → cache the result. 11. Execute the full pipeline end-to-end on a user-provided folder of downloaded papers. 12. Provide an interactive question-answering loop, logging every question, answer, and source to a Markdown file. 13. Export the complete question-and-answer session log to a formatted PDF. Requirements The notebook is designed to run in Google Colab with no local installation required. A free Groq API key (https://console.groq.com) is needed for language-model access. All other dependencies (LangChain, ChromaDB, sentence-transformers, PyMuPDF, lxml, pygetpapers, markdown2, weasyprint) are installed automatically by the first cell.",
+          "authors": [
+            "Priti Chahal",
+            "Udita Agarwal",
+            "Mandeep Umra",
+            "Renu Kumari",
+            "Shabnam Barbhuiya",
+            "Ali Mehdi Naqvi",
+            "Simon Worthington",
+            "Gitanjali Yadav",
+            "Peter Murray-Rust"
+          ],
+          "canonical_id": "oa:W7172499223",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: http_error",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "book",
+          "doi": "https://doi.org/10.5281/zenodo.21803195",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.5281/zenodo.21803195",
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.06403688524590165,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7172499223"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "A Scientific-Literature Question-Answering Pipeline Using Retrieval-Augmented Generation (RAG)",
+          "topical_grade": null,
+          "url": "https://openalex.org/W7172499223",
+          "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+          "year": 2026
+        },
+        {
+          "abstract": "Efficient question-answering (QA) over extensive scientific literature is essential for evidence-based engineering decision-making. Retrieval-augmented generation (RAG) is increasingly applied to question-answering over long academic papers, where accurate evidence allocation under a fixed token budget is critical. However, existing approaches flatten papers into unstructured chunks, destroying the native hierarchical structure and forcing retrieval to operate in a disordered space. This produces fragmented contexts, misallocates tokens to non-evidential regions, and increases the reasoning burden for downstream language models.To address these issues, we propose SF-RAG, an RAG framework that treats the native hierarchical structure of academic papers as a low-entropy retrieval prior.SF-RAG first inherits the native hierarchy to construct a structure-fidelity index, which prevents entropy increase at the source.It then designs a path-guided retrieval mechanism that aligns query semantics to relevant sections and selects high relevance root-to-leaf paths under a fixed token budget, yielding compact, coherent, and low-entropy retrieval contexts.In contrast to existing RAG approaches, SF-RAG avoids entropy increase caused by destructive preprocessing and provides a native low-entropy structural basis for subsequent retrieval. We further introduce entropy-based structural diagnostics to quantify retrieval fragmentation and evidence allocation accuracy.Evaluations across three QA benchmarks show that SF-RAG significantly reduces retrieval fragmentation and improves evidence allocation. These structural benefits drive superior answer quality, establishing a scalable foundation for intelligent engineering document systems and future applications in technical specifications.",
+          "authors": [
+            "Ruizhi Yu",
+            "Tianyi Wang",
+            "Ruixia Liu",
+            "Yinglong Wang"
+          ],
+          "canonical_id": "s2:41dae3ebb20839dfa3d1ce9483fd198d43a050d6",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "Provider doctype and title show no survey signal; absence of a marker is not proof of satisfaction.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 4,
+          "doctype": null,
+          "doi": null,
+          "fulltext": null,
+          "rrf_score": 0.06360360887342607,
+          "source_ids": {
+            "semantic_scholar": "41dae3ebb20839dfa3d1ce9483fd198d43a050d6"
+          },
+          "source_ranks": {
+            "semantic_scholar": 9
+          },
+          "title": "SF-RAG: Structure-Fidelity Retrieval-Augmented Generation for Academic Question Answering",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/41dae3ebb20839dfa3d1ce9483fd198d43a050d6",
+          "venue": "",
+          "year": 2026
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2023",
+            "text": "published from 2023 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(surveys and position papers)",
+            "text": "exclude papers that use surveys and position papers"
+          }
+        ],
+        "original_query": "Retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers",
+        "topical_intent": "Retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers"
+      },
+      "replay_url": "/v1/replay/run_20261126T090041Z_dc67641d",
+      "run_id": "run_20261126T090041Z_dc67641d",
+      "variant": "refine",
+      "warnings": [
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (10 paper(s) unverified (s2:bc7b3eef9d53de7c32f3a16733be0c3ba98194c4: verifier unavailable: http_error; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-comp-02",
+    "variant": "refine"
+  },
+  "run_id": "run_20261126T090041Z_dc67641d",
+  "saved_at": "2026-11-26T09:00:41.519996+00:00",
+  "sha256": "af7818090ad6c8465dd3a176de8d47fe05731fa74ca1e031034cd69e199deb83"
+}

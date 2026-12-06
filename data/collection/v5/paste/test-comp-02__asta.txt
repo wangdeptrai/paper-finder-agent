@@ -1,0 +1,19 @@
+# System: Asta Find Papers
+# Query (paste exactly): Retrieval-augmented generation for scientific question answering since 2023, excluding surveys and position papers
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:03:59Z
+collected_by: agent_browser
+source_url: https://asta.allen.ai/chat/10d8546d-dbfc-47d6-b2b5-2a031b19a508
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+PaperQA: Retrieval-Augmented Generative Agent for Scientific Research | https://api.semanticscholar.org/CorpusId:266191420 | 2023
+Rationale-Guided Retrieval Augmented Generation for Medical Question Answering | https://api.semanticscholar.org/CorpusId:273798271 | 2024
+DeepEra: A Deep Evidence Reranking Agent for Scientific Retrieval-Augmented Generated Question Answering | https://api.semanticscholar.org/CorpusId:284982005 | 2026
+Re-ranking and Late Interaction Drive Retrieval Quality: A Controlled Comparison of RAG Strategies for Scientific Question Answering | https://api.semanticscholar.org/CorpusId:292476754 | 2026
+Benchmarking Retrieval-Augmented Generation for Scientific Knowledge QA in European Portuguese | https://api.semanticscholar.org/CorpusId:289734304 | 2026
+MuISQA: Multi-Intent Retrieval-Augmented Generation for Scientific Question Answering | https://api.semanticscholar.org/CorpusId:283110202 | 2025
+HiPerRAG: High-Performance Retrieval Augmented Generation for Scientific Insights | https://api.semanticscholar.org/CorpusId:278394798 | 2025
+Agentic hybrid RAG for evidence-grounded muon collider analysis | https://api.semanticscholar.org/CorpusId:289132514 | 2026
+SF-RAG: Structure-Fidelity Retrieval-Augmented Generation for Academic Question Answering | https://api.semanticscholar.org/CorpusId:286669615 | 2026
+Relevance is not enough: A Communication-Oriented Retrieval System for Consequential Scientific Question Answering | https://api.semanticscholar.org/CorpusId:291832140 | 2026

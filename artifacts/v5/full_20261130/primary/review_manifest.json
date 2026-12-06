@@ -1,0 +1,36 @@
+{
+  "created_local_date": "2026-11-30",
+  "pool_file": "pool_blinded_ready.jsonl",
+  "pool_sha256": "ed31c49f647c10f2896495d86996203ccf58b06c2967b5d2ab884e74e25db3aa",
+  "label_file": "ai_labels_reviewed.jsonl",
+  "label_sha256": "ddff9050f23c2e52f654513ed45c8c0a601d9e3eda66e6ac07bad81c95c49714",
+  "pool_pairs": 440,
+  "abstracts_present": 322,
+  "prior_owner_reviewed_ai_labels": 78,
+  "needs_owner_review": 362,
+  "initial_model_failures": 44,
+  "recovered_on_retry": 44,
+  "model_unresolved_after_retry": 0,
+  "automated_audit_corrections": {
+    "uninspected_exclusion_downgraded": 44,
+    "unsupported_assertion_downgraded": 10,
+    "invalid_state_downgraded": 7,
+    "year_state_corrected": 18,
+    "venue_state_corrected": 7
+  },
+  "semantic_reviewer_corrections": 6,
+  "topical_grade_counts": {
+    "3": 286,
+    "2": 98,
+    "1": 18,
+    "0": 38
+  },
+  "constraint_state_counts": {
+    "SUPPORTED": 427,
+    "UNKNOWN": 498,
+    "EXPLICITLY_EXCLUDED": 3,
+    "VIOLATED": 1,
+    "CONTRADICTED": 20
+  },
+  "status": "AI-labeled and evidence-audited draft; human adjudication required before confirmatory metrics"
+}

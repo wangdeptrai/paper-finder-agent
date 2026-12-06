@@ -1,0 +1,639 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 14348,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-nav-03",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W7212514115"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W7167926119"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4416033698"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W2964068236"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 14348,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Fact-checking long-form text is challenging, and it is therefore common practice to break it down into multiple atomic claims. The typical approach to fact-checking these atomic claims involves retrieving a fixed number of pieces of evidence, followed by a verification step. However, this method is usually not cost-effective, as it underutilizes the verification model’s internal knowledge of the claim and fails to replicate the iterative reasoning process in human search strategies. To address these limitations, we propose FIRE, a novel agent-based framework that integrates evidence retrieval and claim verification in an iterative manner. Specifically, FIRE employs a unified mechanism to decide whether to provide a final answer or generate a subsequent search query, based on its confidence in the current judgment. We compare FIRE with other strong fact-checking frameworks and find that it achieves slightly better performance while reducing large language model (LLM) costs by an average of 7.6 times and search costs by 16.5 times. These results indicate that FIRE holds promise for application in large-scale fact-checking operations.",
+          "authors": [
+            "Zhuohan Xie",
+            "Rui Xing",
+            "Yuxia Wang",
+            "Jiahui Geng",
+            "Iqbal Hasan",
+            "Dhruv Sahnan",
+            "Iryna Gurevych",
+            "Preslav Nakov"
+          ],
+          "canonical_id": "oa:W4411113018",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we propose FIRE, a novel agent-based framework that integrates evidence retrieval and claim verification in an iterative manner.",
+                "original_quote": "we propose FIRE, a novel agent-based framework that integrates evidence retrieval and claim verification in an iterative manner.",
+                "page": null,
+                "quote": "we propose FIRE, a novel agent-based framework that integrates evidence retrieval and claim verification in an iterative manner.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4411113018",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes FIRE as a framework that integrates evidence retrieval and claim verification iteratively for fact-checking, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 75,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-naacl.158",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.findings-naacl.158.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06745458408408407,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411113018"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "FIRE: Fact-checking with Iterative Retrieval and Verification",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4411113018",
+          "venue": "Findings of the Association for Computational Linguistics: NAACL",
+          "year": 2025
+        },
+        {
+          "abstract": "Large language models are increasingly used for automated fact checking, but end-to-end prompting often entangles evidence retrieval, reasoning, and uncertainty estimation, making failures difficult to diagnose and confidence difficult to trust. We present R2VC, a modular retrieve, reason, verify, calibrate architecture for evidence-grounded fact checking with citations and abstention. R2VC combines hybrid sparse+dense retrieval over Wikipedia, a supervised fine-tuned and DPO-aligned generator that produces diverse structured verdict candidates, an external NLI cross-encoder for evidence-based candidate selection, and a lightweight sequence-level calibrator for confidence estimation and selective abstention. On FEVER, an 8B backbone with R2VC achieves 13.74% higher accuracy than baseline. Ablation studies show that verifier-based candidate selection and confidence calibration are the largest contributors to performance. Removing candidate selection drops FEVER accuracy to 76.24%, while removing calibration nearly doubles the Brier score to 0.161. A manual analysis of 250 errors further shows that retrieval failures, especially wrong-entity evidence, remain the dominant bottleneck. Together, these results show that modular fact-checking pipelines can substantially improve both predictive accuracy and confidence reliability in open-domain verification.",
+          "authors": [
+            "Dhruv Dixit",
+            "Pandey, Paritosh"
+          ],
+          "canonical_id": "oa:W7212514115",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We present R2VC, a modular retrieve, reason, verify, calibrate architecture for evidence-grounded fact checking with citations and abstention.",
+                "original_quote": "We present R2VC, a modular retrieve, reason, verify, calibrate architecture for evidence-grounded fact checking with citations and abstention.",
+                "page": null,
+                "quote": "We present R2VC, a modular retrieve, reason, verify, calibrate architecture for evidence-grounded fact checking with citations and abstention.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7212514115",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract supports that the paper is about fact checking with retrieval and verification, but it does not mention FIRE or iterative retrieval, so the exact query intent cannot be confirmed from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2609.11955",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2609.11955",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05714925844621925,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7212514115"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "R2VC: Modular Fact-Checking with Retrieval, Verification, and Confidence Calibration",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W7212514115",
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "The increasing concern with misinformation has stimulated research efforts on automatic fact checking. The recentlyreleased FEVER dataset introduced a benchmark factverification task in which a system is asked to verify a claim using evidential sentences from Wikipedia documents. In this paper, we present a connected system consisting of three homogeneous neural semantic matching models that conduct document retrieval, sentence selection, and claim verification jointly for fact extraction and verification. For evidence retrieval (document retrieval and sentence selection), unlike traditional vector space IR models in which queries and sources are matched in some pre-designed term vector space, we develop neural models to perform deep semantic matching from raw textual input, assuming no intermediate term representation and no access to structured external knowledge bases. We also show that Pageview frequency can also help improve the performance of evidence retrieval results, that later can be matched by using our neural semantic matching network. For claim verification, unlike previous approaches that simply feed upstream retrieved evidence and the claim to a natural language inference (NLI) model, we further enhance the NLI model by providing it with internal semantic relatedness scores (hence integrating it with the evidence retrieval modules) and ontological WordNet features. Experiments on the FEVER dataset indicate that (1) our neural semantic matching method outperforms popular TF-IDF and encoder models, by significant margins on all evidence retrieval metrics, (2) the additional relatedness score and WordNet features improve the NLI model via better semantic awareness, and (3) by formalizing all three subtasks as a similar semantic matching problem and improving on all three stages, the complete model is able to achieve the state-of-the-art results on the FEVER test set (two times greater than baseline results).1",
+          "authors": [
+            "Yixin Nie",
+            "Haonan Chen",
+            "Mohit Bansal"
+          ],
+          "canonical_id": "oa:W2964068236",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this paper, we present a connected system consisting of three homogeneous neural semantic matching models that conduct document retrieval, sentence selection, and claim verification jointly for fact extraction and verification.",
+                "original_quote": "In this paper, we present a connected system consisting of three homogeneous neural semantic matching models that conduct document retrieval, sentence selection, and claim verification jointly for fact extraction and verification.",
+                "page": null,
+                "quote": "In this paper, we present a connected system consisting of three homogeneous neural semantic matching models that conduct document retrieval, sentence selection, and claim verification jointly for fact extraction and verification.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W2964068236",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract clearly concerns fact checking, evidence retrieval, and claim verification, but it does not mention FIRE or iterative retrieval and verification, so the specific constraint cannot be confirmed from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 386,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1609/aaai.v33i01.33016859",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1609/aaai.v33i01.33016859",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05702862116810186,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2964068236"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "Combining Fact Extraction and Verification with Neural Semantic Matching Networks",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W2964068236",
+          "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+          "year": 2019
+        },
+        {
+          "abstract": "Misinformation spreading over the Internet poses a significant threat to both societies and individuals, necessitating robust and scalable fact-checking that relies on retrieving accurate and trustworthy evidence. Previous methods rely on semantic and social-contextual patterns learned from training data, which limits their generalization to new data distributions. Recently, Retrieval Augmented Generation (RAG) based methods have been proposed to utilize the reasoning capability of LLMs with retrieved grounding evidence documents. However, these methods largely rely on textual similarity for evidence retrieval and struggle to retrieve evidence that captures multi-hop semantic relations within rich document contents. These limitations lead to overlooking subtle factual correlations between the evidence and the claims to be fact-checked during evidence retrieval, thus causing inaccurate veracity predictions. To address these issues, we propose a W eb-enhanced K nowledge G raph retrieval F act- C hecking agentic framework (WKGFC), which exploits authorized open knowledge graph as a core resource of evidence. LLM-enabled retrieval is designed to assess the claims and retrieve the most relevant knowledge subgraphs, forming structured evidence for fact verification. To augment the knowledge graph evidence, we retrieve web contents for completion. The above process is implemented as an automatic Markov Decision Process (MDP): A reasoning LLM agent decides what actions to take according to the current evidence and the claims. To adapt the MDP for fact-checking, we use prompt optimization to fine-tune the agentic LLM. Our extensive experiments over datasets in three categories (Wikipedia, websites, and article summaries) show that WKGFC outperform several advanced state-of-the-art fact-checking methods in balanced accuracy score by over 5% absolute. These results highlight the effectiveness of knowledge-centric evidence retrieval for fact-checking under open-world settings.",
+          "authors": [
+            "Shuzhi Gong",
+            "Richard Sinnott",
+            "Jianzhong Qi",
+            "Cécile L. Paris",
+            "Preslav Nakov",
+            "Zhuohan Xie"
+          ],
+          "canonical_id": "oa:W7167926119",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "A reasoning LLM agent decides what actions to take according to the current evidence and the claims.",
+                "original_quote": "A reasoning LLM agent decides what actions to take according to the current evidence and the claims.",
+                "page": null,
+                "quote": "A reasoning LLM agent decides what actions to take according to the current evidence and the claims.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7167926119",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes an agentic fact-checking framework with evidence retrieval and verification, including an LLM agent that acts based on current evidence and claims. However, it does not mention FIRE or explicitly identify the method as FIRE, so the abstract is insufficient to support the named FIRE constraint.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 11,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1145/3805712.3809686",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1145/3805712.3809686",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05691934518047386,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7167926119"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Multi-Sourced, Multi-Agent Evidence Retrieval for Fact-Checking",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W7167926119",
+          "venue": "International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR)",
+          "year": 2026
+        },
+        {
+          "abstract": "Large language models (LLMs) excel in generating fluent utterances but can lack reliable grounding in verified information. At the same time, knowledge-graph-based fact-checkers deliver precise and interpretable evidence, yet suffer from limited coverage or latency. By integrating LLMs with knowledge graphs and real-time search agents, we introduce a hybrid fact-checking approach that leverages the individual strengths of each component. Our system comprises three autonomous steps: 1) a Knowledge Graph (KG) Retrieval for rapid one‐hop lookups in DBpedia, 2) an LM-based classification guided by a task-specific labeling prompt, producing outputs with internal rule-based logic, and 3) a Web Search Agent invoked only when KG coverage is insufficient. Our pipeline achieves an F1 score of 0.93 on the FEVER benchmark on the Supported/Refuted split without task‐specific fine‐tuning. To address Not enough information cases, we conduct a targeted reannotation study showing that our approach frequently uncovers valid evidence for claims originally labeled as Not Enough Information (NEI), as confirmed by both expert annotators and LLM reviewers. With this paper, we present a modular, open-source fact-checking pipeline with fallback strategies and generalization across datasets.",
+          "authors": [
+            "Shaghayeghkolli Shaghayeghkolli",
+            "Richard Rosenbaum",
+            "Timo Cavelius",
+            "Lasse Strothe",
+            "Andrii Lata",
+            "Jana Diesner"
+          ],
+          "canonical_id": "oa:W4416033698",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "By integrating LLMs with knowledge graphs and real-time search agents, we introduce a hybrid fact-checking approach that leverages the individual strengths of each component.",
+                "original_quote": "By integrating LLMs with knowledge graphs and real-time search agents, we introduce a hybrid fact-checking approach that leverages the individual strengths of each component.",
+                "page": null,
+                "quote": "By integrating LLMs with knowledge graphs and real-time search agents, we introduce a hybrid fact-checking approach that leverages the individual strengths of each component.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4416033698",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a fact-checking pipeline involving knowledge-graph retrieval, LLM-based classification, and a web search agent, which is topically related to retrieval and verification for fact checking. However, it does not mention FIRE or explicitly describe iterative retrieval and verification, so the specific constraint cannot be confirmed from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 13,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.winlp-main.19",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.winlp-main.19.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05603932227313478,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416033698"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "Hybrid Fact-Checking that Integrates Knowledge Graphs, Large Language Models, and Search-Based Retrieval Agents Improves Interpretable Claim Verification",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4416033698",
+          "venue": "Widening NLP Workshop (WiNLP)",
+          "year": 2025
+        },
+        {
+          "abstract": "Automated fact-checking, using machine learning to verify claims, has grown vital as misinformation spreads beyond human fact-checking capacity. Large language models (LLMs) like GPT-4 are increasingly trusted to write academic papers, lawsuits, and news articles and to verify information, emphasizing their role in discerning truth from falsehood and the importance of being able to verify their outputs. Understanding the capacities and limitations of LLMs in fact-checking tasks is therefore essential for ensuring the health of our information ecosystem. Here, we evaluate the use of LLM agents in fact-checking by having them phrase queries, retrieve contextual data, and make decisions. Importantly, in our framework, agents explain their reasoning and cite the relevant sources from the retrieved context. Our results show the enhanced prowess of LLMs when equipped with contextual information. GPT-4 outperforms GPT-3, but accuracy varies based on query language and claim veracity. While LLMs show promise in fact-checking, caution is essential due to inconsistent accuracy. Our investigation calls for further research, fostering a deeper comprehension of when agents succeed and when they fail.",
+          "authors": [
+            "Dorian Quelle",
+            "Alexandre Bovet"
+          ],
+          "canonical_id": "oa:W4391610230",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Here, we evaluate the use of LLM agents in fact-checking by having them phrase queries, retrieve contextual data, and make decisions.",
+                "original_quote": "Here, we evaluate the use of LLM agents in fact-checking by having them phrase queries, retrieve contextual data, and make decisions.",
+                "page": null,
+                "quote": "Here, we evaluate the use of LLM agents in fact-checking by having them phrase queries, retrieve contextual data, and make decisions.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391610230",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract supports that the paper concerns fact-checking with LLM agents that phrase queries, retrieve contextual data, and make decisions, which is related to retrieval and verification for fact checking. However, it does not explicitly mention FIRE or an iterative retrieval-and-verification process, so the exact constraint cannot be supported from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 163,
+          "doctype": "article",
+          "doi": "https://doi.org/10.3389/frai.2024.1341697",
+          "fulltext": {
+            "oa_url": "https://www.frontiersin.org/articles/10.3389/frai.2024.1341697/pdf?isPublishedV2=False",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04759379371737533,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391610230"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "The perils and promises of fact-checking with large language models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4391610230",
+          "venue": "Frontiers in Artificial Intelligence",
+          "year": 2024
+        },
+        {
+          "abstract": "In the age of social media, the rapid spread of misinformation and rumors has led to the emergence of infodemics, where false information poses a significant threat to society. To combat this issue, we introduceTrumorGPT, a novel generative artificial intelligence solution designed for fact-checking in the health domain. TrumorGPT aims to distinguish “trumors”, which are health-related rumors that turn out to be true, providing a crucial tool in differentiating between mere speculation and verified facts. This framework leverages a large language model (LLM) with few-shot learning for semantic health knowledge graph construction and semantic reasoning. TrumorGPT incorporates graph-based retrieval-augmented generation (GraphRAG) to address the hallucination issue common in LLMs and the limitations of static training data. GraphRAG involves accessing and utilizing information from regularly updated semantic health knowledge graphs that consist of the latest medical news and health information, ensuring that fact-checking by TrumorGPT is based on the most recent data. Evaluating with extensive healthcare datasets, TrumorGPT demonstrates superior performance in fact-checking for public health claims. Its ability to effectively conduct fact-checking across various platforms marks a critical step forward in the fight against health-related misinformation, enhancing trust and accuracy in the digital information age.",
+          "authors": [
+            "Ching Nam Hang",
+            "Pei-Duo Yu",
+            "Chee Wei Tan"
+          ],
+          "canonical_id": "oa:W4410086438",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "TrumorGPT incorporates graph-based retrieval-augmented generation (GraphRAG) to address the hallucination issue common in LLMs and the limitations of static training data.",
+                "original_quote": "TrumorGPT incorporates graph-based retrieval-augmented generation (GraphRAG) to address the hallucination issue common in LLMs and the limitations of static training data.",
+                "page": null,
+                "quote": "TrumorGPT incorporates graph-based retrieval-augmented generation (GraphRAG) to address the hallucination issue common in LLMs and the limitations of static training data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4410086438",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a fact-checking system using graph-based retrieval-augmented generation, but it does not mention FIRE or explicitly describe iterative retrieval and verification, so the abstract is insufficient to determine whether the paper is about FIRE iterative retrieval and verification for fact checking.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 97,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1109/tai.2025.3567369",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2505.07891",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05422906110041276,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4410086438"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4410086438",
+          "venue": "IEEE Transactions on Artificial Intelligence",
+          "year": 2025
+        },
+        {
+          "abstract": "Fact-checking real-world claims often requires collecting multiple pieces of evidence and applying complex multi-step reasoning. In this paper, we present Program-Guided Fact-Checking (ProgramFC), a novel fact-checking model that decomposes complex claims into simpler sub-tasks that can be solved using a shared library of specialized functions. We first leverage the in-context learning ability of large language models to generate reasoning programs to guide the verification process. Afterward, we execute the program by delegating each sub-task to the corresponding sub-task handler. This process makes our model both explanatory and data-efficient, providing clear explanations of its reasoning process and requiring minimal training data. We evaluate ProgramFC on two challenging fact-checking datasets and show that it outperforms seven fact-checking baselines across different settings of evidence availability, with explicit output programs that benefit human debugging. Our codes and data are publicly available at https://github.com/mbzuai-nlp/ProgramFC.",
+          "authors": [
+            "Liangming Pan",
+            "Xiaobao Wu",
+            "Xinyuan Lu",
+            "Anh Tuan Luu",
+            "William Yang Wang",
+            "Min‐Yen Kan",
+            "Preslav Nakov"
+          ],
+          "canonical_id": "oa:W4385570355",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we present Program-Guided Fact-Checking (ProgramFC), a novel fact-checking model that decomposes complex claims into simpler sub-tasks that can be solved using a shared library of specialized functions",
+                "original_quote": "we present Program-Guided Fact-Checking (ProgramFC), a novel fact-checking model that decomposes complex claims into simpler sub-tasks that can be solved using a shared library of specialized functions",
+                "page": null,
+                "quote": "we present Program-Guided Fact-Checking (ProgramFC), a novel fact-checking model that decomposes complex claims into simpler sub-tasks that can be solved using a shared library of specialized functions",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4385570355",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes Program-Guided Fact-Checking (ProgramFC), a program-guided reasoning approach for fact-checking complex claims, rather than FIRE iterative retrieval and verification for fact checking.",
+              "state": "contradicted"
+            }
+          ],
+          "citation_count": 302,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2023.acl-long.386",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2023.acl-long.386.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0474463138228817,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4385570355"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "Fact-Checking Complex Claims with Program-Guided Reasoning",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4385570355",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "year": 2023
+        },
+        {
+          "abstract": "Fact-checking has become increasingly important due to the speed with which both information and misinformation can spread in the modern media ecosystem. Therefore, researchers have been exploring how fact-checking can be automated, using techniques based on natural language processing, machine learning, knowledge representation, and databases to automatically predict the veracity of claims. In this paper, we survey automated fact-checking stemming from natural language processing, and discuss its connections to related tasks and disciplines. In this process, we present an overview of existing datasets and models, aiming to unify the various definitions given and identify common concepts. Finally, we highlight challenges for future research.",
+          "authors": [
+            "Zhijiang Guo",
+            "Michael Schlichtkrull",
+            "Andreas Vlachos"
+          ],
+          "canonical_id": "oa:W3196268181",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this paper, we survey automated fact-checking stemming from natural language processing, and discuss its connections to related tasks and disciplines.",
+                "original_quote": "In this paper, we survey automated fact-checking stemming from natural language processing, and discuss its connections to related tasks and disciplines.",
+                "page": null,
+                "quote": "In this paper, we survey automated fact-checking stemming from natural language processing, and discuss its connections to related tasks and disciplines.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3196268181",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates that the paper is a survey of automated fact-checking using NLP, machine learning, knowledge representation, and databases, but it does not provide evidence that the paper is specifically about FIRE iterative retrieval and verification for fact checking. The abstract is insufficient to determine whether FIRE is discussed.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1085,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1162/tacl_a_00454",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1162/tacl_a_00454",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.040162673392181596,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3196268181"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "A Survey on Automated Fact-Checking",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W3196268181",
+          "venue": "Transactions of the Association for Computational Linguistics",
+          "year": 2022
+        },
+        {
+          "abstract": "A number of exciting advances have been made in automated fact-checking thanks to increasingly larger datasets and more powerful systems, leading to improvements in the complexity of claims which can be accurately fact-checked. However, despite these advances, there are still desirable functionalities missing from the fact-checking pipeline. In this survey, we focus on the explanation functionality – that is fact-checking systems providing reasons for their predictions. We summarize existing methods for explaining the predictions of fact-checking systems and we explore trends in this topic. Further, we consider what makes for good explanations in this specific domain through a comparative analysis of existing fact-checking explanations against some desirable properties. Finally, we propose further research directions for generating fact-checking explanations, and describe how these may lead to improvements in the research area.",
+          "authors": [
+            "Neema Kotonya",
+            "Francesca Toni"
+          ],
+          "canonical_id": "oa:W3103320961",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this survey, we focus on the explanation functionality – that is fact-checking systems providing reasons for their predictions.",
+                "original_quote": "In this survey, we focus on the explanation functionality – that is fact-checking systems providing reasons for their predictions.",
+                "page": null,
+                "quote": "In this survey, we focus on the explanation functionality – that is fact-checking systems providing reasons for their predictions.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3103320961",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates the paper is a survey on explainable automated fact-checking and focuses on explanation functionality, but it does not provide enough information to determine whether it is about FIRE iterative retrieval and verification for fact checking.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 205,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2020.coling-main.474",
+          "fulltext": {
+            "oa_url": "https://www.aclweb.org/anthology/2020.coling-main.474.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.03811907454920232,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3103320961"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "Explainable Automated Fact-Checking: A Survey",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W3103320961",
+          "venue": "International Conference on Computational Linguistics",
+          "year": 2020
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "FIRE iterative retrieval and verification for fact checking",
+        "topical_intent": "FIRE iterative retrieval and verification for fact checking"
+      },
+      "replay_url": "/v1/replay/run_20261127T044453Z_eb55c4f6",
+      "run_id": "run_20261127T044453Z_eb55c4f6",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-nav-03",
+    "variant": "refine"
+  },
+  "run_id": "run_20261127T044453Z_eb55c4f6",
+  "saved_at": "2026-11-27T04:44:53.864372+00:00",
+  "sha256": "c690997c1adc997f4c4d7aac241640d5c9a5dd2ecdb874e63807dff1c2a34b14"
+}

@@ -1,0 +1,12 @@
+{
+  "date_local": "2026-11-30",
+  "source": "project owner statement in this conversation",
+  "owner_report": "An expert checked the current labels and kept them unchanged",
+  "label_file": "artifacts/v5/full_20261130/primary/ai_labels_reviewed.jsonl",
+  "label_file_sha256": "ddff9050f23c2e52f654513ed45c8c0a601d9e3eda66e6ac07bad81c95c49714",
+  "item_count": 440,
+  "independent_expert_label_file": null,
+  "per_item_expert_decisions_recorded": false,
+  "inter_annotator_agreement_computable": false,
+  "interpretation": "Expert review reported by owner; original labels remain AI-generated and no independent double-labeling is evidenced."
+}

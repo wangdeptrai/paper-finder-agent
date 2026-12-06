@@ -1,0 +1,1502 @@
+[
+ {
+  "query": "Could you recommend a study that investigates how contrastive learning enhances sentence-level embeddings in natural language processing, especially for subsequent applications?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 26,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that examines the difficulties in employing weakly labeled datasets for named entity recognition and offers techniques to mitigate the associated data noise?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Can you direct me to research that explores methods for transforming multi-hop questions into single-hop sub-questions to leverage existing single-hop answer models?",
+  "query_set": "inline_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Can you recommend a dialogue summarization dataset mined from broadcast interviews on the TV or radio?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there any paper that leverages syntactic rules to explicitly guide text generation?",
+  "query_set": "manual_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 21,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Could you recommend research that investigates merging speech and text modalities in a unified representation space for processing spoken language through encoder-decoder models?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper found that mutual learning benefits multlingual models?",
+  "query_set": "manual_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 41,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What paper considers sensitive data issue when prompting large language model APIs?",
+  "query_set": "manual_iclr",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 21,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What paper shows that RLAIF can fully replace RLHF to align language models from scratch?",
+  "query_set": "manual_iclr",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 27,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that examines how well prompt tuning using soft embeddings works for utilizing pretrained language models in downstream applications with minimal finetuning?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "How to faithfully and explicitly measure the helpfulness of human explanations to language models during finetuning and inference?",
+  "query_set": "manual_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper makes sure that the questions used in the paper are all from real users that are genuinely curious about a specific topic or concept?",
+  "query_set": "manual_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 32,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Can you suggest any literature that explores the idea of training neural networks to translate text passages into related questions?",
+  "query_set": "inline_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that investigates how neural language models' forecasts correlate with human linguistic processing, especially in terms of syntactic surprisal?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 21,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend a study that explores strategies for improving multi-label text classification by incorporating information about label distribution directly into the loss function?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend a study that investigates employing prefix vectors for conditional natural language generation?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "In the context of machine translation, can you point me towards literature discussing the specifications for setting up encoder/decoder layers, attention heads, and other hyperparameters for a neural network model?",
+  "query_set": "inline_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "I'm exploring ways to enhance question answering systems through domain adaptation. Could you point me towards research that specifically focuses on synthetic data generation for this purpose?",
+  "query_set": "inline_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 36,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper is the first to comprehensively review the progress of deep learning in mathematical reasoning?",
+  "query_set": "manual_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Which multimodal large language model represents visual data as the discrete tokens like text and training with the unified next-token prediction objective?",
+  "query_set": "manual_iclr",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 1,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "How can dense retrieval models for open-domain question answering be improved, specifically through the use of hard negative mining techniques?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Is there any paper exploring real speakers and thus performing multimodal emotion recognition task?",
+  "query_set": "manual_acl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "What research has been conducted on enhancing conversational generation models using knowledge sourced from the internet?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 62,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend research that introduces a metric for assessing Text-to-Image synthesis, emphasizing the semantic congruence between the text and the produced image rather than solely the visual quality?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What techniques exist for efficiently fine-tuning transformer language models by adjusting a limited set of parameters?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 38,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest papers that tackle conversational search by using retrieval and conversational response ranking?",
+  "query_set": "inline_nonacl",
+  "specificity": 0,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 26,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What sources offer research on maintaining factual accuracy at the entity level in abstractive summary generation?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Where can I find a discourse treebank tailored to Chinese newswire articles that's large enough to make training, development, and test splits?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 18,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there work on text classification that explores using BERT for the text and using GNN for the label hierarchy?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 28,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there any paper that uses token-level loss to enhance sentence-level embedding learning?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 32,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper shows assessment of training instabilities at different levels for language models?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 42,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper introduce a DRO (distribution robust optimization) like training objective for doing adversarial training without constructing adversarial samples.",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 39,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What is the first paper to address the problem of predicting knowledge graphs whose nodes, links and attributes change with time?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 27,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Which paper in human motion generation can control the spatial location of any joints of the human with either dense or sparse 3D points?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 45,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Are there any research papers investigating the improvement of radiology report summarization through the application of graph neural networks in conjunction with biomedical entity extraction?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 24,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there research examining if multilingual pre-trained models utilize identical sets of neural units to encode morphosyntactic features in various languages?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there a dialogue dataset where a speaker's utterance is grounded in their persona, consisting of image-text pairs representing their episodic memories?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Could you recommend a study that initializes embeddings in multilingual transformer for subwords common with original vocabulary with original embeddings?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Have any studies explored the creation of memory management systems in AI to improve sustained conversational capabilities and tackle the challenge of contextual retention over extended periods?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend research that examines how multihead attention networks discern word interrelations in news content for detecting political perspectives?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 0,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that explores a pre-trained encoder-decoder architecture aimed at comprehending and generating code, potentially beneficial for enhancing automated code repair systems?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What paper investigated the effect of the relative position (closer or further away) of the most pertinent retrieved code snippets on repository-level code completion performance?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there a Chinese hate speech paper that constructs an insulting lexicon while building the dataset?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend research that examines how optimized continuous prompts perform against discrete prompts in relational tasks?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Where can I find a database of good prompts to use for prompting language models for in-context learning?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 41,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Have any papers tried to address the background-shift problem in named entity recognition by identifying non-entity type tokens belonging to old entity types through knowledge distillation from an old model?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 24,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend research that investigates techniques for creating counterfactual examples to enhance question-answering systems, such as training a T5 model augmented with retrieval?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "In the context of natural language processing, I am looking for research that explores the relationship between a model's prediction entropy and its tendencies to copy existing text versus generating novel content. Can you recommend a paper?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 21,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What paper should I look at if I am interested in the challenges of compositional generalization in the context of semantic parsing, especially regarding the impact of unseen local structures in program outputs?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 24,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper trains on linear regression to hypothesize how fine-tuning affects language models?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Are there datasets and benchmarks available for measuring LLM graph reasoning abilities?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that examines the effects of starting language models with weights from pretrained nondiffusion models on the convergence behavior of diffusion losses?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 0,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that examines how prompt tuning efficacy in language model training is affected by scaling?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "How can SQL-to-text be utilized to improve text-to-SQL parsing through data augmentation techniques?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there research that investigates embedding multi-bit data into watermarks to improve resilience to text corruption, particularly aimed at safeguarding keywords and syntactic elements from modification?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 8,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper first apply mixture of experts idea to large language models for domain adaptation?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 25,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What work proposes a model to learn a latent regular cell complex from data?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 40,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Find the NLP paper that focuses on dialogue generation and introduces advancements in the augmentation of one-to-many or one-to-one dialogue data by conducting augmentation within the semantic space.",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What paper first extends rotary positional encoding (RoPE) for camera-geometry encoding in multi-view transformers?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Could you suggest research that examines a system for multimodal annotation intended to assist people in analyzing dialogues within video content?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Are there any large-scale and open-source text simplification datasets dealing with long passages?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you direct me to research that evaluates few-shot slot tagging model performance by averaging micro-F1 scores across different test episodes?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that examines the application of specialized architecture in pre-trained language models to enhance text-to-SQL tasks?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 21,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "In multimodal (multilingual) abstractive summarization field, is there any paper that propose target-oriented vision modeling method to improve the quality of summaries?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Are there any resources available for translating Tunisian Arabic dialect that contain both manually translated comments by native speakers and additional data augmented through methods like segmentation at stop words level?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 18,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What literature is available on training semantic parsers with deep learning for knowledge base question answering systems, especially those employing tree-structured representations of queries?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 23,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend research that evaluates the performance decline in various language models, like BLOOM, under 4-bit integer columnar weight-only quantization?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 1,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "If one would like to train (or evaluate) a helpful assistant agent that can converse with humans while the humans traverse an environment, which work has the most suitable resource?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest research that investigates improving retrieval-based conversational systems using by combining masked language modeling and relevance classification objectives?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend a study that investigates how a subset with clean, annotated datasets improve denoising methods?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 25,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper utilizes language models to generate singable lyrics that can go well with a predefined melody?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 33,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there research on a specialized language model designed to detect mental health issues on social media platforms?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 25,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there any paper that reveals annotation problems in cross-lingual summarization caused by decomposing the task into translation and summarization?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 26,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which was the first paper to explore the online adaptation of neural MT metrics for use during the inference stage?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 26,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What paper mitigates the vocabulary size limitation when pretraining multilingual masked language models using a contrastive loss?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there a parameter-efficient fine-tuning method (PEFT) that allows adjusting the number of optimized parameters to any value, irrespective of the model's architecture or choice of the adapter?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Where can I find multilingual datasets used for the task of intended sarcasm detection, particularly involving English and Arabic?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Where can I find a detailed discussion on automating the assessment of clarifications in instructional text, including tasks for grading these clarifications as plausible, implausible, or neutral and ranking them on a scale?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 16,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "I'm researching on the efficacy of recurrent networks in language modeling and CCG supertagging. Could you point me to studies that explore LSTM architectures and model comparisons in these tasks?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 2,
+  "gold_unresolved": 0,
+  "returned": 0,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Has any study explored the zero-shot extraction of persona characteristics within conversational dialogues?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Could you recommend a study that examines how incorporating external commonsense knowledge into conversational agents can better interpret user emotions and refine their response formulation techniques?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 19,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there any paper that studies a teacher AI inferring mental states of a student role in a role-playing game setup using reinforcement learning?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 24,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there any work that allows large numbers of model outputs to be encoded and compared by causal language models in a single forward pass?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 20,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "In discourse parsing literature, which works have explored parser performance by adopting the original Parseval procedure and reporting micro-averaged F1 scores?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 6,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Can we find the solution of the Bilevel optimization when the lower-level problem is nonconvex?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 35,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Which paper first proposed shared adapter module across layers?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 59,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "ould you direct me to research that shows that the transfer of specialized knowledge between various ABSA tasks if trained under the same paradigm?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 1,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which backdoor paper first used the CLIP to suppress benign features and enhance poisoning features to design triggers?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 30,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you suggest a study that proposes high-parameter efficeint fine-tuning techinque that only trains the bias terms?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 0,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Could you recommend studies that tackle the issue of popularity bias within news recommendation engines and offer techniques to distinguish between user interests and the popularity of news items?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 21,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper proposes to use rewriting based approaches to defending against adversarial attacks in text classification?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 41,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "What research articles should I consult to understand a method for quantitatively assessing how successful neuron interventions are at altering a model's predictions?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 24,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What are some good datasets for conversational question answering?",
+  "query_set": "inline_acl",
+  "specificity": 1,
+  "gold_n": 2,
+  "gold_unresolved": 0,
+  "returned": 19,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.5,
+  "recall@20": 0.5,
+  "hit@20": true
+ },
+ {
+  "query": "Which foundation model paper first proposed a time series model with proposed financial time series and text data?",
+  "query_set": "manual_iclr",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 39,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Are there any studies investigating sentiment analysis through text-to-graph conversion models that incorporate contextual embeddings?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "What resources or toolkits are available to facilitate prompt-based learning model development in PyTorch?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 19,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Which paper first studied the efficiency robustness of multi-exit language models?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 42,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Are there any examples of using dense phrase retrieval systems in the automatic curation of entity dictionaries?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 1.0,
+  "recall@20": 1.0,
+  "hit@20": true
+ },
+ {
+  "query": "Could you recommend a study that investigates enhancing token alignment in speech processing by employing inverse document frequency (idf)?",
+  "query_set": "inline_nonacl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "ok",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ },
+ {
+  "query": "Is there any paper that leverages graph neural network by integrating label information for multi-label low-resource intent classification?",
+  "query_set": "manual_acl",
+  "specificity": 1,
+  "gold_n": 1,
+  "gold_unresolved": 0,
+  "returned": 22,
+  "providers": {
+   "semantic_scholar": "degraded",
+   "openalex": "ok"
+  },
+  "recall@5": 0.0,
+  "recall@20": 0.0,
+  "hit@20": false
+ }
+]

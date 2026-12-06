@@ -1,0 +1,43 @@
+{
+  "model": "openai/gpt-oss-120b",
+  "model_digest": "gateway:10.221.58.70:8401/v1:openai/gpt-oss-120b",
+  "pairs": 48,
+  "json_validity": 1.0,
+  "state_accuracy": 0.417,
+  "unknown_rate": 0.854,
+  "asserted_state_count": 7,
+  "asserted_locator_validity": 1.0,
+  "state_confusion": {
+    "contradicted->contradicted": 2,
+    "contradicted->unknown": 11,
+    "no_violation_found->unknown": 5,
+    "supported->supported": 4,
+    "supported->unknown": 11,
+    "unknown->unknown": 13,
+    "unreadable->unknown": 1,
+    "violated->violated": 1
+  },
+  "violation_precision": 1.0,
+  "violation_recall": 1.0,
+  "violation_caveat": "exploratory: the dev set contains a single violated pair",
+  "topical_exact_agreement": 0.479,
+  "topical_mean_abs_error": 0.625,
+  "latency_ms_mean": 3252.2,
+  "latency_ms_p50": 3135.4,
+  "eval_tokens_total": 26405,
+  "gate_thresholds": {
+    "json_validity_min": 0.95,
+    "state_accuracy_min": 0.7,
+    "asserted_locator_validity_min": 0.95,
+    "unknown_rate_max": 0.6
+  },
+  "gate_decision": "NO-GO",
+  "gate_reasons": [
+    "state accuracy below threshold",
+    "unknown rate above threshold",
+    "semantic verification unusable"
+  ],
+  "single_annotator_caveat": "human labels are one annotator plus owner review; treat accuracy as agreement with that labeling, not ground-truth precision",
+  "api": "openai",
+  "deviation_note": "TEMPORARY DEVIATION from the frozen local-model config: benchmarked via OpenAI-compatible gateway http://10.221.58.70:8401/v1 (max_tokens=4000) because no local Ollama is installed on this machine. The frozen qwen3.5:4b Ollama benchmark must still be run before any final reliability claim that names the local model."
+}

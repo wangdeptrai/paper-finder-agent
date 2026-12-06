@@ -1,0 +1,118 @@
+{
+  "scope": "exploratory; AI-draft labels; not confirmatory",
+  "comparisons": [
+    {
+      "metric": "nDCG@10",
+      "a": "agent_refine",
+      "b": "asta",
+      "n_queries": 20,
+      "mean_difference_a_minus_b": -0.0252,
+      "win_tie_loss": [
+        9,
+        2,
+        9
+      ],
+      "bootstrap_95": [
+        -0.1202,
+        0.0695
+      ],
+      "exact_sign_flip_p": 0.6237,
+      "holm_p": 0.6237
+    },
+    {
+      "metric": "nDCG@10",
+      "a": "agent_refine",
+      "b": "scholar_A_natural",
+      "n_queries": 20,
+      "mean_difference_a_minus_b": 0.1232,
+      "win_tie_loss": [
+        11,
+        2,
+        7
+      ],
+      "bootstrap_95": [
+        -0.0054,
+        0.2681
+      ],
+      "exact_sign_flip_p": 0.1055,
+      "holm_p": 0.211
+    },
+    {
+      "metric": "nDCG@10",
+      "a": "asta",
+      "b": "scholar_A_natural",
+      "n_queries": 20,
+      "mean_difference_a_minus_b": 0.1484,
+      "win_tie_loss": [
+        12,
+        2,
+        6
+      ],
+      "bootstrap_95": [
+        0.0246,
+        0.2831
+      ],
+      "exact_sign_flip_p": 0.0407,
+      "holm_p": 0.1221
+    },
+    {
+      "metric": "P@5",
+      "a": "agent_refine",
+      "b": "asta",
+      "n_queries": 20,
+      "mean_difference_a_minus_b": -0.03,
+      "win_tie_loss": [
+        3,
+        12,
+        5
+      ],
+      "bootstrap_95": [
+        -0.11,
+        0.05
+      ],
+      "exact_sign_flip_p": 0.6719,
+      "holm_p": 0.6719
+    },
+    {
+      "metric": "P@5",
+      "a": "agent_refine",
+      "b": "scholar_A_natural",
+      "n_queries": 20,
+      "mean_difference_a_minus_b": 0.09,
+      "win_tie_loss": [
+        5,
+        12,
+        3
+      ],
+      "bootstrap_95": [
+        -0.02,
+        0.23
+      ],
+      "exact_sign_flip_p": 0.2578,
+      "holm_p": 0.5156
+    },
+    {
+      "metric": "P@5",
+      "a": "asta",
+      "b": "scholar_A_natural",
+      "n_queries": 20,
+      "mean_difference_a_minus_b": 0.12,
+      "win_tie_loss": [
+        7,
+        11,
+        2
+      ],
+      "bootstrap_95": [
+        0.0,
+        0.25
+      ],
+      "exact_sign_flip_p": 0.1055,
+      "holm_p": 0.3165
+    }
+  ],
+  "queries_with_unjudged_top10_by_arm": {
+    "scholar_A_natural": 0,
+    "agent_refine": 0,
+    "asta": 0
+  }
+}

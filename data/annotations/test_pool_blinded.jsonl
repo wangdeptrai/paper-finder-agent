@@ -1,0 +1,258 @@
+{"pair_id": "pair_fa29a5d1517a2c78", "query_id": "test-comp-01", "blind_position": 1, "title": "Traceable Cross-Source RAG for Chinese Tibetan Medicine Question Answering", "year": 2026}
+{"pair_id": "pair_60271eb7e838357f", "query_id": "test-comp-01", "blind_position": 2, "title": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Question Answering", "year": 2024}
+{"pair_id": "pair_1e32cc944f2f1ef3", "query_id": "test-comp-01", "blind_position": 3, "title": "Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities", "year": 2025}
+{"pair_id": "pair_8e7b5d473853ffcc", "query_id": "test-comp-01", "blind_position": 4, "title": "Generate-on-Graph: Treat LLM as both Agent and KG for Incomplete Knowledge Graph Question Answering", "year": 2024}
+{"pair_id": "pair_17067dbbab91d93a", "query_id": "test-comp-01", "blind_position": 5, "title": "Prompting large language models with knowledge graphs for question answering involving long-tail facts", "year": 2025}
+{"pair_id": "pair_a145176487e98df8", "query_id": "test-comp-01", "blind_position": 6, "title": "Can Knowledge Graphs Reduce Hallucinations in LLMs? : A Survey", "year": 2024}
+{"pair_id": "pair_30f36882bd15dde5", "query_id": "test-comp-01", "blind_position": 7, "title": "Combining LLMs and Knowledge Graphs to Reduce Hallucinations in Biomedical Question Answering", "year": 2025}
+{"pair_id": "pair_87074069319048f7", "query_id": "test-comp-01", "blind_position": 8, "title": "Ontology-grounded knowledge graphs for mitigating hallucinations in large language models for clinical question answering", "year": 2026}
+{"pair_id": "pair_d1af0a73e69f8935", "query_id": "test-comp-01", "blind_position": 9, "title": "Harnessing Large Language Models for Knowledge Graph Question Answering via Adaptive Multi-Aspect Retrieval-Augmentation", "year": 2025}
+{"pair_id": "pair_81bb2f0d89e3d53e", "query_id": "test-comp-01", "blind_position": 10, "title": "Neuro-Symbolic Legal Guardian: A Hybrid RAG and Knowledge-Graph Framework for Reducing Hallucination in Legal Question Answering", "year": 2026}
+{"pair_id": "pair_27103a871e419004", "query_id": "test-comp-01", "blind_position": 11, "title": "Can Knowledge Graphs Make Large Language Models More Trustworthy? An Empirical Study over Open-ended Question Answering", "year": 2024}
+{"pair_id": "pair_f680a7f2cfb47ff4", "query_id": "test-comp-01", "blind_position": 12, "title": "Knowledge graph-extended retrieval augmented generation for question answering", "year": 2025}
+{"pair_id": "pair_40a8a37ea7630f76", "query_id": "test-comp-01", "blind_position": 13, "title": "Natural Language Processing in Generating Industrial Documentation Within Industry 4.0/5.0", "year": 2025}
+{"pair_id": "pair_26452cc7d783afed", "query_id": "test-comp-01", "blind_position": 14, "title": "CyberQ: Generating Questions and Answers for Cybersecurity Education Using Knowledge Graph-Augmented LLMs", "year": 2024}
+{"pair_id": "pair_0ff30625fe5239e4", "query_id": "test-comp-02", "blind_position": 1, "title": "IRPAPERS: A Visual Document Benchmark for Scientific Retrieval and Question Answering", "year": 2026}
+{"pair_id": "pair_3e14f7aa8dfa4a86", "query_id": "test-comp-02", "blind_position": 2, "title": "Re-ranking and Late Interaction Drive Retrieval Quality: A Controlled Comparison of RAG Strategies for Scientific Question Answering", "year": 2026}
+{"pair_id": "pair_dca6cfd316d779dd", "query_id": "test-comp-02", "blind_position": 3, "title": "Benchmarking Retrieval-Augmented Generation for Medicine", "year": 2024}
+{"pair_id": "pair_6fbf172d7669f283", "query_id": "test-comp-02", "blind_position": 4, "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research", "year": 2023}
+{"pair_id": "pair_55f6dbfe1d5cca5c", "query_id": "test-comp-02", "blind_position": 5, "title": "SC-SAE-RAG: Bounded Section-Chain Evidence Recovery for Scientific Literature Question Answering", "year": 2026}
+{"pair_id": "pair_83133203e40465f7", "query_id": "test-comp-02", "blind_position": 6, "title": "Corrective Retrieval Augmented Generation", "year": 2026}
+{"pair_id": "pair_63364874c86e9402", "query_id": "test-comp-02", "blind_position": 7, "title": "Hypercube-Based Retrieval-Augmented Generation for Scientific Question-Answering", "year": 2025}
+{"pair_id": "pair_b475187732c7d990", "query_id": "test-comp-02", "blind_position": 8, "title": "Agentic Hybrid RAG for Evidence-Grounded Muon Collider Analysis", "year": 2026}
+{"pair_id": "pair_49af44809a75d683", "query_id": "test-comp-02", "blind_position": 9, "title": "SQuAI: Scientific Question-Answering with Multi-Agent Retrieval-Augmented Generation", "year": 2025}
+{"pair_id": "pair_285df4a4b01403c9", "query_id": "test-comp-02", "blind_position": 10, "title": "MuISQA: Multi-Intent Retrieval-Augmented Generation for Scientific Question Answering", "year": 2025}
+{"pair_id": "pair_eb7a61ae62123218", "query_id": "test-comp-02", "blind_position": 11, "title": "A Scientific-Literature Question-Answering Pipeline Using Retrieval-Augmented Generation (RAG)", "year": 2026}
+{"pair_id": "pair_2fc7649d20fd4d27", "query_id": "test-comp-02", "blind_position": 12, "title": "Improving the Domain Adaptation of Retrieval Augmented Generation (RAG) Models for Open Domain Question Answering", "year": 2023}
+{"pair_id": "pair_bf4af90e42485ec8", "query_id": "test-comp-02", "blind_position": 13, "title": "SciRet: A Compute-Aware Empirical Study of Retrieval and Reranking for Scientific RAG", "year": 2026}
+{"pair_id": "pair_12c0164c948dc9bf", "query_id": "test-comp-02", "blind_position": 14, "title": "DeepEra: A Deep Evidence Reranking Agent for Scientific Retrieval-Augmented Generated Question Answering", "year": 2026}
+{"pair_id": "pair_9ce5aba391f715bb", "query_id": "test-comp-02", "blind_position": 15, "title": "Benchmarking Retrieval-Augmented Generation for Chemistry", "year": 2025}
+{"pair_id": "pair_0836aec4e4db24e3", "query_id": "test-comp-02", "blind_position": 16, "title": "HiPerRAG: High-Performance Retrieval Augmented Generation for Scientific Insights", "year": 2025}
+{"pair_id": "pair_bb2b857a256d5248", "query_id": "test-comp-02", "blind_position": 17, "title": "AstroRAG -- A Pagerank-Based Retrieval-Augmented Generation Pipeline for Question Answering in Astronomy", "year": 2026}
+{"pair_id": "pair_f73dc005bde95970", "query_id": "test-comp-02", "blind_position": 18, "title": "Improving the Evaluation of Biomedical Question Answering with Few Human Preference Signals", "year": 2026}
+{"pair_id": "pair_28016313d6ab8227", "query_id": "test-comp-03", "blind_position": 1, "title": "Fine-tuning Language Models for Factuality", "year": 2024}
+{"pair_id": "pair_ab13a6b33aa3bc61", "query_id": "test-comp-03", "blind_position": 2, "title": "Medical Waste Detection Model Based on Vision-Language Joint Modeling and LoRA Fine-Tuning", "year": 2025}
+{"pair_id": "pair_054810daa01748d9", "query_id": "test-comp-03", "blind_position": 3, "title": "Taiyi: a bilingual fine-tuned large language model for diverse biomedical tasks", "year": 2024}
+{"pair_id": "pair_b235553a045034c5", "query_id": "test-comp-03", "blind_position": 4, "title": "Exploring Memorization in Fine-tuned Language Models", "year": 2024}
+{"pair_id": "pair_d2d34446a8a3666e", "query_id": "test-comp-03", "blind_position": 5, "title": "Small Language Models for Privacy-Preserving Clinical Information Extraction in Low-Resource Languages", "year": 2026}
+{"pair_id": "pair_f059be9f8eab9cc4", "query_id": "test-comp-03", "blind_position": 6, "title": "Safety-Aware Fine-Tuning of Large Language Models", "year": 2024}
+{"pair_id": "pair_824b020ef106439a", "query_id": "test-comp-03", "blind_position": 7, "title": "Fine-Tuning Large Language Models for Specialized Use Cases", "year": 2024}
+{"pair_id": "pair_75417415c3cabd5c", "query_id": "test-comp-03", "blind_position": 8, "title": "Evaluating the effectiveness of biomedical fine-tuning for large language models on clinical tasks", "year": 2025}
+{"pair_id": "pair_d04a6f19a9aaa04a", "query_id": "test-comp-03", "blind_position": 9, "title": "Structured information extraction from scientific text with large language models", "year": 2024}
+{"pair_id": "pair_344d6df90eb7088d", "query_id": "test-comp-03", "blind_position": 10, "title": "Model tuning or prompt Tuning? a study of large language models for clinical concept and relation extraction", "year": 2024}
+{"pair_id": "pair_13c69939b6f6d649", "query_id": "test-comp-03", "blind_position": 11, "title": "A fine-tuned large language model approach for compound information extraction", "year": 2026}
+{"pair_id": "pair_9bb63c34c2a22614", "query_id": "test-comp-03", "blind_position": 12, "title": "Fine-tuning large neural language models for biomedical natural language processing", "year": 2023}
+{"pair_id": "pair_a79521b3d406166f", "query_id": "test-comp-04", "blind_position": 1, "title": "HexaCoder: Secure Code Generation via Oracle-Guided Synthetic Training Data", "year": 2024}
+{"pair_id": "pair_86b515a1ef5597fd", "query_id": "test-comp-04", "blind_position": 2, "title": "Synthetic data generation methods in healthcare: A review on open-source tools and methods", "year": 2024}
+{"pair_id": "pair_51985ab32476abe2", "query_id": "test-comp-04", "blind_position": 3, "title": "Generalization or Memorization: Data Contamination for Large Language Models in Code Generation", "year": 2026}
+{"pair_id": "pair_14d5dac0b8dceb57", "query_id": "test-comp-04", "blind_position": 4, "title": "Scaling Text-Rich Image Understanding via Code-Guided Synthetic Multimodal Data Generation", "year": 2025}
+{"pair_id": "pair_4323156454d67ed1", "query_id": "test-comp-04", "blind_position": 5, "title": "Magicoder: Empowering Code Generation with OSS-Instruct", "year": 2024}
+{"pair_id": "pair_e25158881a5607e3", "query_id": "test-comp-04", "blind_position": 6, "title": "A Survey on Large Language Models for Code Generation", "year": 2026}
+{"pair_id": "pair_7d11dedd0ea61fb6", "query_id": "test-comp-04", "blind_position": 7, "title": "Comprehensive Exploration of Synthetic Data Generation: A Survey", "year": 2024}
+{"pair_id": "pair_608e31823297bf97", "query_id": "test-comp-04", "blind_position": 8, "title": "CWM: An Open-Weights LLM for Research on Code Generation with World Models", "year": 2025}
+{"pair_id": "pair_f0abfe4747373a0a", "query_id": "test-comp-04", "blind_position": 9, "title": "SynthSentry: Detecting Synthetic Data Contamination in Language Model Training Data", "year": 2026}
+{"pair_id": "pair_2696ecbffb17dacc", "query_id": "test-comp-04", "blind_position": 10, "title": "Study on LLMs for Promptagator-Style Dense Retriever Training", "year": 2025}
+{"pair_id": "pair_4b28d5d04294b6af", "query_id": "test-comp-04", "blind_position": 11, "title": "MolmoWeb: Open Visual Web Agent and Open Data for the Open Web", "year": 2026}
+{"pair_id": "pair_4caaf90825ba948d", "query_id": "test-comp-04", "blind_position": 12, "title": "OpenCodeInterpreter: Integrating Code Generation with Execution and Refinement", "year": 2024}
+{"pair_id": "pair_4242512e5a9b429f", "query_id": "test-comp-04", "blind_position": 13, "title": "Automated Generation of Parking Data Sets for Underground Car\n Parks", "year": 2025}
+{"pair_id": "pair_1d743bc6d7d7daa9", "query_id": "test-emerging-01", "blind_position": 1, "title": "NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents", "year": 2026}
+{"pair_id": "pair_cc6fc8fbe5c9b00e", "query_id": "test-emerging-01", "blind_position": 2, "title": "LLMatDesign: Autonomous Materials Discovery with Large Language Models", "year": 2024}
+{"pair_id": "pair_c05cba3204e21948", "query_id": "test-emerging-01", "blind_position": 3, "title": "A Survey of AI for Materials Science: Foundation Models, LLM Agents, Datasets, and Tools", "year": 2026}
+{"pair_id": "pair_b5188fe08e48a8ad", "query_id": "test-emerging-01", "blind_position": 4, "title": "An LLM agent for end-to-end computational materials discovery", "year": 2026}
+{"pair_id": "pair_a86dc3273d8ba265", "query_id": "test-emerging-01", "blind_position": 5, "title": "Hypothesis-Driven Autonomous Materials Synthesis with Multimodal LLM Agents", "year": 2026}
+{"pair_id": "pair_b670eb159f900dc5", "query_id": "test-emerging-01", "blind_position": 6, "title": "32 examples of LLM applications in materials science and chemistry: towards automation, assistants, agents, and accelerated scientific discovery", "year": 2025}
+{"pair_id": "pair_e868d9770fdf2439", "query_id": "test-emerging-01", "blind_position": 7, "title": "Memory for Autonomous LLM Agents:Mechanisms, Evaluation, and Emerging Frontiers", "year": 2026}
+{"pair_id": "pair_d2fdb30f8e069023", "query_id": "test-emerging-01", "blind_position": 8, "title": "Hypothesis Generation for Materials Discovery and Design Using Goal-Driven and Constraint-Guided LLM Agents", "year": 2025}
+{"pair_id": "pair_2ac09f7fd6aa9c27", "query_id": "test-emerging-01", "blind_position": 9, "title": "Agent Laboratory: Using LLM Agents as Research Assistants", "year": 2025}
+{"pair_id": "pair_7e965bd2280b9c67", "query_id": "test-emerging-01", "blind_position": 10, "title": "A survey on large language model based autonomous agents", "year": 2024}
+{"pair_id": "pair_b9f38504baa45248", "query_id": "test-emerging-01", "blind_position": 11, "title": "MultiAgentBench : Evaluating the Collaboration and Competition of LLM agents", "year": 2025}
+{"pair_id": "pair_bb49610a67c100c6", "query_id": "test-emerging-01", "blind_position": 12, "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review", "year": 2026}
+{"pair_id": "pair_37d2b97e93eb2884", "query_id": "test-emerging-02", "blind_position": 1, "title": "On the Reliability of Watermarks for Large Language Models", "year": 2024}
+{"pair_id": "pair_ced11a985ef038d3", "query_id": "test-emerging-02", "blind_position": 2, "title": "Adaptive Text Watermark for Large Language Models", "year": 2024}
+{"pair_id": "pair_0fd9ff3d79de8e56", "query_id": "test-emerging-02", "blind_position": 3, "title": "A Watermark for Large Language Models", "year": 2023}
+{"pair_id": "pair_5e73d1f2d561a64c", "query_id": "test-emerging-02", "blind_position": 4, "title": "Watermarking Text Generated by Black-Box Language Models", "year": 2023}
+{"pair_id": "pair_85118d365ea35ebd", "query_id": "test-emerging-02", "blind_position": 5, "title": "Unbiased Watermark for Large Language Models", "year": 2024}
+{"pair_id": "pair_651e4a0efdad8f86", "query_id": "test-emerging-02", "blind_position": 6, "title": "A Survey of Text Watermarking in the Era of Large Language Models", "year": 2024}
+{"pair_id": "pair_7cfc9b637955e6bb", "query_id": "test-emerging-02", "blind_position": 7, "title": "A Semantic Invariant Robust Watermark for Large Language Models", "year": 2024}
+{"pair_id": "pair_80597f064456361f", "query_id": "test-emerging-02", "blind_position": 8, "title": "Robust Distortion-free Watermarks for Language Models", "year": 2024}
+{"pair_id": "pair_9b7ab1626813cc1c", "query_id": "test-emerging-02", "blind_position": 9, "title": "Provable Robust Watermarking for AI-Generated Text", "year": 2024}
+{"pair_id": "pair_8f6ad611132486c3", "query_id": "test-emerging-02", "blind_position": 10, "title": "PostMark: A Robust Blackbox Watermark for Large Language Models", "year": 2024}
+{"pair_id": "pair_d7d8c9e98e87b0cb", "query_id": "test-meta-01", "blind_position": 1, "title": "A Survey on Data Contamination for Large Language Models", "year": 2025}
+{"pair_id": "pair_26371cc747692167", "query_id": "test-meta-01", "blind_position": 2, "title": "ConStat: Performance-Based Contamination Detection in Large Language Models", "year": 2024}
+{"pair_id": "pair_b0de907f575811c5", "query_id": "test-meta-01", "blind_position": 3, "title": "NeurIPS 2025 E2LM Competition : Early Training Evaluation of Language Models", "year": 2025}
+{"pair_id": "pair_1653d437f278cfa0", "query_id": "test-meta-01", "blind_position": 4, "title": "Benchmark Data Contamination of Large Language Models: A Survey", "year": 2024}
+{"pair_id": "pair_872c4c09731104d2", "query_id": "test-meta-01", "blind_position": 5, "title": "Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs", "year": 2024}
+{"pair_id": "pair_153bf791345fe3fa", "query_id": "test-meta-01", "blind_position": 6, "title": "RewardBench: Evaluating Reward Models for Language Modeling", "year": 2024}
+{"pair_id": "pair_7c8bcc29f23c224e", "query_id": "test-meta-01", "blind_position": 7, "title": "AdEval: Alignment-based Dynamic Evaluation to Mitigate Data Contamination in Large Language Models", "year": 2025}
+{"pair_id": "pair_fa88bbdd8b952142", "query_id": "test-meta-01", "blind_position": 8, "title": "Evading Data Contamination Detection for Language Models is (too) Easy", "year": 2024}
+{"pair_id": "pair_467ac97979b2adb2", "query_id": "test-meta-01", "blind_position": 9, "title": "Data Contamination Can Cross Language Barriers", "year": 2024}
+{"pair_id": "pair_e2e0e197e194c45c", "query_id": "test-meta-01", "blind_position": 10, "title": "C2LEVA: Toward Comprehensive and Contamination-Free Language Model Evaluation", "year": 2025}
+{"pair_id": "pair_b017da15771c4c4c", "query_id": "test-meta-01", "blind_position": 11, "title": "Investigating Data Contamination in Modern Benchmarks for Large Language Models", "year": 2024}
+{"pair_id": "pair_2fb751ec75dd1a3a", "query_id": "test-meta-02", "blind_position": 1, "title": "GRACE: Discriminator-Guided Chain-of-Thought Reasoning", "year": 2023}
+{"pair_id": "pair_ac184cb45c8d6b94", "query_id": "test-meta-02", "blind_position": 2, "title": "Deductive Verification of Chain-of-Thought Reasoning", "year": 2023}
+{"pair_id": "pair_1df822f7c4e6c011", "query_id": "test-meta-02", "blind_position": 3, "title": "SoftCoT: Soft Chain-of-Thought for Efficient Reasoning with LLMs", "year": 2025}
+{"pair_id": "pair_9f401e77790a767c", "query_id": "test-meta-02", "blind_position": 4, "title": "KAM-CoT: Knowledge Augmented Multimodal Chain-of-Thoughts Reasoning", "year": 2024}
+{"pair_id": "pair_ef748c2e4c19f5fa", "query_id": "test-meta-02", "blind_position": 5, "title": "Unlocking the Capabilities of Thought: A Reasoning Boundary Framework to Quantify and Optimize Chain-of-Thought", "year": 2024}
+{"pair_id": "pair_2cf3ef4410fc79fe", "query_id": "test-meta-02", "blind_position": 6, "title": "Faithful Chain-of-Thought Reasoning", "year": 2023}
+{"pair_id": "pair_6625ac13bf970efd", "query_id": "test-meta-02", "blind_position": 7, "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions", "year": 2023}
+{"pair_id": "pair_4df640aa2d3414ce", "query_id": "test-meta-02", "blind_position": 8, "title": "Making Reasoning Matter: Measuring and Improving Faithfulness of Chain-of-Thought Reasoning", "year": 2024}
+{"pair_id": "pair_8f8fbbc2853b6b31", "query_id": "test-meta-02", "blind_position": 9, "title": "Chain-of-Thought Reasoning Without Prompting", "year": 2024}
+{"pair_id": "pair_13cd3c2f6d146e07", "query_id": "test-meta-02", "blind_position": 10, "title": "Measuring Faithfulness in Chain-of-Thought Reasoning", "year": 2023}
+{"pair_id": "pair_ba87a9c8386aa1a7", "query_id": "test-meta-03", "blind_position": 1, "title": "Inspecting and Editing Knowledge Representations in Language Models", "year": 2023}
+{"pair_id": "pair_00f6a4d147446770", "query_id": "test-meta-03", "blind_position": 2, "title": "A Survey of Large Language Models", "year": 2026}
+{"pair_id": "pair_4994252ae3530916", "query_id": "test-meta-03", "blind_position": 3, "title": "A Survey on Large Language Models for Code Generation", "year": 2026}
+{"pair_id": "pair_7c69ab9cfb3ffbf4", "query_id": "test-meta-03", "blind_position": 4, "title": "Language Modeling with Editable External Knowledge", "year": 2025}
+{"pair_id": "pair_0ad2df2c66793f0b", "query_id": "test-meta-03", "blind_position": 5, "title": "Bias and Fairness in Large Language Models: A Survey", "year": 2024}
+{"pair_id": "pair_7795c3a8b3289c33", "query_id": "test-meta-03", "blind_position": 6, "title": "Knowledge Editing for Large Language Models", "year": 2024}
+{"pair_id": "pair_6bb70f9fdc3350c9", "query_id": "test-meta-03", "blind_position": 7, "title": "A survey on large language model based autonomous agents", "year": 2024}
+{"pair_id": "pair_41a62cc0613c9556", "query_id": "test-meta-03", "blind_position": 8, "title": "Large Language Model Alignment: A Survey", "year": 2023}
+{"pair_id": "pair_28c4e7ffb4ab0906", "query_id": "test-meta-03", "blind_position": 9, "title": "A Survey on Data Selection for Language Models", "year": 2024}
+{"pair_id": "pair_024f408ea67f8d14", "query_id": "test-meta-03", "blind_position": 10, "title": "A Comprehensive Study of Knowledge Editing for Large Language Models", "year": 2024}
+{"pair_id": "pair_ed3cac8cb283ba04", "query_id": "test-meta-03", "blind_position": 11, "title": "A Survey on Symbolic Knowledge Distillation of Large Language Models", "year": 2024}
+{"pair_id": "pair_e433b9270af634b9", "query_id": "test-nav-01", "blind_position": 1, "title": "Multi-Turn Agentic Scientific Literature Search via Workflow Induction", "year": 2026}
+{"pair_id": "pair_40fe2ab3361b18b3", "query_id": "test-nav-01", "blind_position": 2, "title": "Towards Scientific Intelligence: A Survey of LLM-based Scientific Agents", "year": 2025}
+{"pair_id": "pair_ad7d3558c2b5878c", "query_id": "test-nav-01", "blind_position": 3, "title": "LINEAGE: A Benchmark for Empirical Lineage Retrieval in AI Scientific Literature", "year": 2026}
+{"pair_id": "pair_6e41207df5ea5dcd", "query_id": "test-nav-01", "blind_position": 4, "title": "PaperScout: An Autonomous Agent for Academic Paper Search with Process-Aware Sequence-Level Policy Optimization", "year": 2026}
+{"pair_id": "pair_2fab0269adc3889d", "query_id": "test-nav-01", "blind_position": 5, "title": "Reinforcement Learning Foundations for Deep Research Systems: A Survey", "year": 2025}
+{"pair_id": "pair_c5f318e3b74891e4", "query_id": "test-nav-01", "blind_position": 6, "title": "SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval", "year": 2026}
+{"pair_id": "pair_dc8ebffb29dab485", "query_id": "test-nav-01", "blind_position": 7, "title": "PaSa: An LLM Agent for Comprehensive Academic Paper Search", "year": 2025}
+{"pair_id": "pair_6247ae7f356b967d", "query_id": "test-nav-02", "blind_position": 1, "title": "Exploring Semantic Table Search in Data Lakes", "year": 2026}
+{"pair_id": "pair_eabf5b649b59c411", "query_id": "test-nav-02", "blind_position": 2, "title": "Supervising the search process produces reliable and generalizable information-seeking agents", "year": 2026}
+{"pair_id": "pair_d34a0ce9e8f9bfe4", "query_id": "test-nav-02", "blind_position": 3, "title": "Voting for candidates: adapting data fusion techniques for an expert search task", "year": 2006}
+{"pair_id": "pair_e96ec1b501567df2", "query_id": "test-nav-02", "blind_position": 4, "title": "Table-as-Search: Agentic Information Seeking is Table Completion", "year": 2026}
+{"pair_id": "pair_d284f5b62d1791ee", "query_id": "test-nav-02", "blind_position": 5, "title": "Table-as-Search: Formulate Long-Horizon Agentic Information Seeking as Table Completion", "year": 2026}
+{"pair_id": "pair_d3801f16b52239be", "query_id": "test-nav-02", "blind_position": 6, "title": "GenTUS: Table Union Search via Constrained Generation of Semantic Table Identifiers", "year": 2026}
+{"pair_id": "pair_5db46a658c126073", "query_id": "test-nav-02", "blind_position": 7, "title": "Efficient Size Constraint Community Search Over Heterogeneous Information Networks", "year": 2026}
+{"pair_id": "pair_f832798c3a5a4039", "query_id": "test-nav-02", "blind_position": 8, "title": "Table Search, Generation and Completion", "year": 2019}
+{"pair_id": "pair_a2b12bfd80c3658f", "query_id": "test-nav-02", "blind_position": 9, "title": "Novel Table Search [Technical Report]", "year": 2026}
+{"pair_id": "pair_1abf08f63d757d0f", "query_id": "test-nav-02", "blind_position": 10, "title": "Exploring Multi-Table Retrieval Through Iterative Search", "year": 2025}
+{"pair_id": "pair_7ca13946d836f59a", "query_id": "test-nav-03", "blind_position": 1, "title": "Multi-Sourced, Multi-Agent Evidence Retrieval for Fact-Checking", "year": 2026}
+{"pair_id": "pair_8db9d18355862274", "query_id": "test-nav-03", "blind_position": 2, "title": "A Survey on Automated Fact-Checking", "year": 2022}
+{"pair_id": "pair_e7e6e5e2d5bc97a6", "query_id": "test-nav-03", "blind_position": 3, "title": "FIRE: Fact-checking with Iterative Retrieval and Verification", "year": 2025}
+{"pair_id": "pair_b1bcbe7fb015ac7b", "query_id": "test-nav-03", "blind_position": 4, "title": "R2VC: Modular Fact-Checking with Retrieval, Verification, and Confidence Calibration", "year": 2026}
+{"pair_id": "pair_e930f796850a5fa3", "query_id": "test-nav-03", "blind_position": 5, "title": "Explainable Automated Fact-Checking: A Survey", "year": 2020}
+{"pair_id": "pair_08064c26631e3db0", "query_id": "test-nav-03", "blind_position": 6, "title": "The perils and promises of fact-checking with large language models", "year": 2024}
+{"pair_id": "pair_570f4ac87f3ed7ea", "query_id": "test-nav-03", "blind_position": 7, "title": "TrumorGPT: Graph-Based Retrieval-Augmented Large Language Model for Fact-Checking", "year": 2025}
+{"pair_id": "pair_267593be5a821d55", "query_id": "test-nav-03", "blind_position": 8, "title": "Hybrid Fact-Checking that Integrates Knowledge Graphs, Large Language Models, and Search-Based Retrieval Agents Improves Interpretable Claim Verification", "year": 2025}
+{"pair_id": "pair_9a9e7ee60bcddc88", "query_id": "test-nav-03", "blind_position": 9, "title": "Fact-Checking Complex Claims with Program-Guided Reasoning", "year": 2023}
+{"pair_id": "pair_ae50a5758730af2b", "query_id": "test-nav-03", "blind_position": 10, "title": "Combining Fact Extraction and Verification with Neural Semantic Matching Networks", "year": 2019}
+{"pair_id": "pair_4cf9fb78a40256b2", "query_id": "test-neg-01", "blind_position": 1, "title": "Synopsizing \"Literature Review\" for Scientific Publications", "year": 2016}
+{"pair_id": "pair_dd34b7082861c513", "query_id": "test-neg-01", "blind_position": 2, "title": "Incremental refinement of relevance rankings: Balancing relevance depth and scope", "year": 2026}
+{"pair_id": "pair_7bf11c346cdc1ccc", "query_id": "test-neg-01", "blind_position": 3, "title": "A Large Language Model-based Framework to Retrieve Life Cycle Inventory and Environmental Impact Data from Scientific Literature", "year": 2025}
+{"pair_id": "pair_85a9640a1b1d314d", "query_id": "test-neg-01", "blind_position": 4, "title": "Unsupervised Text Summarization for Abstract-Based Retrieval", "year": 2025}
+{"pair_id": "pair_999850511b15564f", "query_id": "test-neg-01", "blind_position": 5, "title": "SPIQA: A Dataset for Multimodal Question Answering on Scientific Papers", "year": 2024}
+{"pair_id": "pair_839e0449d774223d", "query_id": "test-neg-01", "blind_position": 6, "title": "Unsupervised title and abstract screening for systematic review: a retrospective case-study using topic modelling methodology", "year": 2023}
+{"pair_id": "pair_d10043141db59780", "query_id": "test-neg-01", "blind_position": 7, "title": "LGAR: Zero-Shot LLM-Guided Neural Ranking for Abstract Screening in Systematic Literature Reviews", "year": 2025}
+{"pair_id": "pair_00fae11102c16e91", "query_id": "test-neg-01", "blind_position": 8, "title": "MARG: Multi-Agent Review Generation for Scientific Papers", "year": 2024}
+{"pair_id": "pair_baafe923916b98a6", "query_id": "test-neg-01", "blind_position": 9, "title": "Topology-Conditioned Weak Supervision for Scientific Retrieval", "year": 2026}
+{"pair_id": "pair_4d86d35714bd3517", "query_id": "test-neg-01", "blind_position": 10, "title": "LLMs for Literature Review: Are we there yet?", "year": 2024}
+{"pair_id": "pair_0073fb76b3aacc45", "query_id": "test-neg-01", "blind_position": 11, "title": "Beyond Search: Measuring LLM Performance for Scientific Literature Discovery", "year": 2025}
+{"pair_id": "pair_a4ef1e847eb5124f", "query_id": "test-neg-01", "blind_position": 12, "title": "Artificial intelligence to automate the systematic review of scientific literature", "year": 2023}
+{"pair_id": "pair_f99975d4a75e1e8f", "query_id": "test-neg-01", "blind_position": 13, "title": "Challenges and Advances in Information Extraction from Scientific Literature: a Review", "year": 2021}
+{"pair_id": "pair_fd537fcdbb561240", "query_id": "test-neg-01", "blind_position": 14, "title": "Occurrence, toxicity, dietary exposure, and management of Alternaria mycotoxins in food and feed: A systematic literature review", "year": 2025}
+{"pair_id": "pair_dc6bd5f4dd56e4cd", "query_id": "test-neg-01", "blind_position": 15, "title": "How scientific papers mention grey literature: a scientometric study based on Scopus data", "year": 2020}
+{"pair_id": "pair_7a3d5b77f1a1af0a", "query_id": "test-neg-01", "blind_position": 16, "title": "LitLLMs, LLMs for Literature Review: Are we there yet?", "year": 2024}
+{"pair_id": "pair_4d26913a1170b07c", "query_id": "test-neg-01", "blind_position": 17, "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models", "year": 2025}
+{"pair_id": "pair_b6fc5167410ed8fb", "query_id": "test-neg-01", "blind_position": 18, "title": "A review on the novelty measurements of academic papers", "year": 2025}
+{"pair_id": "pair_e10618ae77388d1b", "query_id": "test-neg-01", "blind_position": 19, "title": "Writing the literature review for empirical papers", "year": 2018}
+{"pair_id": "pair_5f9ee85288abbbd4", "query_id": "test-neg-01", "blind_position": 20, "title": "Ontology-Aligned Structuring and Reuse of Multimodal Materials Data and Workflows Toward Automatic Reproduction", "year": 2026}
+{"pair_id": "pair_9c840ee3f8f15032", "query_id": "test-neg-01", "blind_position": 21, "title": "Synthesizing scientific literature with retrieval-augmented language models", "year": 2026}
+{"pair_id": "pair_f838584612ca798e", "query_id": "test-neg-01", "blind_position": 22, "title": "LitLLM: A Toolkit for Scientific Literature Review", "year": 2024}
+{"pair_id": "pair_71d8e76bdc9d61b0", "query_id": "test-neg-01", "blind_position": 23, "title": "PROMPTHEUS: A Human-Centered Pipeline to Streamline SLRs with LLMs", "year": 2024}
+{"pair_id": "pair_b396e87e89bb6e37", "query_id": "test-neg-01", "blind_position": 24, "title": "An Artificial Intelligence Driven Semantic Similarity-Based Pipeline for Rapid Literature", "year": 2025}
+{"pair_id": "pair_27326ed3522c2af1", "query_id": "test-neg-01", "blind_position": 25, "title": "RATIO: A Benchmark for Retrieval Across Typed Ideation Operations in Scientific Literature", "year": 2026}
+{"pair_id": "pair_64b49807666c0190", "query_id": "test-neg-02", "blind_position": 1, "title": "Beyond Chunking: Discourse-Aware Hierarchical Retrieval for Long Document Question Answering", "year": 2025}
+{"pair_id": "pair_14aef21aa5794b6a", "query_id": "test-neg-02", "blind_position": 2, "title": "Coarse-to-Fine Question Answering for Long Documents", "year": 2016}
+{"pair_id": "pair_522b71bc592360b3", "query_id": "test-neg-02", "blind_position": 3, "title": "Hierarchical Question Answering for Long Documents", "year": 2016}
+{"pair_id": "pair_f14710df666f2f67", "query_id": "test-neg-02", "blind_position": 4, "title": "LongRAG: A Dual-Perspective Retrieval-Augmented Generation Paradigm for Long-Context Question Answering", "year": 2024}
+{"pair_id": "pair_a2cc5d22b8872431", "query_id": "test-neg-02", "blind_position": 5, "title": "More Bang for your Context: Virtual Documents for Question Answering over Long Documents", "year": 2024}
+{"pair_id": "pair_0f290d21d7e4b33e", "query_id": "test-neg-02", "blind_position": 6, "title": "LONGAGENT: Achieving Question Answering for 128k-Token-Long Documents through Multi-Agent Collaboration", "year": 2024}
+{"pair_id": "pair_ac452446e83399a8", "query_id": "test-neg-02", "blind_position": 7, "title": "PDFTriage: Question Answering over Long, Structured Documents", "year": 2023}
+{"pair_id": "pair_336d9e347428d747", "query_id": "test-neg-02", "blind_position": 8, "title": "End-to-End Multihop Retrieval for Compositional Question Answering over Long Documents", "year": 2021}
+{"pair_id": "pair_7f8d3d9c2ad21ef1", "query_id": "test-neg-02", "blind_position": 9, "title": "VistaTree: Question Answering over Long Multimodal Documents with Image-Derived Summary Trees", "year": 2026}
+{"pair_id": "pair_00c84ecf549117d3", "query_id": "test-neg-02", "blind_position": 10, "title": "ELI5: Long Form Question Answering", "year": 2019}
+{"pair_id": "pair_9d59ad61052ec260", "query_id": "test-neg-03", "blind_position": 1, "title": "Crosslingual Reasoning through Test-Time Scaling", "year": 2025}
+{"pair_id": "pair_aa5f8d54557fb443", "query_id": "test-neg-03", "blind_position": 2, "title": "s1: Simple test-time scaling", "year": 2025}
+{"pair_id": "pair_31f45176774b0f96", "query_id": "test-neg-03", "blind_position": 3, "title": "Large Language Models are Better Reasoners with Self-Verification", "year": 2022}
+{"pair_id": "pair_70ead28900f10f27", "query_id": "test-neg-03", "blind_position": 4, "title": "Chain of Thought Prompting Elicits Reasoning in Large Language Models", "year": 2022}
+{"pair_id": "pair_01a65b77153d1136", "query_id": "test-neg-03", "blind_position": 5, "title": "m1: Unleash the Potential of Test-Time Scaling for Medical Reasoning with Large Language Models", "year": 2026}
+{"pair_id": "pair_280cdcd5ca7342ff", "query_id": "test-neg-03", "blind_position": 6, "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models", "year": 2022}
+{"pair_id": "pair_cf83c34988927bc7", "query_id": "test-neg-03", "blind_position": 7, "title": "DiMo-GUI: Advancing Test-time Scaling in GUI Grounding via Modality-Aware Visual Reasoning", "year": 2025}
+{"pair_id": "pair_e9178f26be76a3e7", "query_id": "test-neg-03", "blind_position": 8, "title": "Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models", "year": 2026}
+{"pair_id": "pair_91c4d3722f7e8609", "query_id": "test-neg-03", "blind_position": 9, "title": "Guided by Gut: Efficient Test-Time Scaling with Reinforced Intrinsic Confidence", "year": 2025}
+{"pair_id": "pair_127eeb9e17c342ee", "query_id": "test-neg-03", "blind_position": 10, "title": "Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning", "year": 2024}
+{"pair_id": "pair_658006ec5e4ef7d0", "query_id": "test-neg-03", "blind_position": 11, "title": "SETS: Leveraging Self-Verification and Self-Correction for Improved Test-Time Scaling", "year": 2025}
+{"pair_id": "pair_9fde21306e0e6fca", "query_id": "test-neg-03", "blind_position": 12, "title": "Structured Prompting: Enhancing Large Vision Language Models with Longer Reasoning Paths Through Simple Test Time Scaling", "year": 2025}
+{"pair_id": "pair_ae7c3f1995104f86", "query_id": "test-neg-03", "blind_position": 13, "title": "A Survey on Test-Time Scaling in Large Language Models: What, How, Where, and How Well?", "year": 2025}
+{"pair_id": "pair_91971cd418436470", "query_id": "test-neg-03", "blind_position": 14, "title": "LLM Post-Training: A Deep Dive Into Reasoning Large Language Models", "year": 2026}
+{"pair_id": "pair_ad6e444e8f31b97d", "query_id": "test-neg-03", "blind_position": 15, "title": "Revisiting the Test-Time Scaling of o1-like Models: Do they Truly Possess Test-Time Scaling Capabilities?", "year": 2025}
+{"pair_id": "pair_a0b354155f4a2ac8", "query_id": "test-neg-03", "blind_position": 16, "title": "Towards Better Exploration in Sequential Test-Time Scaling", "year": 2026}
+{"pair_id": "pair_5499bfb27fb3c457", "query_id": "test-neg-03", "blind_position": 17, "title": "A Theoretical Study on Bridging Internal Probability and Self-Consistency for LLM Reasoning", "year": 2025}
+{"pair_id": "pair_050d9d0fefa27fa6", "query_id": "test-neg-03", "blind_position": 18, "title": "SoftCoT++: Test-Time Scaling with Soft Chain-of-Thought Reasoning", "year": 2025}
+{"pair_id": "pair_5c94a1ce6da6afa6", "query_id": "test-neg-03", "blind_position": 19, "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models", "year": 2023}
+{"pair_id": "pair_b3fec08e5d9b3644", "query_id": "test-neg-03", "blind_position": 20, "title": "Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling", "year": 2025}
+{"pair_id": "pair_4008553a378b05dc", "query_id": "test-neg-04", "blind_position": 1, "title": "Designing Personality-Adaptive Conversational Agents for Mental Health Care", "year": 2022}
+{"pair_id": "pair_deabbe580fd628cb", "query_id": "test-neg-04", "blind_position": 2, "title": "Peer supported Open Dialogue in the National Health Service: implementing and evaluating a new approach to Mental Health Care", "year": 2022}
+{"pair_id": "pair_3dba56b004a50907", "query_id": "test-neg-04", "blind_position": 3, "title": "Advancing Mental Health Support Through Orange Technology and Empathetic Artificial Intelligence", "year": 2026}
+{"pair_id": "pair_ebe2aca1bc7b4704", "query_id": "test-neg-04", "blind_position": 4, "title": "User perceptions and experiences of an AI-driven conversational agent for mental health support", "year": 2024}
+{"pair_id": "pair_2fb0313d84355cef", "query_id": "test-neg-04", "blind_position": 5, "title": "Before and After ChatGPT: Revisiting AI-Based Dialogue Systems for Emotional Support", "year": 2026}
+{"pair_id": "pair_6ee8d74d788e9f46", "query_id": "test-neg-04", "blind_position": 6, "title": "Organizational Change in Complex Systems: Organizational and Leadership Factors in the Introduction of Open Dialogue to Mental Health Care Services", "year": 2022}
+{"pair_id": "pair_6c1d4da2cf2999aa", "query_id": "test-neg-04", "blind_position": 7, "title": "A Benchmark for Understanding Dialogue Safety in Mental Health Support", "year": 2023}
+{"pair_id": "pair_4ffbff591e95b1f6", "query_id": "test-neg-04", "blind_position": 8, "title": "Toward a Mental Health Counseling System: A Bibliometric and Qualitative Analysis of Dialogue Systems for Mental Health (Preprint)", "year": 2024}
+{"pair_id": "pair_1a94562766930eb4", "query_id": "test-neg-04", "blind_position": 9, "title": "Context-Emotion Aware Therapeutic Dialogue Generation: A Multi-component Reinforcement Learning Approach to Language Models for Mental Health Support", "year": 2025}
+{"pair_id": "pair_34954d4b7186a381", "query_id": "test-neg-04", "blind_position": 10, "title": "A chatbot for mental health support: exploring the impact of Emohaa on reducing mental distress in China", "year": 2023}
+{"pair_id": "pair_fccf1ba13637c8df", "query_id": "test-neg-04", "blind_position": 11, "title": "The Typing Cure: Experiences with Large Language Model Chatbots for Mental Health Support", "year": 2025}
+{"pair_id": "pair_49f0d05ab15de5a2", "query_id": "test-simple-01", "blind_position": 1, "title": "MixHD: A Method for Detecting Hallucinations Based on the Internal State and Output Probability of Large Language Models", "year": 2025}
+{"pair_id": "pair_5513708e1d1c1110", "query_id": "test-simple-01", "blind_position": 2, "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models", "year": 2023}
+{"pair_id": "pair_2de4c70c2b37699e", "query_id": "test-simple-01", "blind_position": 3, "title": "Detecting and Preventing Hallucinations in Large Vision Language Models", "year": 2024}
+{"pair_id": "pair_46dedb9e143e21a5", "query_id": "test-simple-01", "blind_position": 4, "title": "Hallucination Detection: Robustly Discerning Reliable Answers in Large Language Models", "year": 2023}
+{"pair_id": "pair_05ad3b66e5814811", "query_id": "test-simple-01", "blind_position": 5, "title": "MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models", "year": 2025}
+{"pair_id": "pair_7e685d7c7932bcd5", "query_id": "test-simple-01", "blind_position": 6, "title": "Detecting hallucinations in large language models using semantic entropy", "year": 2024}
+{"pair_id": "pair_7f1ac6da7e40d48d", "query_id": "test-simple-01", "blind_position": 7, "title": "Enhancing Uncertainty-Based Hallucination Detection with Stronger Focus", "year": 2023}
+{"pair_id": "pair_b2750a4de70e99b9", "query_id": "test-simple-01", "blind_position": 8, "title": "Unsupervised Real-Time Hallucination Detection based on the Internal States of Large Language Models", "year": 2024}
+{"pair_id": "pair_4ca74be186589cf4", "query_id": "test-simple-01", "blind_position": 9, "title": "Unified Hallucination Detection for Multimodal Large Language Models", "year": 2024}
+{"pair_id": "pair_937fc3d45da95dcb", "query_id": "test-simple-01", "blind_position": 10, "title": "ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs", "year": 2025}
+{"pair_id": "pair_ea8a3c12bf08c037", "query_id": "test-simple-01", "blind_position": 11, "title": "Hallucination is Inevitable: An Innate Limitation of Large Language Models", "year": 2024}
+{"pair_id": "pair_5e2394b8a8312188", "query_id": "test-simple-01", "blind_position": 12, "title": "Chain-of-Verification Reduces Hallucination in Large Language Models", "year": 2024}
+{"pair_id": "pair_dcc40941e77922d9", "query_id": "test-simple-01", "blind_position": 13, "title": "Evaluating large language models for accuracy incentivizes hallucinations", "year": 2026}
+{"pair_id": "pair_cc92bd3a9525bd22", "query_id": "test-simple-01", "blind_position": 14, "title": "Detecting Hallucinations in Large Language Model Generation: A Token Probability Approach", "year": 2025}
+{"pair_id": "pair_59564e27d837bb7e", "query_id": "test-simple-01", "blind_position": 15, "title": "LLM-Check: Investigating Detection of Hallucinations in Large Language Models", "year": 2024}
+{"pair_id": "pair_c0834e3115bab37c", "query_id": "test-simple-01", "blind_position": 16, "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions", "year": 2023}
+{"pair_id": "pair_79f0ca7f48239a4d", "query_id": "test-simple-01", "blind_position": 17, "title": "Detecting Citation Hallucinations in Large Language Model Outputs (Student Abstract)", "year": 2026}
+{"pair_id": "pair_77f9be9cada8fe59", "query_id": "test-simple-01", "blind_position": 18, "title": "InterrogateLLM: Zero-Resource Hallucination Detection in LLM-Generated Answers", "year": 2024}
+{"pair_id": "pair_a5e3636f702b98ce", "query_id": "test-simple-02", "blind_position": 1, "title": "Igbo-English Machine Translation: An Evaluation Benchmark", "year": 2020}
+{"pair_id": "pair_e267c5ed3be179ee", "query_id": "test-simple-02", "blind_position": 2, "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages", "year": 2020}
+{"pair_id": "pair_f6cbf3db806042f7", "query_id": "test-simple-02", "blind_position": 3, "title": "Tulun: Transparent and Adaptable Low-resource Machine Translation", "year": 2025}
+{"pair_id": "pair_e05578c7d52f5d1b", "query_id": "test-simple-02", "blind_position": 4, "title": "FIÙR: A Benchmark Dataset for Eastern Lombard Machine Translation", "year": 2026}
+{"pair_id": "pair_91f789b0f2a3f082", "query_id": "test-simple-02", "blind_position": 5, "title": "Survey of Low-Resource Machine Translation", "year": 2022}
+{"pair_id": "pair_876d7f484665b8b0", "query_id": "test-simple-02", "blind_position": 6, "title": "The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation", "year": 2022}
+{"pair_id": "pair_a5cb3708c8f24673", "query_id": "test-simple-02", "blind_position": 7, "title": "The SADID Evaluation Datasets for Low-Resource Spoken Language Machine Translation of Arabic Dialects", "year": 2020}
+{"pair_id": "pair_9c18b26ec02a605c", "query_id": "test-simple-02", "blind_position": 8, "title": "Benchmarking Low-Resource Machine Translation Systems", "year": 2024}
+{"pair_id": "pair_04fe585a0635bbb0", "query_id": "test-simple-02", "blind_position": 9, "title": "The FLORES Evaluation Datasets for Low-Resource Machine Translation: Nepali–English and Sinhala–English", "year": 2019}
+{"pair_id": "pair_103bbde91e3d9480", "query_id": "test-simple-02", "blind_position": 10, "title": "Transformers for Low-resource Neural Machine Translation", "year": 2022}
+{"pair_id": "pair_b511a7f599fb5e21", "query_id": "test-simple-03", "blind_position": 1, "title": "Spatio-Temporal Pruning for Compressed Spiking Large Language Models", "year": 2025}
+{"pair_id": "pair_9f5b7d997a5692e0", "query_id": "test-simple-03", "blind_position": 2, "title": "Optimizing Large Language Model Deployment in Edge Computing Environments", "year": 2025}
+{"pair_id": "pair_2c7fdc9584d9f6a6", "query_id": "test-simple-03", "blind_position": 3, "title": "Efficient GPT-4V level multimodal large language model for deployment on edge devices", "year": 2025}
+{"pair_id": "pair_99551c1721afdc02", "query_id": "test-simple-03", "blind_position": 4, "title": "Fine-Tuning and Deploying Large Language Models Over Edges: Issues and Approaches", "year": 2025}
+{"pair_id": "pair_2511641cdf00351d", "query_id": "test-simple-03", "blind_position": 5, "title": "Compressing Large Language Models using Low Rank and Low Precision Decomposition", "year": 2024}
+{"pair_id": "pair_d323301729d98d93", "query_id": "test-simple-03", "blind_position": 6, "title": "Model Distillation Techniques for Deploying Large Language Models (LLMs) in Mobile AI Tools", "year": 2026}
+{"pair_id": "pair_ede2772fedc0f743", "query_id": "test-simple-03", "blind_position": 7, "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness", "year": 2025}
+{"pair_id": "pair_eb8d5abdf3487952", "query_id": "test-simple-03", "blind_position": 8, "title": "TOGGLE: Temporal Logic-Guided Large Language Model Compression for Edge", "year": 2025}
+{"pair_id": "pair_adbfedc3fbe93d93", "query_id": "test-simple-03", "blind_position": 9, "title": "Activation Sparsity Opportunities for Compressing General Large Language Models", "year": 2024}
+{"pair_id": "pair_a4f2332081c01b7b", "query_id": "test-simple-03", "blind_position": 10, "title": "Mobile Edge Intelligence for Large Language Models: A Contemporary Survey", "year": 2025}
+{"pair_id": "pair_3ac1155555b3ed6a", "query_id": "test-simple-03", "blind_position": 11, "title": "LPC: Lossless parameter compression for deploying large language model inference on edge devices", "year": 2024}
+{"pair_id": "pair_4871c9aca0c233df", "query_id": "test-simple-04", "blind_position": 1, "title": "Are Large Language Models Good Prompt Optimizers?", "year": 2024}
+{"pair_id": "pair_eb3553c9367c5fea", "query_id": "test-simple-04", "blind_position": 2, "title": "CoolPrompt: Automatic Prompt Optimization Framework for Large Language Models", "year": 2025}
+{"pair_id": "pair_02515afac9b2dc0e", "query_id": "test-simple-04", "blind_position": 3, "title": "Large Language Models as Optimizers", "year": 2024}
+{"pair_id": "pair_f52472ae38465cd0", "query_id": "test-simple-04", "blind_position": 4, "title": "Large Language Models Are Human-Level Prompt Engineers", "year": 2023}
+{"pair_id": "pair_ee7b1e596649de8c", "query_id": "test-simple-04", "blind_position": 5, "title": "Robust Prompt Optimization for Large Language Models Against Distribution Shifts", "year": 2023}
+{"pair_id": "pair_4036609fb7939833", "query_id": "test-simple-04", "blind_position": 6, "title": "On Prompt-Driven Safeguarding for Large Language Models", "year": 2024}
+{"pair_id": "pair_205f4d6323041e22", "query_id": "test-simple-04", "blind_position": 7, "title": "Promptomatix: An Automatic Prompt Optimization Framework for Large Language Models", "year": 2025}
+{"pair_id": "pair_24e901be80244fed", "query_id": "test-simple-04", "blind_position": 8, "title": "A Systematic Survey of Automatic Prompt Optimization Techniques", "year": 2025}
+{"pair_id": "pair_e44a3fdab9069bca", "query_id": "test-simple-04", "blind_position": 9, "title": "AgriMAPO: A multimodal automatic prompt optimization approach for crop disease classification using large language models", "year": 2026}
+{"pair_id": "pair_391b917e6dfeb15c", "query_id": "test-simple-04", "blind_position": 10, "title": "Automatic Prompt Generation and Optimization by Leveraging Large Language Models to Enhance Few-Shot Learning in Biomedical Tasks", "year": 2024}
+{"pair_id": "pair_084005327bc002a0", "query_id": "test-simple-04", "blind_position": 11, "title": "Automatic and Universal Prompt Injection Attacks against Large Language Models", "year": 2024}
+{"pair_id": "pair_da397047b08a1200", "query_id": "test-simple-04", "blind_position": 12, "title": "Prompt Engineering in Large Language Models", "year": 2024}
+{"pair_id": "pair_cdf9c95eea5669e4", "query_id": "test-simple-04", "blind_position": 13, "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search", "year": 2023}
+{"pair_id": "pair_4708ea55aca74c0e", "query_id": "test-simple-04", "blind_position": 14, "title": "Prompt Optimization in Large Language Models", "year": 2024}
+{"pair_id": "pair_dab928d1f7bb17c5", "query_id": "test-simple-04", "blind_position": 15, "title": "Guiding Large Language Models via Directional Stimulus Prompting", "year": 2023}

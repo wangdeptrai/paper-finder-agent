@@ -1,0 +1,19 @@
+# System: Google Scholar (frozen keyword query)
+# Query (paste exactly): hallucination detection large language models
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:06:07Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?lookup=0&q=hallucination+detection+large+language+models&hl=vi&as_sdt=0,5
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+Hallucination detection in large language models with metamorphic relations | https://dl.acm.org/doi/abs/10.1145/3715735 | 2025
+Selfcheckgpt: Zero-resource black-box hallucination detection for generative large language models | https://aclanthology.org/2023.emnlp-main.557/ | 2023
+Hallucination detection: Robustly discerning reliable answers in large language models | https://dl.acm.org/doi/abs/10.1145/3583780.3614905 | 2023
+A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions | https://dl.acm.org/doi/abs/10.1145/3703155 | 2025
+Cognitive mirage: A review of hallucinations in large language models | https://arxiv.org/abs/2309.06794 | 2023
+Self-contradictory hallucinations of large language models: Evaluation, detection and mitigation | https://proceedings.iclr.cc/paper_files/paper/2024/hash/b0d4b9d3dc41b36cad1d36ddd27858ab-Abstract-Conference.html | 2024
+Llm-check: Investigating detection of hallucinations in large language models | https://proceedings.neurips.cc/paper_files/paper/2024/hash/3c1e1fdf305195cd620c118aaa9717ad-Abstract-Conference.html | 2024
+Detecting hallucinations in large language models using semantic entropy | https://www.nature.com/articles/s41586-024-07421-0 | 2024
+Fine-grained hallucination detection and editing for language models | https://arxiv.org/abs/2401.06855 | 2024
+Unsupervised real-time hallucination detection based on the internal states of large language models | https://aclanthology.org/2024.findings-acl.854/ | 2024

@@ -1,0 +1,3571 @@
+[
+ {
+  "pair_id": "pair_fa29a5d1517a2c78",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:8c788785bed1fe02",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_60271eb7e838357f",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:8f3ea8408cc32c7d",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": null,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_1e32cc944f2f1ef3",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4416035709",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_8e7b5d473853ffcc",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4404782436",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_17067dbbab91d93a",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4410218224",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_a145176487e98df8",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4401043168",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 6,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_30f36882bd15dde5",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:72af338db34dd408",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": null,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_87074069319048f7",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:85e6502ffd3daaf5",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": null,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_d1af0a73e69f8935",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4409363066",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 9,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_81bb2f0d89e3d53e",
+  "query_id": "test-comp-01",
+  "canonical_id": "W7163007888",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_27103a871e419004",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:c74187fa9a572c64",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": null,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_f680a7f2cfb47ff4",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4416354085",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_40a8a37ea7630f76",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:938e4b67e6b20ad7",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_26452cc7d783afed",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4393161287",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_0ff30625fe5239e4",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:285872386",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 9
+  }
+ },
+ {
+  "pair_id": "pair_3e14f7aa8dfa4a86",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:292476754",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 4
+  }
+ },
+ {
+  "pair_id": "pair_dca6cfd316d779dd",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4402670290",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 5,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_6fbf172d7669f283",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4389761608",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 2,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_55f6dbfe1d5cca5c",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:293838555",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 6
+  }
+ },
+ {
+  "pair_id": "pair_83133203e40465f7",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4410705984",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": 8,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_63364874c86e9402",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4416544882",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 10,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_b475187732c7d990",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:289132514",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 8
+  }
+ },
+ {
+  "pair_id": "pair_49af44809a75d683",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4415883171",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 2,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_285df4a4b01403c9",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7106276628",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 5,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_eb7a61ae62123218",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7172499223",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 6,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_2fc7649d20fd4d27",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4317898419",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 7,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_bf4af90e42485ec8",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:290836591",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 7
+  }
+ },
+ {
+  "pair_id": "pair_12c0164c948dc9bf",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7125712972",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 8,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_9ce5aba391f715bb",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:278535223",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 5
+  }
+ },
+ {
+  "pair_id": "pair_0836aec4e4db24e3",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4411490478",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 3,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_bb2b857a256d5248",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7162469413",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 4,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_f73dc005bde95970",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:292895535",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 10
+  }
+ },
+ {
+  "pair_id": "pair_28016313d6ab8227",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4388717471",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_ab13a6b33aa3bc61",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4410373790",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_054810daa01748d9",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4392282268",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_b235553a045034c5",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4402671911",
+  "seen_in_arms": [
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 6,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_d2d34446a8a3666e",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:a5a2016bc73d8ae1",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": null,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_f059be9f8eab9cc4",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4403570373",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_824b020ef106439a",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4404869895",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_75417415c3cabd5c",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:1c06e0aeb68fb77e",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": null,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_d04a6f19a9aaa04a",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4391836235",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_344d6df90eb7088d",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4393187333",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_13c69939b6f6d649",
+  "query_id": "test-comp-03",
+  "canonical_id": "W7128589699",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": null,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_9bb63c34c2a22614",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4365511667",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_a79521b3d406166f",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:8358944fc1b19b22",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 5,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_86b515a1ef5597fd",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4400438459",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_51985ab32476abe2",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:9d95c45b3e957b16",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_14d5dac0b8dceb57",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4412945118",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_4323156454d67ed1",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4389364446",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_e25158881a5607e3",
+  "query_id": "test-comp-04",
+  "canonical_id": "W7125135101",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_7d11dedd0ea61fb6",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4390690081",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_608e31823297bf97",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4417107321",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_f0abfe4747373a0a",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:478e8aa3dba35696",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": null,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_2696ecbffb17dacc",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:fbd51e8e666eaf2e",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 10,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_4b28d5d04294b6af",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:a62410e6ce91891f",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_4caaf90825ba948d",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4402683806",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_4242512e5a9b429f",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:f426bbf8a64908c3",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_1d743bc6d7d7daa9",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4415318097",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_cc6fc8fbe5c9b00e",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4399912458",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_c05cba3204e21948",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4414989992",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_b5188fe08e48a8ad",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W7204129694",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_a86dc3273d8ba265",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W7213563816",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_b670eb159f900dc5",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4413820841",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_e868d9770fdf2439",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W7134857392",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_d2fdb30f8e069023",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4411120014",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_2ac09f7fd6aa9c27",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4416035220",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_7e965bd2280b9c67",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4393065402",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_b9f38504baa45248",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4412945638",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_bb49610a67c100c6",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4416982487",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_37d2b97e93eb2884",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4380033094",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_ced11a985ef038d3",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4391272442",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_0fd9ff3d79de8e56",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4318149317",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_5e73d1f2d561a64c",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4377029209",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_85118d365ea35ebd",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4387797872",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_651e4a0efdad8f86",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4402169037",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_7cfc9b637955e6bb",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4387561008",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_80597f064456361f",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4385437823",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_9b7ab1626813cc1c",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4383046637",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_8f6ad611132486c3",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4404782604",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_d7d8c9e98e87b0cb",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4407806804",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_26371cc747692167",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4415796423",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_b0de907f575811c5",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4417135137",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_1653d437f278cfa0",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4399453666",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_872c4c09731104d2",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4411630291",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_153bf791345fe3fa",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4393063868",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_7c8bcc29f23c224e",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4406840500",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_fa88bbdd8b952142",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4391591395",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_467ac97979b2adb2",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4404783032",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_e2e0e197e194c45c",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4412888759",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_b017da15771c4c4c",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4401043273",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_2fb751ec75dd1a3a",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4389523991",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_ac184cb45c8d6b94",
+  "query_id": "test-meta-02",
+  "canonical_id": "W7133230326",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_1df822f7c4e6c011",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4412944734",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_9f401e77790a767c",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4393146968",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_ef748c2e4c19f5fa",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4415797619",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_2cf3ef4410fc79fe",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4392637287",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_6625ac13bf970efd",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4385571271",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_4df640aa2d3414ce",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4404781621",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_8f8fbbc2853b6b31",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4415797312",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_13cd3c2f6d146e07",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4385327568",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_ba87a9c8386aa1a7",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4362598605",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_00f6a4d147446770",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4362515116",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_4994252ae3530916",
+  "query_id": "test-meta-03",
+  "canonical_id": "W7125135101",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_7c69ab9cfb3ffbf4",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4411113084",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_0ad2df2c66793f0b",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4399528455",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_7795c3a8b3289c33",
+  "query_id": "test-meta-03",
+  "canonical_id": "W7131788864",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_6bb70f9fdc3350c9",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4393065402",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_41a62cc0613c9556",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4387156634",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_28c4e7ffb4ab0906",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4392223203",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_024f408ea67f8d14",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4390572883",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_ed3cac8cb283ba04",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4400644218",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_e433b9270af634b9",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7167039892",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_40fe2ab3361b18b3",
+  "query_id": "test-nav-01",
+  "canonical_id": "W4417088765",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_ad7d3558c2b5878c",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7237271079",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_6e41207df5ea5dcd",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7124452165",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_2fab0269adc3889d",
+  "query_id": "test-nav-01",
+  "canonical_id": "W4414757182",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_c5f318e3b74891e4",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7119519340",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_dc8ebffb29dab485",
+  "query_id": "test-nav-01",
+  "canonical_id": "W4412945469",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_6247ae7f356b967d",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7237252763",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_eabf5b649b59c411",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4407785632",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_d34a0ce9e8f9bfe4",
+  "query_id": "test-nav-02",
+  "canonical_id": "W1970461679",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_e96ec1b501567df2",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7166861133",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_d284f5b62d1791ee",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7128374677",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_d3801f16b52239be",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7167095785",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_5db46a658c126073",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4415238847",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_f832798c3a5a4039",
+  "query_id": "test-nav-02",
+  "canonical_id": "W3036613886",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_a2b12bfd80c3658f",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7134852721",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_1abf08f63d757d0f",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4416363403",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_7ca13946d836f59a",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7167926119",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_8db9d18355862274",
+  "query_id": "test-nav-03",
+  "canonical_id": "W3196268181",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_e7e6e5e2d5bc97a6",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4411113018",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_b1bcbe7fb015ac7b",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7212514115",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_e930f796850a5fa3",
+  "query_id": "test-nav-03",
+  "canonical_id": "W3103320961",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_08064c26631e3db0",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4391610230",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_570f4ac87f3ed7ea",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4410086438",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_267593be5a821d55",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4416033698",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_9a9e7ee60bcddc88",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4385570355",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_ae50a5758730af2b",
+  "query_id": "test-nav-03",
+  "canonical_id": "W2964068236",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_4cf9fb78a40256b2",
+  "query_id": "test-neg-01",
+  "canonical_id": "W2551078513",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 8,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_dd34b7082861c513",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:289966782",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 7
+  }
+ },
+ {
+  "pair_id": "pair_7bf11c346cdc1ccc",
+  "query_id": "test-neg-01",
+  "canonical_id": "W4415249626",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_85a9640a1b1d314d",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:283970198",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 5
+  }
+ },
+ {
+  "pair_id": "pair_999850511b15564f",
+  "query_id": "test-neg-01",
+  "canonical_id": "W4415795341",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 6,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_839e0449d774223d",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:255439844",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 2
+  }
+ },
+ {
+  "pair_id": "pair_d10043141db59780",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:4ca0743eed929984",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_00fae11102c16e91",
+  "query_id": "test-neg-01",
+  "canonical_id": "W4390784029",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 2,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_baafe923916b98a6",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:290106006",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 10
+  }
+ },
+ {
+  "pair_id": "pair_4d86d35714bd3517",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:6195b4a9978dc85f",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_0073fb76b3aacc45",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:af65c511baf57470",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_a4ef1e847eb5124f",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:02a2b12f3e9c1ea6",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_f99975d4a75e1e8f",
+  "query_id": "test-neg-01",
+  "canonical_id": "W3202771869",
+  "seen_in_arms": [
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 10,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_fd537fcdbb561240",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:dabb9adae0b99530",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_dc6bd5f4dd56e4cd",
+  "query_id": "test-neg-01",
+  "canonical_id": "W3011425854",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 10,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_7a3d5b77f1a1af0a",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:39eba86b05fa3271",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_4d26913a1170b07c",
+  "query_id": "test-neg-01",
+  "canonical_id": "W4411120082",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": null,
+   "agent_refine": 5,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_b6fc5167410ed8fb",
+  "query_id": "test-neg-01",
+  "canonical_id": "W4406854761",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 7,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_e10618ae77388d1b",
+  "query_id": "test-neg-01",
+  "canonical_id": "W2794315859",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 9,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_5f9ee85288abbbd4",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:284909820",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 8
+  }
+ },
+ {
+  "pair_id": "pair_9c840ee3f8f15032",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:285300242",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 1
+  }
+ },
+ {
+  "pair_id": "pair_f838584612ca798e",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:29bc14045294dbe5",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_71d8e76bdc9d61b0",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:273502797",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 9
+  }
+ },
+ {
+  "pair_id": "pair_b396e87e89bb6e37",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:281411574",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 3
+  }
+ },
+ {
+  "pair_id": "pair_27326ed3522c2af1",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:291387506",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 4
+  }
+ },
+ {
+  "pair_id": "pair_64b49807666c0190",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:376c6e438f268bf1",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_14aef21aa5794b6a",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:c4477aef8b286783",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_522b71bc592360b3",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:5afc424464325fa6",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_f14710df666f2f67",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:157a65e4d68492bd",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_a2cc5d22b8872431",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:007b566402b69e25",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_0f290d21d7e4b33e",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:2cb088cf60bfc7e7",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": null,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_ac452446e83399a8",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:be0aa0eaa87ce6ca",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_336d9e347428d747",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:964b6624d02410aa",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_7f8d3d9c2ad21ef1",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:f874d4aec393fe64",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_00c84ecf549117d3",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:5a0f8454165c41d6",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_9d59ad61052ec260",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4416091731",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 3,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_aa5f8d54557fb443",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:435879bffa107598",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_31f45176774b0f96",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:258840837",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 4
+  }
+ },
+ {
+  "pair_id": "pair_70ead28900f10f27",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:246411621",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 3
+  }
+ },
+ {
+  "pair_id": "pair_01a65b77153d1136",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417228645",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_280cdcd5ca7342ff",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:247595263",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 2
+  }
+ },
+ {
+  "pair_id": "pair_cf83c34988927bc7",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:245345bf031b33c1",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 8,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_e9178f26be76a3e7",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417423158",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 2,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_91c4d3722f7e8609",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:278911448",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 8
+  }
+ },
+ {
+  "pair_id": "pair_127eeb9e17c342ee",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:274656414",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 5
+  }
+ },
+ {
+  "pair_id": "pair_658006ec5e4ef7d0",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:7479e92700615d2c",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_9fde21306e0e6fca",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:715bab9f1b124031",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 7,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_ae7c3f1995104f86",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4415025609",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_91971cd418436470",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417305769",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 6,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_ad6e444e8f31b97d",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:276421903",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 6
+  }
+ },
+ {
+  "pair_id": "pair_a0b354155f4a2ac8",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:292486283",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 9
+  }
+ },
+ {
+  "pair_id": "pair_5499bfb27fb3c457",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:282203612",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 7
+  }
+ },
+ {
+  "pair_id": "pair_050d9d0fefa27fa6",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:278714770",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 10
+  }
+ },
+ {
+  "pair_id": "pair_5c94a1ce6da6afa6",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:258762525",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 1
+  }
+ },
+ {
+  "pair_id": "pair_b3fec08e5d9b3644",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:3ea969fc84a19b4a",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10,
+   "asta": null
+  }
+ },
+ {
+  "pair_id": "pair_4008553a378b05dc",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4214810114",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": null,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_deabbe580fd628cb",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4225686885",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_3dba56b004a50907",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:50ef4c27d422c036",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 8,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_ebe2aca1bc7b4704",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4400566869",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_2fb0313d84355cef",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:f2599e58e8c21946",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_6ee8d74d788e9f46",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4280520394",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_6c1d4da2cf2999aa",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4387426902",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_4ffbff591e95b1f6",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4404717504",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_1a94562766930eb4",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:d98770fad00fae07",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 2,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_34954d4b7186a381",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4377565325",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_fccf1ba13637c8df",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4415250180",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_49f0d05ab15de5a2",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4408352939",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_5513708e1d1c1110",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4389520749",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_2de4c70c2b37699e",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4393160204",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 6,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_46dedb9e143e21a5",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:264350686",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 4,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_05ad3b66e5814811",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4416037066",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 3,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_7e685d7c7932bcd5",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:29985a3e576aab85",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_7f1ac6da7e40d48d",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:265351856",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 6,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_b2750a4de70e99b9",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4402670272",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 2,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_4ca74be186589cf4",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:267412532",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 10,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_937fc3d45da95dcb",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:280017020",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 8,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_ea8a3c12bf08c037",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4391158659",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_5e2394b8a8312188",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4402670429",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 7,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_dcc40941e77922d9",
+  "query_id": "test-simple-01",
+  "canonical_id": "W7155201584",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_cc92bd3a9525bd22",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4410035496",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 8,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_59564e27d837bb7e",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:276185315",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 5,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_c0834e3115bab37c",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:265067168",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 1,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_79f0ca7f48239a4d",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:4d50b4e9ab703db0",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": null,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_77f9be9cada8fe59",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:268248107",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_generic_fulltext": null,
+   "agent_refine": null,
+   "asta": 9,
+   "scholar_A_natural": null
+  }
+ },
+ {
+  "pair_id": "pair_a5e3636f702b98ce",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3014796930",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_e267c5ed3be179ee",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3092614733",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_f6cbf3db806042f7",
+  "query_id": "test-simple-02",
+  "canonical_id": "W4412887109",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_e05578c7d52f5d1b",
+  "query_id": "test-simple-02",
+  "canonical_id": "W7224525670",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_91f789b0f2a3f082",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3198189804",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_876d7f484665b8b0",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3169369929",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_a5cb3708c8f24673",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3114901634",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_9c18b26ec02a605c",
+  "query_id": "test-simple-02",
+  "canonical_id": "W4402670476",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_04fe585a0635bbb0",
+  "query_id": "test-simple-02",
+  "canonical_id": "W2913659301",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_103bbde91e3d9480",
+  "query_id": "test-simple-02",
+  "canonical_id": "W4213197337",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_b511a7f599fb5e21",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4414430426",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_9f5b7d997a5692e0",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4409115598",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_2c7fdc9584d9f6a6",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4411892026",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_99551c1721afdc02",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4417248842",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_2511641cdf00351d",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4415796567",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_d323301729d98d93",
+  "query_id": "test-simple-03",
+  "canonical_id": "W7221353332",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_ede2772fedc0f743",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4414320956",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_eb8d5abdf3487952",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:5209d4398dcd83e8",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_adbfedc3fbe93d93",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4406861234",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_a4f2332081c01b7b",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4406207083",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_3ac1155555b3ed6a",
+  "query_id": "test-simple-03",
+  "canonical_id": "W7220758631",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_4871c9aca0c233df",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4391590724",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_eb3553c9367c5fea",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:df309b94700e95d0",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 4
+  }
+ },
+ {
+  "pair_id": "pair_02515afac9b2dc0e",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4386554921",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_f52472ae38465cd0",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4308244910",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_refine": 6
+  }
+ },
+ {
+  "pair_id": "pair_ee7b1e596649de8c",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:f5dc7bf18ba6bc45",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 3
+  }
+ },
+ {
+  "pair_id": "pair_4036609fb7939833",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4391463145",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_refine": 9
+  }
+ },
+ {
+  "pair_id": "pair_205f4d6323041e22",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4417262486",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 1
+  }
+ },
+ {
+  "pair_id": "pair_24e901be80244fed",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:0a3862b64d90f35d",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 7
+  }
+ },
+ {
+  "pair_id": "pair_e44a3fdab9069bca",
+  "query_id": "test-simple-04",
+  "canonical_id": "W7152016394",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 2
+  }
+ },
+ {
+  "pair_id": "pair_391b917e6dfeb15c",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:883a0c7f3bb52d0a",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 8
+  }
+ },
+ {
+  "pair_id": "pair_084005327bc002a0",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4392678053",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_da397047b08a1200",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4390638022",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_refine": 10
+  }
+ },
+ {
+  "pair_id": "pair_cdf9c95eea5669e4",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:867521c6a08fc0f0",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": null,
+   "agent_refine": 5
+  }
+ },
+ {
+  "pair_id": "pair_4708ea55aca74c0e",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4393034763",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_refine": null
+  }
+ },
+ {
+  "pair_id": "pair_dab928d1f7bb17c5",
+  "query_id": "test-simple-04",
+  "canonical_id": "W7133204675",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_refine": null
+  }
+ }
+]

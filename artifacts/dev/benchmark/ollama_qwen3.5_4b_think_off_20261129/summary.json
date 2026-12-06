@@ -1,0 +1,50 @@
+{
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "pairs": 48,
+  "json_validity": 1.0,
+  "state_accuracy": 0.312,
+  "unknown_rate": 0.688,
+  "asserted_state_count": 13,
+  "asserted_locator_validity": 1.0,
+  "state_confusion": {
+    "contradicted->contradicted": 1,
+    "contradicted->supported": 1,
+    "contradicted->unknown": 11,
+    "no_violation_found->no_violation_found": 1,
+    "no_violation_found->unknown": 2,
+    "no_violation_found->violated": 2,
+    "supported->supported": 5,
+    "supported->unknown": 10,
+    "unknown->contradicted": 1,
+    "unknown->supported": 4,
+    "unknown->unknown": 8,
+    "unreadable->unknown": 1,
+    "violated->unknown": 1
+  },
+  "violation_precision": 0.0,
+  "violation_recall": 0.0,
+  "violation_caveat": "exploratory: the dev set contains a single violated pair",
+  "topical_exact_agreement": 0.333,
+  "topical_mean_abs_error": 0.958,
+  "latency_ms_mean": 5285.5,
+  "latency_ms_p50": 4887.2,
+  "eval_tokens_total": 13191,
+  "gate_thresholds": {
+    "json_validity_min": 0.95,
+    "state_accuracy_min": 0.7,
+    "asserted_locator_validity_min": 0.95,
+    "unknown_rate_max": 0.6
+  },
+  "gate_decision": "NO-GO",
+  "gate_reasons": [
+    "state accuracy below threshold",
+    "unknown rate above threshold",
+    "semantic verification unusable"
+  ],
+  "single_annotator_caveat": "human labels are one annotator plus owner review; treat accuracy as agreement with that labeling, not ground-truth precision",
+  "api": "ollama",
+  "think": "off",
+  "num_ctx": 4096,
+  "num_predict": 768
+}

@@ -1,0 +1,19 @@
+# System: Asta Find Papers
+# Query (paste exactly): Test-time scaling methods for language model reasoning that do not use external tools
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:03:59Z
+collected_by: agent_browser
+source_url: https://asta.allen.ai/chat/43ef377c-5754-412f-893d-667fcc559683
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Parameters for Reasoning | https://api.semanticscholar.org/CorpusId:278498044 | 2025
+s1: Simple test-time scaling | https://api.semanticscholar.org/CorpusId:276079693 | 2025
+Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters | https://api.semanticscholar.org/CorpusId:271719990 | 2024
+Tree of Thoughts: Deliberate Problem Solving with Large Language Models | https://api.semanticscholar.org/CorpusId:258762525 | 2023
+Self-Consistency Improves Chain of Thought Reasoning in Language Models | https://api.semanticscholar.org/CorpusId:247595263 | 2022
+An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models | https://api.semanticscholar.org/CorpusId:282139693 | 2024
+Forest-of-Thought: Scaling Test-Time Compute for Enhancing LLM Reasoning | https://api.semanticscholar.org/CorpusId:274656414 | 2024
+Revisiting the Test-Time Scaling of o1-like Models: Do they Truly Possess Test-Time Scaling Capabilities? | https://api.semanticscholar.org/CorpusId:276421903 | 2025
+SETS: Leveraging Self-Verification and Self-Correction for Improved Test-Time Scaling | https://api.semanticscholar.org/CorpusId:276079888 | 2025
+A Theoretical Study on Bridging Internal Probability and Self-Consistency for LLM Reasoning | https://api.semanticscholar.org/CorpusId:282203612 | 2025

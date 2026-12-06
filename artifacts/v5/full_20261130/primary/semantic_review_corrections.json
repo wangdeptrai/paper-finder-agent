@@ -1,0 +1,56 @@
+[
+  {
+    "pair_id": "pair_e90a7b064024a44d",
+    "query_id": "test-comp-04",
+    "title": "A method for synthesizing ontology-based textual design datasets: evaluating the potential of large language model in domain-specific dataset generation",
+    "constraint_id": "exclude_human_writers",
+    "previous_state": "EXPLICITLY_EXCLUDED",
+    "new_state": "UNKNOWN",
+    "reason": "No human intervention in evaluation does not explicitly rule out human-written solutions in dataset construction; this is not code generation."
+  },
+  {
+    "pair_id": "pair_a48995607651bdc7",
+    "query_id": "test-comp-04",
+    "title": "Using synthetic health care data to leverage large language models for named entity recognition: development and validation study",
+    "constraint_id": "exclude_human_writers",
+    "previous_state": "VIOLATED",
+    "new_state": "UNKNOWN",
+    "reason": "LLM annotation is not human annotator-written code solutions; the paper is outside code generation."
+  },
+  {
+    "pair_id": "pair_781a884ad9f6086f",
+    "query_id": "test-comp-04",
+    "title": "SelfCodeAlign: Self-Alignment for Code Generation",
+    "constraint_id": "exclude_human_writers",
+    "previous_state": "EXPLICITLY_EXCLUDED",
+    "new_state": "UNKNOWN",
+    "reason": "Without extensive human annotations does not establish that no human annotator wrote any solutions."
+  },
+  {
+    "pair_id": "pair_41e8a3aa42374345",
+    "query_id": "test-comp-04",
+    "title": "Enhancing and not replacing clinical expertise: improving named-entity recognition in colonoscopy reports through mixed real–synthetic training sources",
+    "constraint_id": "exclude_human_writers",
+    "previous_state": "VIOLATED",
+    "new_state": "UNKNOWN",
+    "reason": "Manually annotated clinical reports are not human-written solutions for code generation; the paper is outside code generation."
+  },
+  {
+    "pair_id": "pair_c6c7dc495b207688",
+    "query_id": "test-neg-01",
+    "title": "A Large Language Model-based Framework to Retrieve Life Cycle Inventory and Environmental Impact Data from Scientific Literature.",
+    "constraint_id": "exclude_labels",
+    "previous_state": "VIOLATED",
+    "new_state": "UNKNOWN",
+    "reason": "Fine-tuning alone does not establish that relevance judgments or labeled training data were required."
+  },
+  {
+    "pair_id": "pair_dd27bfb255feab21",
+    "query_id": "test-neg-03",
+    "title": "Limits and Gains of Test-Time Scaling in Vision-Language Reasoning",
+    "constraint_id": "exclude_tools",
+    "previous_state": "VIOLATED",
+    "new_state": "UNKNOWN",
+    "reason": "External verification is mentioned, but the abstract does not establish external tool use."
+  }
+]

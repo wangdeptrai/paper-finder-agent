@@ -1,0 +1,37 @@
+{
+  "pairs": 48,
+  "groups": {
+    "exclusion": {
+      "pairs": 6,
+      "raw_correct": 2,
+      "validated_correct": 1,
+      "raw_asserted": 4,
+      "asserted_with_valid_evidence": 2
+    },
+    "metadata": {
+      "pairs": 16,
+      "raw_correct": 2,
+      "validated_correct": 1,
+      "raw_asserted": 2,
+      "asserted_with_valid_evidence": 1
+    },
+    "positive": {
+      "pairs": 26,
+      "raw_correct": 16,
+      "validated_correct": 13,
+      "raw_asserted": 14,
+      "asserted_with_valid_evidence": 11
+    }
+  },
+  "semantic_only": {
+    "pairs": 32,
+    "raw_correct": 18,
+    "validated_correct": 14,
+    "raw_asserted": 18,
+    "asserted_with_valid_evidence": 13
+  },
+  "semantic_raw_accuracy": 0.562,
+  "semantic_validated_accuracy": 0.438,
+  "semantic_raw_locator_validity": 0.722,
+  "accuracy_ceiling_without_metadata_in_prompt": 0.667
+}

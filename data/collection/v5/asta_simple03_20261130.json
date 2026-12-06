@@ -1,0 +1,23 @@
+{
+  "query_id": "test-simple-03",
+  "arm": "asta",
+  "exact_query_text": "Techniques for compressing large language models for edge deployment",
+  "timestamp_utc": "2026-11-30T04:45:28Z",
+  "timestamp_note": "logged after collection; exact start time not recorded",
+  "errors": "",
+  "collected_by": "agent_browser",
+  "source_url": "https://asta.allen.ai/chat/544a83b7-c7c1-4a61-9e4d-0be64c40bdf0",
+  "top10": [
+    {"rank": 1, "title": "A Review on Edge Large Language Models: Design, Execution, and Applications", "url_or_id": "https://api.semanticscholar.org/CorpusId:273375608", "year": 2024},
+    {"rank": 2, "title": "AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration", "url_or_id": "https://api.semanticscholar.org/CorpusId:258999941", "year": 2023},
+    {"rank": 3, "title": "On-Device Language Models: A Comprehensive Review", "url_or_id": "https://api.semanticscholar.org/CorpusId:272368391", "year": 2024},
+    {"rank": 4, "title": "Pushing Large Language Models to the 6G Edge: Vision, Challenges, and Opportunities", "url_or_id": "https://api.semanticscholar.org/CorpusId:263310790", "year": 2023},
+    {"rank": 5, "title": "Empirical Guidelines for Deploying LLMs onto Resource-constrained Edge Devices", "url_or_id": "https://api.semanticscholar.org/CorpusId:270285579", "year": 2024},
+    {"rank": 6, "title": "CE-CoLLM: Efficient and Adaptive Large Language Models Through Cloud-Edge Collaboration", "url_or_id": "https://api.semanticscholar.org/CorpusId:273821171", "year": 2024},
+    {"rank": 7, "title": "Compressing Large Language Models using Low Rank and Low Precision Decomposition", "url_or_id": "https://api.semanticscholar.org/CorpusId:270094827", "year": 2024},
+    {"rank": 8, "title": "Intelligent data analysis in edge computing with large language models: applications, challenges, and future directions", "url_or_id": "https://api.semanticscholar.org/CorpusId:278656460", "year": 2025},
+    {"rank": 9, "title": "A review of state-of-the-art techniques for large language model compression", "url_or_id": "https://api.semanticscholar.org/CorpusId:280479145", "year": 2025},
+    {"rank": 10, "title": "Federated and edge learning for large language models", "url_or_id": "https://api.semanticscholar.org/CorpusId:274815509", "year": 2024}
+  ],
+  "fewer_than_10_results": false
+}

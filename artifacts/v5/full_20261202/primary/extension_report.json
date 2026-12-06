@@ -1,0 +1,18 @@
+{
+  "pool_pairs": 519,
+  "labels_carried_from_old_pool": 440,
+  "labels_new_local_model": 79,
+  "unparseable_first_attempt": 0,
+  "degraded_after_retry": 0,
+  "audit_corrections_on_new": {
+    "unsupported_assertion_downgraded": 34,
+    "invalid_state_downgraded": 10,
+    "year_state_corrected": 4
+  },
+  "review_status": {
+    "needs_owner_review": 400,
+    "expert_reviewed_assistant": 41,
+    "owner_reviewed_prior_label": 78
+  },
+  "scope": "AI draft; the new rows are local-model labels awaiting owner review"
+}

@@ -1,0 +1,612 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 11726,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-emerging-02",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 11726,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Potential harms of large language models can be mitigated by watermarking model output, i.e., embedding signals into generated text that are invisible to humans but algorithmically detectable from a short span of tokens. We propose a watermarking framework for proprietary language models. The watermark can be embedded with negligible impact on text quality, and can be detected using an efficient open-source algorithm without access to the language model API or parameters. The watermark works by selecting a randomized set of \"green\" tokens before a word is generated, and then softly promoting use of green tokens during sampling. We propose a statistical test for detecting the watermark with interpretable p-values, and derive an information-theoretic framework for analyzing the sensitivity of the watermark. We test the watermark using a multi-billion parameter model from the Open Pretrained Transformer (OPT) family, and discuss robustness and security.",
+          "authors": [
+            "John Kirchenbauer",
+            "Jonas Geiping",
+            "Yuxin Wen",
+            "Jonathan I. Katz",
+            "Ian Miers",
+            "Tom Goldstein"
+          ],
+          "canonical_id": "oa:W4318149317",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We test the watermark using a multi-billion parameter model from the Open Pretrained Transformer (OPT) family, and discuss robustness and security.",
+                "original_quote": "We test the watermark using a multi-billion parameter model from the Open Pretrained Transformer (OPT) family, and discuss robustness and security.",
+                "page": null,
+                "quote": "We test the watermark using a multi-billion parameter model from the Open Pretrained Transformer (OPT) family, and discuss robustness and security.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4318149317",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a watermarking framework for language models, embedding signals into generated text, testing it with a large OPT model, and discussing robustness, directly matching the query.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1690,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2301.10226",
+          "fulltext": {
+            "oa_url": "https://proceedings.mlr.press/v202/kirchenbauer23a/kirchenbauer23a.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06310928961748634,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4318149317"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "A Watermark for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4318149317",
+          "venue": "International Conference on Machine Learning",
+          "year": 2023
+        },
+        {
+          "abstract": "The advancement of Large Language Models (LLMs) has led to increasing concerns about the misuse of AI-generated text, and watermarking for LLM-generated text has emerged as a potential solution. However, it is challenging to generate high-quality watermarked text while maintaining strong security, robustness, and the ability to detect watermarks without prior knowledge of the prompt or model. This paper proposes an adaptive watermarking strategy to address this problem. To improve the text quality and maintain robustness, we adaptively add watermarking to token distributions with high entropy measured using an auxiliary model and keep the low entropy token distributions untouched. For the sake of security and to further minimize the watermark's impact on text quality, instead of using a fixed green/red list generated from a random secret key, which can be vulnerable to decryption and forgery, we adaptively scale up the output logits in proportion based on the semantic embedding of previously generated text using a well designed semantic mapping model. Our experiments involving various LLMs demonstrate that our approach achieves comparable robustness performance to existing watermark methods. Additionally, the text generated by our method has perplexity comparable to that of \\emph{un-watermarked} LLMs while maintaining security even under various attacks.",
+          "authors": [
+            "Yepeng Liu",
+            "Yuheng Bu"
+          ],
+          "canonical_id": "oa:W4391272442",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Our experiments involving various LLMs demonstrate that our approach achieves comparable robustness performance to existing watermark methods.",
+                "original_quote": "Our experiments involving various LLMs demonstrate that our approach achieves comparable robustness performance to existing watermark methods.",
+                "page": null,
+                "quote": "Our experiments involving various LLMs demonstrate that our approach achieves comparable robustness performance to existing watermark methods.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391272442",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes watermarking for LLM-generated text and reports experiments evaluating robustness performance against existing watermark methods.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 147,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2401.13927",
+          "fulltext": {
+            "oa_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/liu24e/liu24e.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06099068195999553,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391272442"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Adaptive Text Watermark for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4391272442",
+          "venue": "International Conference on Machine Learning",
+          "year": 2024
+        },
+        {
+          "abstract": "As LLMs become commonplace, machine-generated text has the potential to flood the internet with spam, social media bots, and valueless content. Watermarking is a simple and effective strategy for mitigating such harms by enabling the detection and documentation of LLM-generated text. Yet a crucial question remains: How reliable is watermarking in realistic settings in the wild? There, watermarked text may be modified to suit a user's needs, or entirely rewritten to avoid detection. We study the robustness of watermarked text after it is re-written by humans, paraphrased by a non-watermarked LLM, or mixed into a longer hand-written document. We find that watermarks remain detectable even after human and machine paraphrasing. While these attacks dilute the strength of the watermark, paraphrases are statistically likely to leak n-grams or even longer fragments of the original text, resulting in high-confidence detections when enough tokens are observed. For example, after strong human paraphrasing the watermark is detectable after observing 800 tokens on average, when setting a 1e-5 false positive rate. We also consider a range of new detection schemes that are sensitive to short spans of watermarked text embedded inside a large document, and we compare the robustness of watermarking to other kinds of detectors.",
+          "authors": [
+            "John Kirchenbauer",
+            "Jonas Geiping",
+            "Yuxin Wen",
+            "Manli Shu",
+            "Saifullah, Khalid",
+            "Kezhi Kong",
+            "Fernando, Kasun",
+            "Saha, Aniruddha",
+            "Micah Goldblum",
+            "Tom Goldstein"
+          ],
+          "canonical_id": "oa:W4380033094",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We study the robustness of watermarked text after it is re-written by humans, paraphrased by a non-watermarked LLM, or mixed into a longer hand-written document.",
+                "original_quote": "We study the robustness of watermarked text after it is re-written by humans, paraphrased by a non-watermarked LLM, or mixed into a longer hand-written document.",
+                "page": null,
+                "quote": "We study the robustness of watermarked text after it is re-written by humans, paraphrased by a non-watermarked LLM, or mixed into a longer hand-written document.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4380033094",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly studies watermarking for LLM-generated text and evaluates its robustness against human and machine paraphrasing.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 383,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2306.04634",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/d78e9e4316e1714fbb0f20be66f8044c-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0594325596749228,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4380033094"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "On the Reliability of Watermarks for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4380033094",
+          "venue": "International Conference on Learning Representations",
+          "year": 2024
+        },
+        {
+          "abstract": "Watermark algorithms for large language models (LLMs) have achieved extremely high accuracy in detecting text generated by LLMs. Such algorithms typically involve adding extra watermark logits to the LLM's logits at each generation step. However, prior algorithms face a trade-off between attack robustness and security robustness. This is because the watermark logits for a token are determined by a certain number of preceding tokens; a small number leads to low security robustness, while a large number results in insufficient attack robustness. In this work, we propose a semantic invariant watermarking method for LLMs that provides both attack robustness and security robustness. The watermark logits in our work are determined by the semantics of all preceding tokens. Specifically, we utilize another embedding LLM to generate semantic embeddings for all preceding tokens, and then these semantic embeddings are transformed into the watermark logits through our trained watermark model. Subsequent analyses and experiments demonstrated the attack robustness of our method in semantically invariant settings: synonym substitution and text paraphrasing settings. Finally, we also show that our watermark possesses adequate security robustness. Our code and data are available at \\href{https://github.com/THU-BPM/Robust_Watermark}{https://github.com/THU-BPM/Robust\\_Watermark}. Additionally, our algorithm could also be accessed through MarkLLM \\citep{pan2024markllm} \\footnote{https://github.com/THU-BPM/MarkLLM}.",
+          "authors": [
+            "Aiwei Liu",
+            "Leyi Pan",
+            "Xuming Hu",
+            "Shiao Meng",
+            "Lijie Wen"
+          ],
+          "canonical_id": "oa:W4387561008",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this work, we propose a semantic invariant watermarking method for LLMs that provides both attack robustness and security robustness.",
+                "original_quote": "In this work, we propose a semantic invariant watermarking method for LLMs that provides both attack robustness and security robustness.",
+                "page": null,
+                "quote": "In this work, we propose a semantic invariant watermarking method for LLMs that provides both attack robustness and security robustness.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4387561008",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a watermarking method for large language models and evaluates its robustness against attacks and security threats.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 239,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2310.06356",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/1a2131ebe25bd55e4fc734126ea583ed-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.057739605945368616,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4387561008"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "A Semantic Invariant Robust Watermark for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4387561008",
+          "venue": "International Conference on Learning Representations",
+          "year": 2024
+        },
+        {
+          "abstract": "We study the problem of watermarking large language models (LLMs) generated text -- one of the most promising approaches for addressing the safety challenges of LLM usage. In this paper, we propose a rigorous theoretical framework to quantify the effectiveness and robustness of LLM watermarks. We propose a robust and high-quality watermark method, Unigram-Watermark, by extending an existing approach with a simplified fixed grouping strategy. We prove that our watermark method enjoys guaranteed generation quality, correctness in watermark detection, and is robust against text editing and paraphrasing. Experiments on three varying LLMs and two datasets verify that our Unigram-Watermark achieves superior detection accuracy and comparable generation quality in perplexity, thus promoting the responsible use of LLMs. Code is available at https://github.com/XuandongZhao/Unigram-Watermark.",
+          "authors": [
+            "Zhao, Xuandong",
+            "Prabhanjan Ananth",
+            "Lei Li",
+            "Yuxiang Wang"
+          ],
+          "canonical_id": "oa:W4383046637",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We study the problem of watermarking large language models (LLMs) generated text -- one of the most promising approaches for addressing the safety challenges of LLM usage. In this paper, we propose a rigorous theoretical framework to quantify the effectiveness and robustness of LLM watermarks.",
+                "original_quote": "We study the problem of watermarking large language models (LLMs) generated text -- one of the most promising approaches for addressing the safety challenges of LLM usage. In this paper, we propose a rigorous theoretical framework to quantify the effectiveness and robustness of LLM watermarks.",
+                "page": null,
+                "quote": "We study the problem of watermarking large language models (LLMs) generated text -- one of the most promising approaches for addressing the safety challenges of LLM usage. In this paper, we propose a rigorous theoretical framework to quantify the effectiveness and robustness of LLM watermarks.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4383046637",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly states that the paper studies watermarking LLM-generated text and proposes a theoretical framework to quantify the effectiveness and robustness of LLM watermarks.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 428,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2306.17439",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/beae9ed5316bcc48e616754c06c11875-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.057525651529641265,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4383046637"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "Provable Robust Watermarking for AI-Generated Text",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4383046637",
+          "venue": "International Conference on Learning Representations",
+          "year": 2024
+        },
+        {
+          "abstract": "The most effective techniques to detect LLM-generated text rely on inserting a detectable signature—or watermark—during the model’s decoding process. Most existing watermarking methods require access to the underlying LLM’s logits, which LLM API providers are loath to share due to fears of model distillation. As such, these watermarks must be implemented independently by each LLM provider. In this paper, we develop PostMark, a modular post-hoc watermarking procedure in which an input-dependent set of words (determined via a semantic embedding) is inserted into the text after the decoding process has completed. Critically, PostMark does not require logit access, which means it can be implemented by a third party. We also show that PostMark is more robust to paraphrasing attacks than existing watermarking methods: our experiments cover eight baseline algorithms, five base LLMs, and three datasets. Finally, we evaluate the impact of PostMark on text quality using both automated and human assessments, highlighting the trade-off between quality and robustness to paraphrasing. We release our code, outputs, and annotations at https://github.com/lilakk/PostMark.",
+          "authors": [
+            "Yapei Chang",
+            "Kalpesh Krishna",
+            "Amir Houmansadr",
+            "John Wieting",
+            "Mohit Iyyer"
+          ],
+          "canonical_id": "oa:W4404782604",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We also show that PostMark is more robust to paraphrasing attacks than existing watermarking methods: our experiments cover eight baseline algorithms, five base LLMs, and three datasets.",
+                "original_quote": "We also show that PostMark is more robust to paraphrasing attacks than existing watermarking methods: our experiments cover eight baseline algorithms, five base LLMs, and three datasets.",
+                "page": null,
+                "quote": "We also show that PostMark is more robust to paraphrasing attacks than existing watermarking methods: our experiments cover eight baseline algorithms, five base LLMs, and three datasets.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4404782604",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract directly describes a watermarking procedure for LLM-generated text and evaluates its robustness to paraphrasing attacks.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 77,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.506",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.emnlp-main.506.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05505368710854529,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404782604"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "PostMark: A Robust Blackbox Watermark for Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4404782604",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2024
+        },
+        {
+          "abstract": "We propose a methodology for planting watermarks in text from an autoregressive language model that are robust to perturbations without changing the distribution over text up to a certain maximum generation budget. We generate watermarked text by mapping a sequence of random numbers -- which we compute using a randomized watermark key -- to a sample from the language model. To detect watermarked text, any party who knows the key can align the text to the random number sequence. We instantiate our watermark methodology with two sampling schemes: inverse transform sampling and exponential minimum sampling. We apply these watermarks to three language models -- OPT-1.3B, LLaMA-7B and Alpaca-7B -- to experimentally validate their statistical power and robustness to various paraphrasing attacks. Notably, for both the OPT-1.3B and LLaMA-7B models, we find we can reliably detect watermarked text ($p \\leq 0.01$) from $35$ tokens even after corrupting between $40$-$50\\%$ of the tokens via random edits (i.e., substitutions, insertions or deletions). For the Alpaca-7B model, we conduct a case study on the feasibility of watermarking responses to typical user instructions. Due to the lower entropy of the responses, detection is more difficult: around $25\\%$ of the responses -- whose median length is around $100$ tokens -- are detectable with $p \\leq 0.01$, and the watermark is also less robust to certain automated paraphrasing attacks we implement.",
+          "authors": [
+            "Rohith Kuditipudi",
+            "John Thickstun",
+            "Tatsunori Hashimoto",
+            "Percy Liang"
+          ],
+          "canonical_id": "oa:W4385437823",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We propose a methodology for planting watermarks in text from an autoregressive language model that are robust to perturbations without changing the distribution over text up to a certain maximum generation budget.",
+                "original_quote": "We propose a methodology for planting watermarks in text from an autoregressive language model that are robust to perturbations without changing the distribution over text up to a certain maximum generation budget.",
+                "page": null,
+                "quote": "We propose a methodology for planting watermarks in text from an autoregressive language model that are robust to perturbations without changing the distribution over text up to a certain maximum generation budget.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4385437823",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes planting watermarks in text generated by autoregressive language models and experimentally validating robustness to perturbations and paraphrasing attacks.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 481,
+          "doctype": "article",
+          "doi": "https://doi.org/10.48550/arxiv.2307.15593",
+          "fulltext": {
+            "oa_url": "https://openreview.net/forum?id=FpaCL1MO2C",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05373960651163619,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4385437823"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Robust Distortion-free Watermarks for Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4385437823",
+          "venue": "Transactions on machine learning research",
+          "year": 2024
+        },
+        {
+          "abstract": "LLMs now exhibit human-like skills in various fields, leading to worries about misuse. Thus, detecting generated text is crucial. However, passive detection methods are stuck in domain specificity and limited adversarial robustness. To achieve reliable detection, a watermark-based method was proposed for white-box LLMs, allowing them to embed watermarks during text generation. The method involves randomly dividing the model vocabulary to obtain a special list and adjusting the probability distribution to promote the selection of words in the list. A detection algorithm aware of the list can identify the watermarked text. However, this method is not applicable in many real-world scenarios where only black-box language models are available. For instance, third-parties that develop API-based vertical applications cannot watermark text themselves because API providers only supply generated text and withhold probability distributions to shield their commercial interests. To allow third-parties to autonomously inject watermarks into generated text, we develop a watermarking framework for black-box language model usage scenarios. Specifically, we first define a binary encoding function to compute a random binary encoding corresponding to a word. The encodings computed for non-watermarked text conform to a Bernoulli distribution, wherein the probability of a word representing bit-1 being approximately 0.5. To inject a watermark, we alter the distribution by selectively replacing words representing bit-0 with context-based synonyms that represent bit-1. A statistical test is then used to identify the watermark. Experiments demonstrate the effectiveness of our method on both Chinese and English datasets. Furthermore, results under re-translation, polishing, word deletion, and synonym substitution attacks reveal that it is arduous to remove the watermark without compromising the original semantics.",
+          "authors": [
+            "Xi Dang Yang",
+            "Kejiang Chen",
+            "Weiming Zhang",
+            "Chang Liu",
+            "Yuang Qi",
+            "Jie Zhang",
+            "Fang, Han",
+            "Nenghai Yu"
+          ],
+          "canonical_id": "oa:W4377029209",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Experiments demonstrate the effectiveness of our method on both Chinese and English datasets. Furthermore, results under re-translation, polishing, word deletion, and synonym substitution attacks reveal that it is arduous to remove the watermark without compromising the original semantics.",
+                "original_quote": "Experiments demonstrate the effectiveness of our method on both Chinese and English datasets. Furthermore, results under re-translation, polishing, word deletion, and synonym substitution attacks reveal that it is arduous to remove the watermark without compromising the original semantics.",
+                "page": null,
+                "quote": "Experiments demonstrate the effectiveness of our method on both Chinese and English datasets. Furthermore, results under re-translation, polishing, word deletion, and synonym substitution attacks reveal that it is arduous to remove the watermark without compromising the original semantics.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4377029209",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract directly describes a watermarking framework for text generated by black-box large language models and evaluates robustness against re-translation, polishing, word deletion, and synonym substitution attacks.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 122,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2305.08883",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2305.08883",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05314646458483673,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4377029209"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "Watermarking Text Generated by Black-Box Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4377029209",
+          "venue": "arXiv",
+          "year": 2023
+        },
+        {
+          "abstract": "Text watermarking algorithms are crucial for protecting the copyright of textual content. Historically, their capabilities and application scenarios were limited. However, recent advancements in large language models (LLMs) have revolutionized these techniques. LLMs not only enhance text watermarking algorithms with their advanced abilities but also create a need for employing these algorithms to protect their own copyrights or prevent potential misuse. This work conducts a comprehensive survey of the current state of text watermarking technology, covering four main aspects: (1) an overview and comparison of different text watermarking techniques; (2) evaluation methods for text watermarking algorithms, including their detectability, impact on text or LLM quality, and robustness under target or untargeted attacks; (3) potential application scenarios for text watermarking technology; and (4) current challenges and future directions for text watermarking. This survey aims to provide researchers with a thorough understanding of text watermarking technology in the era of LLMs, thereby promoting its further advancement.",
+          "authors": [
+            "Aiwei Liu",
+            "Leyi Pan",
+            "Yijian Lu",
+            "Jingjing Li",
+            "Xuming Hu",
+            "Xi Zhang",
+            "Lijie Wen",
+            "Irwin King",
+            "Hui Xiong",
+            "Philip S. Yu"
+          ],
+          "canonical_id": "oa:W4402169037",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "LLMs not only enhance text watermarking algorithms with their advanced abilities but also create a need for employing these algorithms to protect their own copyrights or prevent potential misuse. This work conducts a comprehensive survey of the current state of text watermarking technology, covering four main aspects: (1) an overview and comparison of different text watermarking techniques; (2) evaluation methods for text watermarking algorithms, including their detectability, impact on text or LLM quality, and robustness under target or untargeted attacks",
+                "original_quote": "LLMs not only enhance text watermarking algorithms with their advanced abilities but also create a need for employing these algorithms to protect their own copyrights or prevent potential misuse. This work conducts a comprehensive survey of the current state of text watermarking technology, covering four main aspects: (1) an overview and comparison of different text watermarking techniques; (2) evaluation methods for text watermarking algorithms, including their detectability, impact on text or LLM quality, and robustness under target or untargeted attacks",
+                "page": null,
+                "quote": "LLMs not only enhance text watermarking algorithms with their advanced abilities but also create a need for employing these algorithms to protect their own copyrights or prevent potential misuse. This work conducts a comprehensive survey of the current state of text watermarking technology, covering four main aspects: (1) an overview and comparison of different text watermarking techniques; (2) evaluation methods for text watermarking algorithms, including their detectability, impact on text or LLM quality, and robustness under target or untargeted attacks",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4402169037",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a survey of text watermarking in the era of LLMs and includes evaluation methods covering robustness under attacks.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 314,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1145/3691626",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1145/3691626",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04858649036123171,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4402169037"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "A Survey of Text Watermarking in the Era of Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4402169037",
+          "venue": "ACM Computing Surveys",
+          "year": 2024
+        },
+        {
+          "abstract": "The recent advancements in large language models (LLMs) have sparked a growing apprehension regarding the potential misuse. One approach to mitigating this risk is to incorporate watermarking techniques into LLMs, allowing for the tracking and attribution of model outputs. This study examines a crucial aspect of watermarking: how significantly watermarks impact the quality of model-generated outputs. Previous studies have suggested a trade-off between watermark strength and output quality. However, our research demonstrates that it is possible to integrate watermarks without affecting the output probability distribution with appropriate implementation. We refer to this type of watermark as an unbiased watermark. This has significant implications for the use of LLMs, as it becomes impossible for users to discern whether a service provider has incorporated watermarks or not. Furthermore, the presence of watermarks does not compromise the performance of the model in downstream tasks, ensuring that the overall utility of the language model is preserved. Our findings contribute to the ongoing discussion around responsible AI development, suggesting that unbiased watermarks can serve as an effective means of tracking and attributing model outputs without sacrificing output quality.",
+          "authors": [
+            "Zhengmian Hu",
+            "Lichang Chen",
+            "Xidong Wu",
+            "Yihan Wu",
+            "Hongyang Zhang",
+            "Heng Huang"
+          ],
+          "canonical_id": "oa:W4387797872",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "One approach to mitigating this risk is to incorporate watermarking techniques into LLMs, allowing for the tracking and attribution of model outputs.",
+                "original_quote": "One approach to mitigating this risk is to incorporate watermarking techniques into LLMs, allowing for the tracking and attribution of model outputs.",
+                "page": null,
+                "quote": "One approach to mitigating this risk is to incorporate watermarking techniques into LLMs, allowing for the tracking and attribution of model outputs.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4387797872",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract clearly supports that the paper is about watermarking generated text from large language models, but it does not provide evidence that the paper evaluates the robustness of the watermark; it focuses on watermark impact on output quality and unbiasedness.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 246,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2310.10669",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/c5b00c5bdcc6fe35907dbcca03d27652-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.051369126282025675,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4387797872"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "Unbiased Watermark for Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4387797872",
+          "venue": "International Conference on Learning Representations",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Watermarking generated text from large language models and evaluations of its robustness",
+        "topical_intent": "Watermarking generated text from large language models and evaluations of its robustness"
+      },
+      "replay_url": "/v1/replay/run_20261127T054801Z_e6855919",
+      "run_id": "run_20261127T054801Z_e6855919",
+      "variant": "baseline_abs",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-emerging-02",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T054801Z_e6855919",
+  "saved_at": "2026-11-27T05:48:01.445964+00:00",
+  "sha256": "fa68ca0c29bba4fd099fc9b121486ab3f595f09c7cb893d80795da5b8bb6127e"
+}

@@ -1,0 +1,617 @@
+{
+  "pairs": 440,
+  "abstracts_present": 380,
+  "review_status": {
+    "needs_owner_review": 321,
+    "expert_reviewed_assistant": 41,
+    "owner_reviewed_prior_label": 78
+  },
+  "flag_counts": {
+    "abstract_unavailable": 60,
+    "year_conflict": 15
+  },
+  "corrections": {},
+  "flagged_items": [
+    {
+      "pair_id": "pair_6329ff7a1e22aaa8",
+      "query_id": "test-comp-01",
+      "title": "SG-RAG: Multi-Hop Question Answering With Large Language Models Through Knowledge Graphs",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_27088acf038fc2bf",
+      "query_id": "test-comp-02",
+      "title": "NEXUS-RAG CUDA-Accelerated Evidence Grounding NEXUS-RAG: A CUDA-Accelerated Hybrid Retrieval-Augmented Generation Framework for Scientific Document Question Answering and Evidence Grounding",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_33584c163f947816",
+      "query_id": "test-comp-02",
+      "title": "Advancing Question-Answering in Ophthalmology with Retrieval-Augmented Generations (RAG): Benchmarking Open-source and Proprietary Large Language Models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_8cccfd3ed13951fd",
+      "query_id": "test-comp-02",
+      "title": "A survey on knowledge-oriented retrieval-augmented generation",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_5e0ff8ef3712c29e",
+      "query_id": "test-comp-03",
+      "title": "Improving entity recognition using ensembles of deep learning and fine-tuned large language models: A case study on adverse event extraction from VAERS and …",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_692a12d870bc3a8f",
+      "query_id": "test-emerging-01",
+      "title": "Knowledge-driven autonomous materials research via collaborative multi-agent and robotic system",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_92304d37f61f1c1c",
+      "query_id": "test-emerging-02",
+      "title": "A Survey of Text Watermarking in the Era of Large Language Models",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_36fdb76e422d99e8",
+      "query_id": "test-emerging-02",
+      "title": "On the Reliability of Watermarks for Large Language Models",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_fbdc92d57c9c2389",
+      "query_id": "test-emerging-02",
+      "title": "REMARK-LLM: A Robust and Efficient Watermarking Framework for Generative Large Language Models",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_becc667694fe5d37",
+      "query_id": "test-emerging-02",
+      "title": "A Semantic Invariant Robust Watermark for Large Language Models",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_0b6b12227decd846",
+      "query_id": "test-meta-01",
+      "title": "Does data contamination make a difference? insights from intentionally contaminating pre-training data for language models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_f45424955502ae88",
+      "query_id": "test-meta-02",
+      "title": "Does data contamination make a difference? insights from intentionally contaminating pre-training data for language models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_5dd90c86d2534155",
+      "query_id": "test-meta-03",
+      "title": "Learning from mistakes: A comprehensive review of knowledge editing for large language models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_e1f23690f93cf914",
+      "query_id": "test-meta-03",
+      "title": "Knowledge Editing for Large Language Models: A Survey",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_47d879ff0451d753",
+      "query_id": "test-meta-03",
+      "title": "Mquake: Assessing knowledge editing in language models via multi-hop questions",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_59beb3b91a1cbdd6",
+      "query_id": "test-meta-03",
+      "title": "Editing across languages: A survey of multilingual knowledge editing",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_44d0851275750b00",
+      "query_id": "test-meta-03",
+      "title": "Unveiling the pitfalls of knowledge editing for large language models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_c50847e23db46e07",
+      "query_id": "test-nav-01",
+      "title": "Towards ai search paradigm",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_2d0614605d0f47e7",
+      "query_id": "test-nav-01",
+      "title": "Paper Search",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_322c295584009d2d",
+      "query_id": "test-nav-01",
+      "title": "SciNetBench: A Relation-Aware Benchmark for Scientific Literature Retrieval Agents",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_e33145254577942d",
+      "query_id": "test-nav-01",
+      "title": "Tool-Augmented Multi-Turn Academic Paper Recommendation via Reinforcement Learning",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_d57f19bff797a390",
+      "query_id": "test-nav-01",
+      "title": "A Survey of Large Language Model-Empowered Agents for Recommendation and Search: Towards Next-Generation Information Retrieval",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_fa0c395cc67e57a9",
+      "query_id": "test-nav-02",
+      "title": "Spar: Scholar paper retrieval with llm-based agents for enhanced academic search",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_5bae6d4f797cb1ee",
+      "query_id": "test-nav-02",
+      "title": "SciNet: Evaluating AI Agents in Relation-Aware Scientific Literature Retrieval",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_d3853c4936dbb1c4",
+      "query_id": "test-nav-02",
+      "title": "Paperscout: An autonomous agent for academic paper search with process-aware sequence-level policy optimization",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_05cfcb1cd47fdcc6",
+      "query_id": "test-nav-02",
+      "title": "A Survey of Large Language Model-Empowered Agents for Recommendation and Search: Towards Next-Generation Information Retrieval",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_ea38c5512476762c",
+      "query_id": "test-nav-02",
+      "title": "Tool-Augmented Multi-Turn Academic Paper Recommendation via Reinforcement Learning",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_af8ba5105cee28c2",
+      "query_id": "test-nav-02",
+      "title": "Towards scientific intelligence: A survey of llm-based scientific agents",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_75643f825e200f18",
+      "query_id": "test-nav-02",
+      "title": "Towards ai search paradigm",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_12fde9fda67ae38a",
+      "query_id": "test-nav-02",
+      "title": "Pasa: An llm agent for comprehensive academic paper search",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_f8dc28ba0202b50b",
+      "query_id": "test-nav-02",
+      "title": "SciNetBench: A Relation-Aware Benchmark for Scientific Literature Retrieval Agents",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_f340fedb8bb93c04",
+      "query_id": "test-nav-02",
+      "title": "Paper Search",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_0363354dd3c09c97",
+      "query_id": "test-nav-03",
+      "title": "Um, Actually: Timely and Calibrated Fact-Checking with DIVER",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_7fb23f61771a6433",
+      "query_id": "test-nav-03",
+      "title": "Towards robust fact-checking: A multi-agent system with advanced evidence retrieval",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_198ff770c2459d36",
+      "query_id": "test-nav-03",
+      "title": "FIRE: Fact-checking with Iterative Retrieval and Verification",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_e5dcfa1522c90b65",
+      "query_id": "test-nav-03",
+      "title": "Overview of the fire 2018 track: Information retrieval from microblogs during disasters (irmidis)",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_814048ca1ca35470",
+      "query_id": "test-nav-03",
+      "title": "The fact extraction and VERification over unstructured and structured information (FEVEROUS) shared task",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_c01db4db352d933b",
+      "query_id": "test-neg-01",
+      "title": "Artificial intelligence to automate the systematic review of scientific literature: J. de la Torre-López et al.",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_0b8cb23d7a86fc50",
+      "query_id": "test-neg-01",
+      "title": "Data extraction methods for systematic review (semi) automation: Update of a living systematic review",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_618a1e5fb8547e2a",
+      "query_id": "test-neg-01",
+      "title": "… replace humans in systematic reviews? Evaluating GPT‐4's efficacy in screening and extracting data from peer‐reviewed and grey literature in multiple languages",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_9cf2ab570e7716e3",
+      "query_id": "test-neg-01",
+      "title": "The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_930dabeb8405d7e6",
+      "query_id": "test-neg-01",
+      "title": "Data cleaning and machine learning: a systematic literature review",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_14f654f122dd866e",
+      "query_id": "test-neg-01",
+      "title": "Artificial intelligence for literature reviews: opportunities and challenges: F. Bolaños et al.",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_ac452446e83399a8",
+      "query_id": "test-neg-02",
+      "title": "PDFTriage: Question Answering over Long, Structured Documents",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_1c709d6b0ed221ea",
+      "query_id": "test-neg-02",
+      "title": "Iterative Evidence Searching over Long Structured Documents for Question Answering",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_8515e4765922bb3a",
+      "query_id": "test-neg-02",
+      "title": "Document gated reader for open-domain question answering",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_dcc43b99a03b8c11",
+      "query_id": "test-neg-02",
+      "title": "Novelqa: Benchmarking question answering on documents exceeding 200k tokens",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_1a9f8a68ac19f16b",
+      "query_id": "test-neg-02",
+      "title": "Streamingqa: A benchmark for adaptation to new knowledge over time in question answering models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_5442edd0166625bc",
+      "query_id": "test-neg-02",
+      "title": "Distant supervision for multi-stage fine-tuning in retrieval-based question answering",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_70f5684cb59ae53e",
+      "query_id": "test-neg-02",
+      "title": "Distilling knowledge from reader to retriever for question answering",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_58d55114af359d28",
+      "query_id": "test-neg-02",
+      "title": "Peek across: Improving multi-document modeling via cross-document question-answering",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_6927bd5dc216775a",
+      "query_id": "test-neg-02",
+      "title": "Transformer models used for text-based question answering systems",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_95820367648d7ce1",
+      "query_id": "test-neg-02",
+      "title": "Retrieving and reading: A comprehensive survey on open-domain question answering",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_e0bd83dc37462c96",
+      "query_id": "test-neg-03",
+      "title": "Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Parameters for Reasoning",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_efb838d311dc9030",
+      "query_id": "test-neg-03",
+      "title": "Towards Thinking-Optimal Scaling of Test-Time Compute for LLM Reasoning",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_c8712ec8dbc74eb9",
+      "query_id": "test-neg-03",
+      "title": "Fasttts: Accelerating test-time scaling for edge LLM reasoning",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_bb44ef24a5dc58fc",
+      "query_id": "test-neg-03",
+      "title": "An Empirical Analysis of Compute-Optimal Inference for Problem-Solving with Language Models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_fbe6b393c7f1e1c3",
+      "query_id": "test-neg-04",
+      "title": "Toward a Mental Health Counseling System: A Bibliometric and Qualitative Analysis of Dialogue Systems for Mental Health",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_dc6c6b580368643f",
+      "query_id": "test-neg-04",
+      "title": "A review of the explainability and safety of conversational agents for mental health to identify avenues for improvement",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_16876a40ae7aff8c",
+      "query_id": "test-neg-04",
+      "title": "Dialogue system for early mental illness detection: toward a digital twin solution",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_352780f0166934fc",
+      "query_id": "test-neg-04",
+      "title": "Dialogue agents for artificial intelligence-based conversational systems for cognitively disabled: A systematic review",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_aaf64659eb469425",
+      "query_id": "test-neg-04",
+      "title": "Transforming human interactions with AI via reinforcement learning with human feedback (RLHF)",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_80e79106a3ae912b",
+      "query_id": "test-neg-04",
+      "title": "Human–AI collaboration enables more empathic conversations in text-based peer-to-peer mental health support",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_f5dda820a255db96",
+      "query_id": "test-neg-04",
+      "title": "Engagement-Supportive Mechanisms in Stress-Focused Digital Mental Health Interventions With Adaptive, Conversational, and Context-Aware Systems …",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_38a0f609f27927d7",
+      "query_id": "test-neg-04",
+      "title": "Charting the evolution of artificial intelligence mental health chatbots from rule‐based systems to large language models: a systematic review",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_f1a6bc8f83a7b503",
+      "query_id": "test-neg-04",
+      "title": "Technological folie à deux: feedback loops between AI chatbots and mental health",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_6b4e5048d43f6469",
+      "query_id": "test-simple-01",
+      "title": "Self-contradictory hallucinations of large language models: Evaluation, detection and mitigation",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_c0834e3115bab37c",
+      "query_id": "test-simple-01",
+      "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_e139eeca64f62b2e",
+      "query_id": "test-simple-02",
+      "title": "Survey of Low-Resource Machine Translation",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_f5c208e6aa09cd58",
+      "query_id": "test-simple-02",
+      "title": "The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_0d3fc9455e85ff57",
+      "query_id": "test-simple-03",
+      "title": "A Review on Edge Large Language Models: Design, Execution, and Applications",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_05dc15f4542edfb9",
+      "query_id": "test-simple-03",
+      "title": "Edge large language models: a comprehensive survey",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_c1aea0f3934329ed",
+      "query_id": "test-simple-04",
+      "title": "PromptAgent: Strategic Planning with Language Models Enables Expert-level Prompt Optimization",
+      "flags": [
+        "year_conflict"
+      ]
+    },
+    {
+      "pair_id": "pair_2ce33e5ad9f4f652",
+      "query_id": "test-simple-04",
+      "title": "Prompt engineering in large language models",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    },
+    {
+      "pair_id": "pair_23324792e8703070",
+      "query_id": "test-simple-04",
+      "title": "Connecting large language models with evolutionary algorithms yields powerful prompt optimizers",
+      "flags": [
+        "abstract_unavailable"
+      ]
+    }
+  ],
+  "scope": "Mechanical evidence audit of AI draft; owner adjudication still required"
+}

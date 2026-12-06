@@ -1,0 +1,689 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 24688,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-neg-04",
+    "response": {
+      "action_trace": [
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "s2:7c8cae5851bbe4df042f9f759bea7bde5a753f0b"
+          ],
+          "eval_tokens": 24688,
+          "fulltexts_opened": 0,
+          "model_calls": 10,
+          "passages_judged": 0,
+          "reason": "budget exhausted before full-text inspection"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 24688,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Mental health remains a major public health concern, while access to timely psychological support is often limited. AI-based dialogue systems have emerged as promising tools to address these barriers, and recent advances in large language models (LLMs) have significantly transformed this research area. However, a systematic understanding of this technological transition is still limited. This study reviews the technological evolution of AI-driven dialogue systems for mental health, focusing on the shift from task-specific deep learning models to LLM-based approaches. We conducted a bibliometric analysis and qualitative trend review of studies published between 2020 and May 2024 using Web of Science, Scopus, and the ACM Digital Library. The qualitative analysis compared research conducted before and after the widespread adoption of LLMs. Pre-LLM research was represented by highly cited studies and work based on the ESConv dataset, while post-LLM research included highly cited dialogue systems built on LLMs. A total of 146 studies met the inclusion criteria, showing a steady growth in publications over time. Before the widespread use of LLMs, empathetic response generation mainly relied on task-specific deep learning models. Highly cited and ESConv-based studies commonly focused on multi-task learning and the integration of external knowledge. In contrast, recent LLM-based dialogue systems demonstrate improved linguistic flexibility and generalization for emotional support. However, these systems also raise concerns related to reliability and safety in mental health applications. This review highlights the technological transition of AI-based dialogue systems for mental health in the LLM era. By identifying current research trends and limitations, the findings provide guidance for developing more effective and reliable AI-driven counseling systems.",
+          "authors": [
+            "Daeun Lee",
+            "Dongje Yoo",
+            "Migyeong Yang",
+            "Ji hyun An",
+            "C. Cha",
+            "Jinyoung Han"
+          ],
+          "canonical_id": "s2:7c8cae5851bbe4df042f9f759bea7bde5a753f0b",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This study reviews the technological evolution of AI-driven dialogue systems for mental health, focusing on the shift from task-specific deep learning models to LLM-based approaches.",
+                "original_quote": "This study reviews the technological evolution of AI-driven dialogue systems for mental health, focusing on the shift from task-specific deep learning models to LLM-based approaches.",
+                "page": null,
+                "quote": "This study reviews the technological evolution of AI-driven dialogue systems for mental health, focusing on the shift from task-specific deep learning models to LLM-based approaches.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/7c8cae5851bbe4df042f9f759bea7bde5a753f0b",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes LLM-based and deep learning approaches but does not state whether reinforcement learning from human feedback is used; absence of the term is not enough to confirm the exclusion.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2603.13043",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2603.13043",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0788931225703988,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7136203379",
+            "semantic_scholar": "7c8cae5851bbe4df042f9f759bea7bde5a753f0b"
+          },
+          "source_ranks": {
+            "openalex": 8,
+            "semantic_scholar": 1
+          },
+          "title": "Before and After ChatGPT: Revisiting AI-Based Dialogue Systems for Emotional Support",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/7c8cae5851bbe4df042f9f759bea7bde5a753f0b",
+          "venue": "arXiv.org",
+          "year": 2026
+        },
+        {
+          "abstract": "Mental health disorders impose a substantial global socioeconomic burden. While large language models (LLMs) offer 24/7, non-judgmental interactions to address this gap, pretrained models lack contextual coherence and emotional alignment for appropriate therapeutic dialogue. Existing methods suffer from three critical methodological gaps: 1) Supervised Fine-Tuning (SFT) produces repetitive, context-insensitive outputs that fail to balance clinical accuracy with genuine empathy; 2) Reinforcement Learning (RL)-based therapeutic systems rely on generic reward functions (e.g., BLEU, ROUGE) that prioritise lexical similarity over clinical-specific emotional appropriateness and contextual relevance; 3) LLMs are resource-intensive and pose data privacy risks, making local deployment in clinical settings infeasible. To address these gaps, this study investigates the application of SFT and RL techniques to enhance GPT-2's capacity for therapeutic dialogue generation. The methodology restructured input formats to enable simultaneous processing of contextual information and emotional states alongside user input, employing a novel multi-component reward function that explicitly aligns model outputs with professional therapeutic logic (not just lexical overlap) and annotated emotions. Results demonstrated substantial improvements through RLs over baseline GPT-2 across multiple evaluation metrics: BLEU (0.0111), ROUGE-1 (0.1397), ROUGE-2 (0.0213), ROUGE-L (0.1317), and METEOR (0.0581). LLM evaluation confirmed high contextual relevance and professionalism, while RL achieved 99.34% emotion accuracy compared to 66.96% for baseline GPT-2. These findings demonstrate RL's effectiveness in developing therapeutic dialogue systems that can serve as valuable assistive tools for therapists, while maintaining essential human clinical oversight.",
+          "authors": [
+            "E. Zhang",
+            "J. Ive"
+          ],
+          "canonical_id": "s2:be25d1ee6b101ec646970be6c096a87dfb51f4f2",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "employing a novel multi-component reward function that explicitly aligns model outputs with professional therapeutic logic (not just lexical overlap) and annotated emotions.",
+                "original_quote": "employing a novel multi-component reward function that explicitly aligns model outputs with professional therapeutic logic (not just lexical overlap) and annotated emotions.",
+                "page": null,
+                "quote": "employing a novel multi-component reward function that explicitly aligns model outputs with professional therapeutic logic (not just lexical overlap) and annotated emotions.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/be25d1ee6b101ec646970be6c096a87dfb51f4f2",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract confirms use of reinforcement learning and a reward function, but it does not specify whether the reinforcement learning uses human feedback. The absence of the term 'reinforcement learning from human feedback' is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2511.11884",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2511.11884",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07069574115881777,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416378061",
+            "semantic_scholar": "be25d1ee6b101ec646970be6c096a87dfb51f4f2"
+          },
+          "source_ranks": {
+            "openalex": 15,
+            "semantic_scholar": 4
+          },
+          "title": "Context-Emotion Aware Therapeutic Dialogue Generation: A Multi-component Reinforcement Learning Approach to Language Models for Mental Health Support",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/be25d1ee6b101ec646970be6c096a87dfb51f4f2",
+          "venue": "arXiv.org",
+          "year": 2025
+        },
+        {
+          "abstract": "BACKGROUND The importance of mental health has been increasingly highlighted, yet many individuals still face barriers to accessing suitable interventions. Although AI-based dialogue systems for mental health enhancement have advanced notably to address this issue, comprehensive surveys in this area, particularly those considering studies that adopt large language models (LLMs), remain scarce. OBJECTIVE This study aims to conduct a quantitative and qualitative review of current research trends in AI-driven dialogue systems for enhancing mental health. METHODS This study performed a bibliometric analysis and a trend review analysis of AI-driven dialogue systems for mental health, covering literature from 2020 to May 2024 across three citation databases—WoS, Scopus, and ACM Digital Library. The bibliometric analysis statistically assessed the distribution of publications, while the qualitative trend review focused on three key areas: (i) highly cited publications, (ii) those using the ESConv dataset, and (iii) those employing LLMs. RESULTS We reviewed 146 papers published between 2020 and 2024, observing a steady increase in publications over the last five years. Our bibliometric analysis examined publication distribution across sources, countries, institutions, and authors, while keyword network analysis highlighted major themes. Most of the top 10 highly cited papers focused on empathetic response generation, incorporating psychological approaches within deep learning models. For the ESConv dataset’s application in counseling, prominent techniques included multi-task learning and the integration of external knowledge. Lastly, we identified notable advantages of LLMs over traditional deep learning models and explored strategies to overcome their limitations as counseling tools. CONCLUSIONS Our study identifies key areas for developing counseling dialogue systems, such as incorporating psychological knowledge, improving data access, applying LLMs, and refining evaluation methods. By examining current research trends and establishing a foundational framework, this work offers future directions to enhance the effectiveness of AI counseling systems, contributing to both the machine learning and psychology fields.",
+          "authors": [
+            "Jinyoung Han",
+            "Daeun Lee",
+            "Dongje Yoo",
+            "Migyeong Yang",
+            "Jihyun An"
+          ],
+          "canonical_id": "oa:W4404717504",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Lastly, we identified notable advantages of LLMs over traditional deep learning models and explored strategies to overcome their limitations as counseling tools.",
+                "original_quote": "Lastly, we identified notable advantages of LLMs over traditional deep learning models and explored strategies to overcome their limitations as counseling tools.",
+                "page": null,
+                "quote": "Lastly, we identified notable advantages of LLMs over traditional deep learning models and explored strategies to overcome their limitations as counseling tools.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4404717504",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses LLMs and counseling dialogue systems but does not state whether reinforcement learning from human feedback is used. Absence of the term is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.2196/preprints.69266",
+          "fulltext": {
+            "oa_url": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-69266-submitted.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05935304449648712,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404717504"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Toward a Mental Health Counseling System: A Bibliometric and Qualitative Analysis of Dialogue Systems for Mental Health (Preprint)",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4404717504",
+          "venue": null,
+          "year": 2024
+        },
+        {
+          "abstract": "Background: The increasing prevalence of artificial intelligence (AI)-driven mental health conversational agents necessitates a comprehensive understanding of user engagement and user perceptions of this technology. This study aims to fill the existing knowledge gap by focusing on Wysa, a commercially available mobile conversational agent designed to provide personalized mental health support. Methods: A total of 159 user reviews posted between January, 2020 and March, 2024, on the Wysa app's Google Play page were collected. Thematic analysis was then used to perform open and inductive coding of the collected data. Results: Seven major themes emerged from the user reviews: \"a trusting environment promotes wellbeing\", \"ubiquitous access offers real-time support\", \"AI limitations detract from the user experience\", \"perceived effectiveness of Wysa\", \"desire for cohesive and predictable interactions\", \"humanness in AI is welcomed\", and \"the need for improvements in the user interface\". These themes highlight both the benefits and limitations of the AI-driven mental health conversational agents. Conclusions: Users find that Wysa is effective in fostering a strong connection with its users, encouraging them to engage with the app and take positive steps towards emotional resilience and self-improvement. However, its AI needs several improvements to enhance user experience with the application. The findings contribute to the design and implementation of more effective, ethical, and user-aligned AI-driven mental health support systems.",
+          "authors": [
+            "Beenish Chaudry",
+            "Happy Rani Debi"
+          ],
+          "canonical_id": "oa:W4400566869",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "AI limitations detract from the user experience",
+                "original_quote": "AI limitations detract from the user experience",
+                "page": null,
+                "quote": "AI limitations detract from the user experience",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4400566869",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses AI limitations and user experience but does not mention reinforcement learning from human feedback. Absence of the term is insufficient to establish that the paper does not use it.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 129,
+          "doctype": "article",
+          "doi": "https://doi.org/10.21037/mhealth-23-55",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.21037/mhealth-23-55",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.055383893368036154,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4400566869"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "User perceptions and experiences of an AI-driven conversational agent for mental health support",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4400566869",
+          "venue": "mHealth",
+          "year": 2024
+        },
+        {
+          "abstract": "Introduction: The growing demand for mental health support has highlighted the importance of conversational agents as human supporters worldwide and in China. These agents could increase availability and reduce the relative costs of mental health support. The provided support can be divided into two main types: cognitive and emotional. Existing work on this topic mainly focuses on constructing agents that adopt Cognitive Behavioral Therapy (CBT) principles. Such agents operate based on pre-defined templates and exercises to provide cognitive support. However, research on emotional support using such agents is limited. In addition, most of the constructed agents operate in English, highlighting the importance of conducting such studies in China. To this end, we introduce Emohaa, a conversational agent that provides cognitive support through CBT-Bot exercises and guided conversations. It also emotionally supports users through ES-Bot, enabling them to vent their emotional problems. In this study, we analyze the effectiveness of Emohaa in reducing symptoms of mental distress. Methods and Results: Following the RCT design, the current study randomly assigned participants into three groups: Emohaa (CBT-Bot), Emohaa (Full), and control. With both Intention-To-Treat ( N=247 ) and PerProtocol ( N=134 ) analyses, the results demonstrated that compared to the control group, participants who used two types of Emohaa experienced considerably more significant improvements in symptoms of mental distress, including depression ( F[2,244]=6.26 , p=0.002 ), negative affect ( F[2,244]=6.09 , p=0.003 ), and insomnia ( F[2,244]=3.69 , p=0.026 ). Discussion: Based on the obtained results and participants' satisfaction with the platform, we concluded that Emohaa is a practical and effective tool for reducing mental distress.",
+          "authors": [
+            "Sahand Sabour",
+            "Wen Zhang",
+            "Xiyao Xiao",
+            "Yuwei Zhang",
+            "Yinhe Zheng",
+            "Jiaxin Wen",
+            "Jialu Zhao",
+            "Minlie Huang"
+          ],
+          "canonical_id": "oa:W4377565325",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes CBT-Bot and ES-Bot but does not state whether reinforcement learning from human feedback is used. Absence of the term is not sufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 159,
+          "doctype": "article",
+          "doi": "https://doi.org/10.3389/fdgth.2023.1133987",
+          "fulltext": {
+            "oa_url": "https://www.frontiersin.org/articles/10.3389/fdgth.2023.1133987/pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05268551472634575,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4377565325"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "A chatbot for mental health support: exploring the impact of Emohaa on reducing mental distress in China",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4377565325",
+          "venue": "Frontiers in Digital Health",
+          "year": 2023
+        },
+        {
+          "abstract": "People experiencing severe distress increasingly use Large Language Model (LLM) chatbots as mental health support tools. Discussions on social media have described how engagements were lifesaving for some, but evidence suggests that general-purpose LLM chatbots also have notable risks that could endanger the welfare of users if not designed responsibly. In this study, we investigate the lived experiences of people who have used LLM chatbots for mental health support. We build on interviews with 21 individuals from globally diverse backgrounds to analyze how users create unique support roles for their chatbots, fill in gaps in everyday care, and navigate associated cultural limitations when seeking support from chatbots. We ground our analysis in psychotherapy literature around effective support, and introduce the concept of therapeutic alignment, or aligning AI with therapeutic values for mental health contexts. Our study offers recommendations for how designers can approach the ethical and effective use of LLM chatbots and other AI mental health support tools in mental health care.",
+          "authors": [
+            "Inhwa Song",
+            "Sachin R. Pendse",
+            "Neha Kumar",
+            "Munmun De Choudhury"
+          ],
+          "canonical_id": "oa:W4415250180",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We build on interviews with 21 individuals from globally diverse backgrounds to analyze how users create unique support roles for their chatbots, fill in gaps in everyday care, and navigate associated cultural limitations when seeking support from chatbots.",
+                "original_quote": "We build on interviews with 21 individuals from globally diverse backgrounds to analyze how users create unique support roles for their chatbots, fill in gaps in everyday care, and navigate associated cultural limitations when seeking support from chatbots.",
+                "page": null,
+                "quote": "We build on interviews with 21 individuals from globally diverse backgrounds to analyze how users create unique support roles for their chatbots, fill in gaps in everyday care, and navigate associated cultural limitations when seeking support from chatbots.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4415250180",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract does not explicitly state whether reinforcement learning from human feedback is used or not; absence of the term is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 202,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1145/3757430",
+          "fulltext": {
+            "oa_url": "https://dl.acm.org/doi/pdf/10.1145/3757430",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.0513458893386016,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415250180"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "The Typing Cure: Experiences with Large Language Model Chatbots for Mental Health Support",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4415250180",
+          "venue": "Proceedings of the ACM on Human-Computer Interaction",
+          "year": 2025
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Huachuan Qiu",
+            "Tong Zhao",
+            "Anqi Li",
+            "Shuai Zhang",
+            "Hongliang He",
+            "Zhenzhong Lan"
+          ],
+          "canonical_id": "oa:W4387426902",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": null,
+                "original_quote": null,
+                "page": null,
+                "quote": "",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4387426902",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is null, so it cannot be determined whether the paper uses reinforcement learning from human feedback.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 38,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.1007/978-3-031-44696-2_1",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2307.16457",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05779715360000075,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4387426902"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "A Benchmark for Understanding Dialogue Safety in Mental Health Support",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4387426902",
+          "venue": "Lecture notes in computer science",
+          "year": 2023
+        },
+        {
+          "abstract": "Mental health systems face a persistent gap in accessible, continuous, and person-centred support. Conversational AI can expand access to psychoeducation, emotional check-ins, self-management, and service navigation, but may also introduce risks of digital exclusion, cultural mismatch, privacy concerns, unsafe advice, and overreliance on automation. This paper develops a conceptual framework integrating Orange Technology, which promotes emotional wellbeing, cultural sensitivity, social connectedness, and resilience, with empathetic AI for mental health support. An integrative literature review examined peer-reviewed systematic reviews and WHO and UN guidance published from 2021 to 2026. Evidence suggests that conversational AI can improve depression, distress, anxiety, and engagement, although effects are heterogeneous and may decline over time. Personalization and empathic interaction may enhance engagement, while the framework's effects on community resilience, cultural sensitivity, and community resource integration require further empirical validation. The framework therefore positions AI as a supportive, human-in-the-loop layer rather than a replacement for clinicians, families, peers, or communities. It connects emotional sensing, empathetic dialogue, personalized support, escalation pathways, community connection, inclusive access, and governance, while aligning mental health innovation with SDG 3, 9, and 17.",
+          "authors": [
+            "D. Julianingsih",
+            "Tasya Syafira",
+            "Sheila Aulia Anjani"
+          ],
+          "canonical_id": "s2:c64b089650219513dcdda66649e1f466fc93ab28",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2026",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: missing_response_text",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "JournalArticle",
+          "doi": "10.68012/heal.v2i1.272",
+          "fulltext": {
+            "oa_url": "https://journal.sundarapublishing.com/index.php/heal/article/download/272/159",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07654312900214541,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7224827255",
+            "semantic_scholar": "c64b089650219513dcdda66649e1f466fc93ab28"
+          },
+          "source_ranks": {
+            "openalex": 5,
+            "semantic_scholar": 17
+          },
+          "title": "Advancing Mental Health Support Through Orange Technology and Empathetic Artificial Intelligence",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/c64b089650219513dcdda66649e1f466fc93ab28",
+          "venue": "Healthinfo ..",
+          "year": 2026
+        },
+        {
+          "abstract": "Conventional mental health services are frequently criticized for failing to support people and communities in their care. Open Dialogue is a non-conventional humanistic approach to mental health care, which has been implemented in many different settings globally. At two Australian public health care services, implementation of the approach led to positive client outcomes and sustained organizational and clinical change. The aim of the study was to identify and explore the organizational, management, leadership and cultural factors that contributed to sustained implementation in these complex systems. We conducted nine individual semi-structured interviews of health care leaders and managers from the two sites. Transcriptions of the interviews were analyzed thematically. Leaders facilitated a gradual development of clinical and organizational legitimacy for the non-standardized Open Dialogue approach by holding the anxiety and frustration of practitioners and parts of the administration, cultivating cultural change and adaptation and by continually removing organizational obstacles.",
+          "authors": [
+            "Elizabeth Lennon",
+            "Liza Hopkins",
+            "Rochelle Einboden",
+            "Andrea McCloughen",
+            "Lisa Dawson",
+            "Niels Buus"
+          ],
+          "canonical_id": "oa:W4280520394",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2022",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 34,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1007/s10597-022-00984-0",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s10597-022-00984-0.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05667413956786443,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4280520394"
+          },
+          "source_ranks": {
+            "openalex": 14
+          },
+          "title": "Organizational Change in Complex Systems: Organizational and Leadership Factors in the Introduction of Open Dialogue to Mental Health Care Services",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4280520394",
+          "venue": "Community Mental Health Journal",
+          "year": 2022
+        },
+        {
+          "abstract": "BACKGROUND: Open Dialogue is an internationally developing approach to mental health care based on collaboration between an individual and their family and social network. Our quest for better approaches to Mental Health Care with improved carer and service user experience led us to develop and test a model of Peer Supported Open Dialogue (POD). There is no research currently looking at the implementation and effectiveness of a standalone POD team in the NHS so we evaluate its implementation, clinical outcomes and value to service users and their families. METHOD: A before-after design was used. 50 service users treated by the POD Team were recruited and participants from their family and wider social network. Service user self report questionnaires covering wellbeing, functioning, satisfaction were collected and one carer self report measure; at baseline, three and six months. A clinician reported measure was collected at baseline and six months. Clinicians perceptions of practice were collected following network meetings. RESULTS: 50 service users treated were recruited with a mean age of 35 years with slightly more males than females. Service users reported signficant improvements in wellbeing and functioning. There was a marked increase in perceived support by carers. Over half the meetings were attended by carers. The Community Mental Health Survey showed high satisfaction rates for service users including carer involvement. CONCLUSIONS: The study indicated it was possible to transform to deliver a clinically effective POD service in the NHS. This innovative approach provided continuity of care within the social network, with improved carer support and significant improvements in clinical outcomes and their experiences. TRIAL REGISTRATION: ( isrctn.com/ISRCTN36004039 . Retrospectively registered 04/01/2019.",
+          "authors": [
+            "Catherine Kinane",
+            "James Osborne",
+            "Yasmin Ishaq",
+            "Marcus Colman",
+            "D. L. MacInnes"
+          ],
+          "canonical_id": "oa:W4225686885",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2022",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "METHOD: A before-after design was used.",
+                "original_quote": "METHOD: A before-after design was used.",
+                "page": null,
+                "quote": "METHOD: A before-after design was used.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4225686885",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a clinical before-after study and does not mention reinforcement learning from human feedback, but absence of the term is not sufficient to establish that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 39,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1186/s12888-022-03731-7",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1186/s12888-022-03731-7",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05400677098477737,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4225686885"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Peer supported Open Dialogue in the National Health Service: implementing and evaluating a new approach to Mental Health Care",
+          "topical_grade": 0,
+          "url": "https://openalex.org/W4225686885",
+          "venue": "BMC Psychiatry",
+          "year": 2022
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2022",
+            "text": "published from 2022 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(reinforcement learning from human feedback)",
+            "text": "exclude papers that use reinforcement learning from human feedback"
+          }
+        ],
+        "original_query": "Dialogue systems for mental health support published since 2022, excluding reinforcement learning from human feedback",
+        "topical_intent": "Dialogue systems for mental health support published since 2022, excluding reinforcement learning from human feedback"
+      },
+      "replay_url": "/v1/replay/run_20261127T061632Z_e69fa6fa",
+      "run_id": "run_20261127T061632Z_e69fa6fa",
+      "variant": "generic_fulltext",
+      "warnings": [
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (1 paper(s) unverified (s2:c64b089650219513dcdda66649e1f466fc93ab28: verifier unavailable: missing_response_text; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-neg-04",
+    "variant": "generic_fulltext"
+  },
+  "run_id": "run_20261127T061632Z_e69fa6fa",
+  "saved_at": "2026-11-27T06:16:32.986386+00:00",
+  "sha256": "67b3db1db56ebd582da1941f9bc1dfa7bcca594f9a529003d21c1e6dbabd241f"
+}

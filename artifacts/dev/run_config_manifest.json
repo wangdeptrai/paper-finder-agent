@@ -1,0 +1,90 @@
+{
+  "schema_version": "run-config/1.0",
+  "frozen_at": "2026-11-25",
+  "file_hashes": {
+    "queries_primary": "90535cc15e6abfd5e788a47b0932d503eecee4cb2ead67538d1f95344488a03b",
+    "queries_o3": "995879fd4b76373743110159150b81f9c77ad68b6c3862889fddbe534b4b9c79",
+    "queries_scholar_armB": "5113d1e76da7b137c47c86d8ae8bd89e583308cb46f8e80463249d61e30a2ccf",
+    "known_items": "cc73d19ff0e413c16a0051094452c63b4a4625613f694f78140c8d68b8754320",
+    "queries_dev": "7a03d3e82fc73c756ca563535ca24a279cd9217915735cc9d85c63f4661ecffc",
+    "prompt_b4_abs": "98600025453c5a35ba82d551735007e8dd296e63d42146ec703ae353e0d2e741",
+    "prompt_ft_exclusion": "bbf96581aecfb3606d2fac686cdad7467e35224750b33b65c103fdc5e6ce812a",
+    "rubric": "9502a2c62cb041251c9174254dbfc84f6fde2d85bc4762aacada525123af571d",
+    "evaluation_protocol": "0897bd917298f2645cd417c4ed82a82d2ded4e65d6f5a4e9a9d73ccea5b6930e"
+  },
+  "provider_mode": {
+    "semantic_scholar_enabled": true,
+    "openalex_only_fallback_declared": true
+  },
+  "retrieval_variant": {
+    "baseline": "R1: S2 + OpenAlex lexical + RRF (S2 disabled today: OpenAlex-only)",
+    "declared_fallback": "OpenAlex-only with degraded flag when S2 unavailable"
+  },
+  "run_variants": [
+    "baseline_abs",
+    "generic_fulltext",
+    "refine"
+  ],
+  "budget_profile": {
+    "name": "p0_default",
+    "refine_top_k": 5,
+    "max_fulltexts_per_run": 4,
+    "max_model_calls_per_run": 12,
+    "max_passages_per_doc": 6,
+    "max_passage_chars_per_doc": 6000,
+    "max_eval_tokens_per_run": 24000,
+    "max_search_wider_candidates": 5
+  },
+  "verifier_config": {
+    "frozen_local_model": {
+      "name": "qwen3.5:4b",
+      "digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "num_ctx": 4096,
+      "num_predict": 768,
+      "temperature": 0.0,
+      "status": "pending local run (DEV-2026-11-25-01)"
+    },
+    "gateway_deviation_models": [
+      "Qwen/Qwen3.8-Flash-Next-FP8",
+      "openai/gpt-oss-120b",
+      "Qwen/Qwen3.5-122B-A10B-FP8"
+    ],
+    "gate_decision_assumption": "NARROW (preliminary; confirmatory O3 on deterministic metadata + human-audited exclusions)"
+  },
+  "reliability_gate_thresholds": {
+    "json_validity_min": 0.95,
+    "state_accuracy_min": 0.7,
+    "asserted_locator_validity_min": 0.95,
+    "unknown_rate_max": 0.6
+  },
+  "external_collection_protocol": {
+    "arms": [
+      "asta",
+      "scholar_A_natural",
+      "scholar_B_keyword"
+    ],
+    "same_day_window": "±2h when practical",
+    "sentinel_queries": 5,
+    "record_fields": [
+      "query_id",
+      "exact_query_text",
+      "arm",
+      "timestamp_utc",
+      "locale",
+      "top10_titles",
+      "ids_or_urls",
+      "errors",
+      "screenshots"
+    ]
+  },
+  "annotation_plan": {
+    "topical_scale": "0-3 independent of constraints",
+    "states": "per protocol §5",
+    "annotators_available": 1,
+    "downgrade": "single-annotator labels are self-consistency, not IAA"
+  },
+  "analysis_code": {
+    "script": "scripts/analyze_evaluation.py",
+    "status": "skeleton; refuses to emit numbers until frozen runs + labels exist"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "queries": {
+    "test-comp-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    },
+    "test-comp-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 0
+    },
+    "test-comp-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 0
+    },
+    "test-comp-04": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    },
+    "test-neg-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    },
+    "test-neg-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    },
+    "test-neg-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 11,
+      "duplicates_within_arm": 0
+    },
+    "test-neg-04": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    }
+  },
+  "total_pairs": 91
+}

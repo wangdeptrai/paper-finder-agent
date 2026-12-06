@@ -1,0 +1,23 @@
+{
+  "schema_version": "test-queries/1.0",
+  "frozen_at": "2026-11-25",
+  "primary_count": 20,
+  "o3_count": 8,
+  "category_distribution": {
+    "simple_semantic": 4,
+    "navigational": 3,
+    "metadata": 3,
+    "compositional": 4,
+    "negative": 4,
+    "emerging": 2
+  },
+  "primary_sha256": "90535cc15e6abfd5e788a47b0932d503eecee4cb2ead67538d1f95344488a03b",
+  "o3_sha256": "995879fd4b76373743110159150b81f9c77ad68b6c3862889fddbe534b4b9c79",
+  "known_items_sha256": "cc73d19ff0e413c16a0051094452c63b4a4625613f694f78140c8d68b8754320",
+  "scholar_armB_sha256": "5113d1e76da7b137c47c86d8ae8bd89e583308cb46f8e80463249d61e30a2ccf",
+  "provenance": "Authored by the AI researcher at the owner's direction; owner review required before external collection. Declared downgrade from the plan's 'real researcher information needs' requirement — see artifacts/dev/DEVIATION_LOG.md DEV-2026-11-25-02.",
+  "known_item_verification": {
+    "stage1_audit_recorded": 5,
+    "model_knowledge_high_confidence": 4
+  }
+}

@@ -1,0 +1,641 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 19560,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-meta-01",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4401043273"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4407806804"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4399453666"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4391591395"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4411630291"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 19560,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "The opacity in developing large language models (LLMs) is raising growing concerns about the potential contamination of public benchmarks in the pre-training data. Existing contamination detection methods are typically based on the text overlap between training and evaluation data, which can be too superficial to reflect deeper forms of contamination. In this paper, we first present a cross-lingual form of contamination that inflates LLMs’ performance while evading current detection methods, deliberately injected by overfitting LLMs on the translated versions of benchmark test sets. Then, we propose generalization-based approaches to unmask such deeply concealed contamination. Specifically, we examine the LLM’s performance change after modifying the original benchmark by replacing the false answer choices with correct ones from other questions. Contaminated models can hardly generalize to such easier situations, where the false choices can be not even wrong , as all choices are correct in their memorization. Experimental results demonstrate that cross-lingual contamination can easily fool existing detection methods, but not ours. In addition, we discuss the potential utilization of cross-lingual contamination in interpreting LLMs’ working mechanisms and in post-training LLMs for enhanced multilingual capabilities.",
+          "authors": [
+            "Feng Yao",
+            "Yufan Zhuang",
+            "Zihao Sun",
+            "Sunan Xu",
+            "Animesh Kumar",
+            "Jingbo Shang"
+          ],
+          "canonical_id": "oa:W4404783032",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "The opacity in developing large language models (LLMs) is raising growing concerns about the potential contamination of public benchmarks in the pre-training data.",
+                "original_quote": "The opacity in developing large language models (LLMs) is raising growing concerns about the potential contamination of public benchmarks in the pre-training data.",
+                "page": null,
+                "quote": "The opacity in developing large language models (LLMs) is raising growing concerns about the potential contamination of public benchmarks in the pre-training data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4404783032",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract clearly supports the topical core of the constraint: it concerns data contamination in large language model evaluation and benchmark contamination detection. However, the abstract does not state that the paper is a NeurIPS 2024 paper, so the full constraint cannot be supported from the abstract alone.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 51,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.990",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.emnlp-main.990.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05192426502730632,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4404783032"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "Data Contamination Can Cross Language Barriers",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4404783032",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2024
+        },
+        {
+          "abstract": "Natural Language Processing (NLP) research is increasingly focusing on the use of Large Language Models (LLMs), with some of the most popular ones being either fully or partially closed-source. The lack of access to model details, especially regarding training data, has repeatedly raised concerns about data contamination among researchers. Several attempts have been made to address this issue, but they are limited to anecdotal evidence and trial and error. Additionally, they overlook the problem of indirect data leaking, where modelsare iteratively improved by using data coming from users. In this work, we conduct the first systematic analysis of work using OpenAI’s GPT-3.5 and GPT-4, the most prominently used LLMs today, in the context of data contamination. By analysing 255 papers and considering OpenAI’s data usage policy, we extensively document the amount of data leaked to these models during the first year after the model’s release. We report that these models have been globally exposed to ∼4.7M samples from 263 benchmarks. At the same time, we document a number of evaluation malpractices emerging in the reviewed papers, such as unfair or missing baseline comparisons and reproducibility issues. We release our results as a collaborative project on https://leak-llm.github.io/, where other researchers can contribute to our efforts.",
+          "authors": [
+            "Simone Balloccu",
+            "Patrícia Schmidtová",
+            "Mateusz Lango",
+            "Ondřej Dušek"
+          ],
+          "canonical_id": "oa:W4411630291",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this work, we conduct the first systematic analysis of work using OpenAI’s GPT-3.5 and GPT-4, the most prominently used LLMs today, in the context of data contamination.",
+                "original_quote": "In this work, we conduct the first systematic analysis of work using OpenAI’s GPT-3.5 and GPT-4, the most prominently used LLMs today, in the context of data contamination.",
+                "page": null,
+                "quote": "In this work, we conduct the first systematic analysis of work using OpenAI’s GPT-3.5 and GPT-4, the most prominently used LLMs today, in the context of data contamination.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4411630291",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract directly addresses data contamination and evaluation malpractices in LLMs, but it does not state that the paper is a NeurIPS 2024 paper, so the full positive constraint cannot be supported from the abstract alone.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 496,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.eacl-long.5",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.eacl-long.5.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.059702379736969804,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411630291"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "Leak, Cheat, Repeat: Data Contamination and Evaluation Malpractices in Closed-Source LLMs",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4411630291",
+          "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+          "year": 2024
+        },
+        {
+          "abstract": "Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks. This issue is especially critical for closed-source models and certain open-source models where training data transparency is lacking. In this paper we study data contamination by proposing two methods tailored for both open-source and proprietary LLMs. We first introduce a retrieval-based system to explore potential overlaps between evaluation benchmarks and pretraining corpora. We further present a novel investigation protocol named Testset Slot Guessing (TS-Guessing), applicable to both open and proprietary models. This approach entails masking a wrong answer in a multiple-choice question and prompting the model to fill in the gap. Additionally, it involves obscuring an unlikely word in an evaluation example and asking the model to produce it. We find that certain commercial LLMs could surprisingly guess the missing option in various test sets. Specifically, in the MMLU benchmark, ChatGPT and GPT-4 demonstrated an exact match rate of 52% and 57%, respectively, in guessing the missing options in benchmark test data. We hope these results underscore the need for more robust evaluation methodologies and benchmarks in the field.",
+          "authors": [
+            "Chunyuan Deng",
+            "Yilun Zhao",
+            "Xiangru Tang",
+            "Mark Gerstein",
+            "Arman Cohan"
+          ],
+          "canonical_id": "oa:W4401043273",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks.",
+                "original_quote": "Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks.",
+                "page": null,
+                "quote": "Recent observations have underscored a disparity between the inflated benchmark scores and the actual performance of LLMs, raising concerns about potential contamination of evaluation benchmarks.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4401043273",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract clearly supports the subject of data contamination in LLM evaluation benchmarks, but it does not state that the paper is a NeurIPS 2024 paper, so the full constraint cannot be verified from the abstract alone.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 431,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.naacl-long.482",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.naacl-long.482.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05509450014025753,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4401043273"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Investigating Data Contamination in Modern Benchmarks for Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4401043273",
+          "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+          "year": 2024
+        },
+        {
+          "abstract": "Large language models are widespread, with their performance on benchmarks frequently guiding user preferences for one model over another. However, the vast amount of data these models are trained on can inadvertently lead to contamination with public benchmarks, thus compromising performance measurements. While recently developed contamination detection methods try to address this issue, they overlook the possibility of deliberate contamination by malicious model providers aiming to evade detection. We argue that this setting is of crucial importance as it casts doubt on the reliability of public benchmarks. To more rigorously study this issue, we propose a categorization of both model providers and contamination detection methods. This reveals vulnerabilities in existing methods that we exploit with EAL, a simple yet effective contamination technique that significantly inflates benchmark performance while completely evading current detection methods.",
+          "authors": [
+            "Jasper Dekoninck",
+            "Mark Niklas Müller",
+            "Maximilian Baader",
+            "Fischer, Marc",
+            "Martin Vechev"
+          ],
+          "canonical_id": "oa:W4391591395",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "the vast amount of data these models are trained on can inadvertently lead to contamination with public benchmarks, thus compromising performance measurements.",
+                "original_quote": "the vast amount of data these models are trained on can inadvertently lead to contamination with public benchmarks, thus compromising performance measurements.",
+                "page": null,
+                "quote": "the vast amount of data these models are trained on can inadvertently lead to contamination with public benchmarks, thus compromising performance measurements.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4391591395",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract directly addresses data contamination in language model benchmark evaluation, but it does not state that the paper is a NeurIPS 2024 paper, so the full constraint cannot be confirmed from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 42,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2402.02823",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2402.02823",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.052315214987735954,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391591395"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Evading Data Contamination Detection for Language Models is (too) Easy",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4391591395",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Recent advances in large language models (LLMs) have shown significant promise, yet their evaluation raises concerns, particularly regarding data contamination due to the lack of access to proprietary training data. To address this issue, we present C 2 LEVA, a comprehensive bilingual benchmark featuring systematic contamination prevention. C 2 LEVA firstly offers a holistic evaluation encompassing 22 tasks, each targeting a specific application or ability of LLMs, and secondly a trustworthy assessment due to our contamination-free tasks, ensured by a systematic contamination prevention strategy that fully automates test data renewal and enforces data protection during benchmark data release. Our large-scale evaluation of 15 open-source and proprietary models demonstrates the effectiveness of C 2 LEVA.",
+          "authors": [
+            "Yanyang Li",
+            "Wong Tin Long",
+            "Cheung To Hung",
+            "Jianqiao Zhao",
+            "Duo Zheng",
+            "Liu Ka Wai",
+            "Michael Rung-Tsong Lyu",
+            "Liwei Wang"
+          ],
+          "canonical_id": "oa:W4412888759",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Recent advances in large language models (LLMs) have shown significant promise, yet their evaluation raises concerns, particularly regarding data contamination due to the lack of access to proprietary training data.",
+                "original_quote": "Recent advances in large language models (LLMs) have shown significant promise, yet their evaluation raises concerns, particularly regarding data contamination due to the lack of access to proprietary training data.",
+                "page": null,
+                "quote": "Recent advances in large language models (LLMs) have shown significant promise, yet their evaluation raises concerns, particularly regarding data contamination due to the lack of access to proprietary training data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4412888759",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract directly addresses data contamination in language model evaluation, but it does not indicate that the paper is a NeurIPS 2024 paper, so the full constraint cannot be supported from the abstract alone.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 6,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.findings-acl.116",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.findings-acl.116.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05036797545621195,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4412888759"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "C2LEVA: Toward Comprehensive and Contamination-Free Language Model Evaluation",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4412888759",
+          "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+          "year": 2025
+        },
+        {
+          "abstract": "As Large Language Models (LLMs) are pre-trained on ultra-large-scale corpora, the problem of data contamination is becoming increasingly serious, and there is a risk that static evaluation benchmarks overestimate the performance of LLMs. To address this, this paper proposes a dynamic data evaluation method called AdEval (Alignment-based Dynamic Evaluation). AdEval first extracts knowledge points and main ideas from static datasets to achieve dynamic alignment with the core content of static benchmarks, and by avoiding direct reliance on static datasets, it inherently reduces the risk of data contamination from the source. It then obtains background information through online searches to generate detailed descriptions of the knowledge points. Finally, it designs questions based on Bloom's cognitive hierarchy across six dimensions-remembering, understanding, applying, analyzing, evaluating, and creating to enable multi-level cognitive assessment. Additionally, AdEval controls the complexity of dynamically generated datasets through iterative question reconstruction. Experimental results on multiple datasets show that AdEval effectively alleviates the impact of data contamination on evaluation results, solves the problems of insufficient complexity control and single-dimensional evaluation, and improves the fairness, reliability and diversity of LLMs evaluation.",
+          "authors": [
+            "Fan, Yang"
+          ],
+          "canonical_id": "oa:W4406840500",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "the problem of data contamination is becoming increasingly serious, and there is a risk that static evaluation benchmarks overestimate the performance of LLMs",
+                "original_quote": "the problem of data contamination is becoming increasingly serious, and there is a risk that static evaluation benchmarks overestimate the performance of LLMs",
+                "page": null,
+                "quote": "the problem of data contamination is becoming increasingly serious, and there is a risk that static evaluation benchmarks overestimate the performance of LLMs",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4406840500",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract directly addresses data contamination in large language model evaluation, but it does not state that the paper is from NeurIPS 2024, so the full positive constraint cannot be supported from the abstract alone.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2501.13983",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2501.13983",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04896475778186043,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4406840500"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "AdEval: Alignment-based Dynamic Evaluation to Mitigate Data Contamination in Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4406840500",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "Recent advancements in Large Language Models (LLMs) have demonstrated significant progress in various areas, such as text generation and code synthesis. However, the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets. This overlap has the potential to artificially inflate model performance, as LLMs are typically trained on extensive datasets scraped from publicly available sources. These datasets often inadvertently overlap with the benchmarks used for evaluation, leading to an overestimation of the models' true generalization capabilities. In this paper, we first examine the definition and impacts of data contamination. Secondly, we review methods for contamination-free evaluation, focusing on three strategies: data updating-based methods, data rewriting-based methods, and prevention-based methods. Specifically, we highlight dynamic benchmarks and LLM-driven evaluation methods. Finally, we categorize contamination detecting methods based on model information dependency: white-Box, gray-Box, and black-Box detection approaches. Our survey highlights the requirements for more rigorous evaluation protocols and proposes future directions for addressing data contamination challenges.",
+          "authors": [
+            "Cheng, Yuxing",
+            "Yi Kuo Chang",
+            "Yuan Wu"
+          ],
+          "canonical_id": "oa:W4407806804",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets.",
+                "original_quote": "the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets.",
+                "page": null,
+                "quote": "the reliability of performance evaluation has come under scrutiny due to data contamination-the unintended overlap between training and test datasets.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4407806804",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract clearly addresses data contamination in large language model evaluation, but it does not state that the paper is a NeurIPS 2024 paper, so the venue/year component of the constraint cannot be verified from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 96,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2502.14425",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2502.14425",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04719565592252642,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4407806804"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "A Survey on Data Contamination for Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4407806804",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "The rapid development of Large Language Models (LLMs) like GPT-4, Claude-3, and Gemini has transformed the field of natural language processing. However, it has also resulted in a significant issue known as Benchmark Data Contamination (BDC). This occurs when language models inadvertently incorporate evaluation benchmark information from their training data, leading to inaccurate or unreliable performance during the evaluation phase of the process. This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks. The paper also examines challenges and future directions in mitigating BDC risks, highlighting the complexity of the issue and the need for innovative solutions to ensure the reliability of LLM evaluation in real-world applications.",
+          "authors": [
+            "Cheng Xu",
+            "Shuhao Guan",
+            "Derek Greene",
+            "Tahar Kechadi"
+          ],
+          "canonical_id": "oa:W4399453666",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks.",
+                "original_quote": "This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks.",
+                "page": null,
+                "quote": "This paper reviews the complex challenge of BDC in LLM evaluation and explores alternative assessment methods to mitigate the risks associated with traditional benchmarks.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4399453666",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract clearly supports the topical core of data contamination in language model evaluation, but it does not provide evidence that the paper is a NeurIPS 2024 paper, so the full constraint cannot be supported from the abstract alone.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 362,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2406.04244",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2406.04244",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04069938099401868,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4399453666"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "Benchmark Data Contamination of Large Language Models: A Survey",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4399453666",
+          "venue": "arXiv",
+          "year": 2024
+        },
+        {
+          "abstract": "Existing benchmarks have proven effective for assessing the performance of fully trained large language models. However, we find striking differences in the early training stages of small models, where benchmarks often fail to provide meaningful or discriminative signals. To explore how these differences arise, this competition tackles the challenge of designing scientific knowledge evaluation tasks specifically tailored for measuring early training progress of language models. Participants are invited to develop novel evaluation methodologies or adapt existing benchmarks to better capture performance differences among language models. To support this effort, we provide three pre-trained small models (0.5B, 1B, and 3B parameters), along with intermediate checkpoints sampled during training up to 200B tokens. All experiments and development work can be run on widely available free cloud-based GPU platforms, making participation accessible to researchers with limited computational resources. Submissions will be evaluated based on three criteria: the quality of the performance signal they produce, the consistency of model rankings at 1 trillion tokens of training, and their relevance to the scientific knowledge domain. By promoting the design of tailored evaluation strategies for early training, this competition aims to attract a broad range of participants from various disciplines, including those who may not be machine learning experts or have access to dedicated GPU resources. Ultimately, this initiative seeks to make foundational LLM research more systematic and benchmark-informed from the earliest phases of model development.",
+          "authors": [
+            "Mouadh Yagoubi",
+            "Yasser Dahou",
+            "Billel Mokeddem",
+            "Younes Belkada",
+            "Phúc H. Le Khac",
+            "Basma El Amel Boussaha",
+            "Réda Alami",
+            "Jingwei Zuo",
+            "Damiano Marsili",
+            "Mugariya Farooq",
+            "Mounia Lalmas",
+            "Georgia Gkioxari",
+            "Patrick Gallinari",
+            "Philip H. S. Torr",
+            "Hakim Hacid"
+          ],
+          "canonical_id": "oa:W4417135137",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "To explore how these differences arise, this competition tackles the challenge of designing scientific knowledge evaluation tasks specifically tailored for measuring early training progress of language models.",
+                "original_quote": "To explore how these differences arise, this competition tackles the challenge of designing scientific knowledge evaluation tasks specifically tailored for measuring early training progress of language models.",
+                "page": null,
+                "quote": "To explore how these differences arise, this competition tackles the challenge of designing scientific knowledge evaluation tasks specifically tailored for measuring early training progress of language models.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4417135137",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a competition focused on designing evaluation tasks for early training progress of language models, not on data contamination in language model evaluation. It is therefore not about the requested topic, although it is tangentially related to language model evaluation.",
+              "state": "contradicted"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2506.07731",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2506.07731",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.048751629052107656,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417135137"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "NeurIPS 2025 E2LM Competition : Early Training Evaluation of Language Models",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4417135137",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "Public benchmarks play an essential role in the evaluation of large language models. However, data contamination can lead to inflated performance, rendering them unreliable for model comparison. It is therefore crucial to detect contamination and estimate its impact on measured performance. Unfortunately, existing detection methods can be easily evaded and fail to quantify contamination. To overcome these limitations, we propose a novel definition of contamination as artificially inflated and non-generalizing benchmark performance instead of the inclusion of benchmark samples in the training data. This perspective enables us to detect any model with inflated performance, i.e., performance that does not generalize to rephrased samples, synthetic samples from the same distribution, or different benchmarks for the same task. Based on this insight, we develop ConStat, a statistical method that reliably detects and quantifies contamination by comparing performance between a primary and reference benchmark relative to a set of reference models. We demonstrate the effectiveness of ConStat in an extensive evaluation of diverse model architectures, benchmarks, and contamination scenarios and find high levels of contamination in multiple popular models including Mistral, Llama, Yi, and the top-3 Open LLM Leaderboard models.",
+          "authors": [
+            "Jasper Dekoninck",
+            "Mark Niklas Müller",
+            "Martin Vechev"
+          ],
+          "canonical_id": "oa:W4415796423",
+          "certificates": [],
+          "citation_count": 64,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.52202/079017-2935",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.52202/079017-2935",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05273712895991641,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415796423"
+          },
+          "source_ranks": {
+            "openalex": 12
+          },
+          "title": "ConStat: Performance-Based Contamination Detection in Large Language Models",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4415796423",
+          "venue": "neural information processing systems",
+          "year": 2024
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "NeurIPS 2024 papers on data contamination in language model evaluation",
+        "topical_intent": "NeurIPS 2024 papers on data contamination in language model evaluation"
+      },
+      "replay_url": "/v1/replay/run_20261127T043421Z_e0b10153",
+      "run_id": "run_20261127T043421Z_e0b10153",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-meta-01",
+    "variant": "refine"
+  },
+  "run_id": "run_20261127T043421Z_e0b10153",
+  "saved_at": "2026-11-27T04:34:21.967031+00:00",
+  "sha256": "a509fac5977793b22d04f282346f60f088dd982c5faa1f71c51eea94912496bf"
+}

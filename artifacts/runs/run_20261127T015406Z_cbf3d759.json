@@ -1,0 +1,671 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 24450,
+      "fulltexts_opened": 3,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 14,
+      "passages_judged": 16
+    },
+    "query_id": "test-neg-03",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4417228645"
+          ],
+          "eval_tokens": 1545,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4417423158"
+          ],
+          "eval_tokens": 1723,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 6,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4415025609"
+          ],
+          "eval_tokens": 2635,
+          "fulltexts_opened": 1,
+          "model_calls": 1,
+          "passages_judged": 4,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        },
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "s2:ced31a2c4074858477f5d244bea446c7b10c30a0"
+          ],
+          "eval_tokens": 24450,
+          "fulltexts_opened": 3,
+          "model_calls": 14,
+          "passages_judged": 16,
+          "reason": "budget exhausted before abstract verification"
+        },
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "oa:W4417511763"
+          ],
+          "eval_tokens": 24450,
+          "fulltexts_opened": 3,
+          "model_calls": 14,
+          "passages_judged": 16,
+          "reason": "budget exhausted before abstract verification"
+        },
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "oa:W4415070954"
+          ],
+          "eval_tokens": 24450,
+          "fulltexts_opened": 3,
+          "model_calls": 14,
+          "passages_judged": 16,
+          "reason": "budget exhausted before abstract verification"
+        },
+        {
+          "action": "abstain_unresolved",
+          "candidate_ids": [
+            "oa:W4404782877"
+          ],
+          "eval_tokens": 24450,
+          "fulltexts_opened": 3,
+          "model_calls": 14,
+          "passages_judged": 16,
+          "reason": "budget exhausted before abstract verification"
+        },
+        {
+          "action": "search_wider",
+          "candidate_ids": [
+            "oa:W4327810433",
+            "s2:ced31a2c4074858477f5d244bea446c7b10c30a0",
+            "oa:W4417511763",
+            "oa:W4415070954",
+            "oa:W4404782877"
+          ],
+          "eval_tokens": 24450,
+          "fulltexts_opened": 3,
+          "model_calls": 14,
+          "passages_judged": 16,
+          "reason": "2 confirmed violations dominate the pool; one topic-preserving follow-up round"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 24450,
+        "fulltexts_opened": 3,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 14,
+        "passages_judged": 16
+      },
+      "papers": [
+        {
+          "abstract": "Test-time scaling has emerged as a powerful technique for enhancing the reasoning capabilities of large language models. However, its effectiveness in medical reasoning remains uncertain, as the medical domain fundamentally differs from mathematical tasks in terms of knowledge representation and decision-making processes. In this paper, we provide the first comprehensive investigation of test-time scaling for medical reasoning and present m1, a simple yet effective approach that increases a model's medical reasoning capability at inference. Our evaluation across diverse medical tasks demonstrates that test-time scaling consistently enhances medical reasoning, enabling lightweight fine-tuned models under 10B parameters to establish new state-of-the-art performance, while our 32B model rivals previous 70B-scale medical LLMs. However, we identify an optimal reasoning token budget of approximately 4K, beyond which performance may degrade due to overthinking. Budget forcing, which extends test-time computation through iterative prompts, helps models double-check answers but does not necessarily improve the overall medical QA performance and, in some cases, even introduces errors into previously correct responses. Our case-by-case analysis identifies insufficient medical knowledge as a key bottleneck that prevents further performance gains through test-time scaling. We find that increasing data scale, improving data quality, and expanding model capacity consistently enhance medical knowledge grounding, enabling continued performance improvements, particularly on challenging medical benchmarks where smaller models reach saturation. These findings underscore fundamental differences between medical and mathematical reasoning in LLMs, highlighting that enriched medical knowledge, other than increased reasoning depth alone, is essential for realizing the benefits of test-time scaling.",
+          "authors": [
+            "Huang, Xiaoke",
+            "Wu, Juncheng",
+            "Hui Liu",
+            "Xianfeng Tang",
+            "Yuyin Zhou"
+          ],
+          "canonical_id": "oa:W4417228645",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "external tools",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "232fd0328b596003484c040f74c074235004ced0bc6321e724da1fcec632b09d",
+              "rationale": "The supplied passages describe inference settings, answer matching, and baselines, but none state or entail that the paper uses external tools during test-time reasoning. There is no disqualifying evidence for the exclusion constraint.",
+              "state": "no_violation_found"
+            }
+          ],
+          "citation_count": 88,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2504.00869",
+          "fulltext": {
+            "oa_url": "https://raw.githubusercontent.com/mlresearch/v297/main/assets/huang26a/huang26a.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06173723957270085,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417228645"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "m1: Unleash the Potential of Test-Time Scaling for Medical Reasoning with Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4417228645",
+          "venue": "Proceedings of Machine Learning Research",
+          "year": 2026
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have achieved remarkable success in complex reasoning tasks, but their inference remains computationally inefficient. We observe a common failure mode in many prevalent LLMs, overthinking, where models generate verbose and tangential reasoning traces even for simple queries. Recent work has tried to mitigate this by enforcing fixed token budgets, however, this can lead to underthinking, especially on harder problems. Through empirical analysis, we identify that this inefficiency often stems from unclear problem-solving strategies. To formalize this, we develop a theoretical model, BAM (Budget Allocation Model), which models reasoning as a sequence of sub-questions with varying uncertainty, and introduce the E3 metric to capture the trade-off between correctness and computation efficiency. Building on theoretical results from BAM, we propose Plan-and-Budget, a model-agnostic, test-time framework that decomposes complex queries into sub-questions and allocates token budgets based on estimated complexity using adaptive scheduling. Plan-and-Budget improves reasoning efficiency across a range of tasks and models, achieving up to 70% accuracy gains, 39% token reduction, and 193.8% improvement in E3. Notably, it improves the efficiency of a smaller model (DS-Qwen-32B) to match the efficiency of a larger model (DS-LLaMA-70B), demonstrating Plan-and-Budget's ability to close performance gaps without retraining. Our code is available at https://github.com/junhongmit/P-and-B.",
+          "authors": [
+            "Jun‐Hong Lin",
+            "Zeng, Xinyue",
+            "Zhu, Jie",
+            "Song Wang",
+            "Julian Shun",
+            "Jun Wu",
+            "Dawei Zhou"
+          ],
+          "canonical_id": "oa:W4417423158",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "external tools",
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "a challenging agentic planning task evaluated by a hard constraint pass rate in a tool-free setting",
+                "original_quote": "a challenging agentic planning task evaluated by a hard constraint pass rate in a tool-free setting",
+                "page": null,
+                "quote": "a challenging agentic planning task evaluated by a hard constraint pass rate in a tool-free setting",
+                "section": null,
+                "source_depth": "full_text",
+                "source_url": "https://content.openalex.org/works/W4417423158.grobid-xml",
+                "start_char": null,
+                "tei_path": "/*/*[2]/*[1]/*[12]/*[2]"
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "fb41b7115cd38ebe3682d791491b6ff7cd96332232ac65326168096fa3d4d1c3",
+              "rationale": "The supplied full text states that the TravelPlanner benchmark is evaluated in a tool-free setting, directly indicating that external tools are not used in that evaluation. No passage indicates that the paper uses external tools.",
+              "state": "explicitly_excluded"
+            }
+          ],
+          "citation_count": 56,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.48550/arxiv.2505.16122",
+          "fulltext": {
+            "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/ae8d4084f418bb51575c2ca6c658a05b-Paper-Conference.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06040192236110582,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417423158"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning Large Language Models",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4417423158",
+          "venue": "International Conference on Learning Representations",
+          "year": 2026
+        },
+        {
+          "abstract": "Reasoning capabilities of large language models are primarily studied for English, even when pretrained models are multilingual. In this work, we investigate to what extent English reasoning finetuning with long chain-of-thoughts (CoTs) can generalize across languages. First, we find that scaling up inference compute for English-centric reasoning language models (RLMs) improves multilingual mathematical reasoning across many languages including low-resource languages, to an extent where they outperform models twice their size. Second, we reveal that while English-centric RLM's CoTs are naturally predominantly English, they consistently follow a quote-and-think pattern to reason about quoted non-English inputs. Third, we discover an effective strategy to control the language of long CoT reasoning, and we observe that models reason better and more efficiently in high-resource languages. Finally, we observe poor out-of-domain reasoning generalization, in particular from STEM to cultural commonsense knowledge, even for English. Overall, we demonstrate the potentials, study the mechanisms and outline the limitations of crosslingual generalization of English reasoning test-time scaling. We conclude that practitioners should let English-centric RLMs reason in high-resource languages, while further work is needed to improve reasoning in low-resource languages and out-of-domain contexts.",
+          "authors": [
+            "Zheng-Xin Yong",
+            "Muhammad Farid Adilazuarda",
+            "Jonibek Mansurov",
+            "Ruochen Zhang",
+            "Niklas Muennighoff",
+            "Carsten Eickhoff",
+            "Genta Indra Winata",
+            "Julia Kreutzer",
+            "Stephen H. Bach",
+            "Alham Fikri Aji"
+          ],
+          "canonical_id": "oa:W4416091731",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "scaling up inference compute for English-centric reasoning language models (RLMs) improves multilingual mathematical reasoning across many languages including low-resource languages",
+                "original_quote": "scaling up inference compute for English-centric reasoning language models (RLMs) improves multilingual mathematical reasoning across many languages including low-resource languages",
+                "page": null,
+                "quote": "scaling up inference compute for English-centric reasoning language models (RLMs) improves multilingual mathematical reasoning across many languages including low-resource languages",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4416091731",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses test-time scaling through increased inference compute and long chain-of-thought reasoning, but it does not explicitly state whether external tools are used or not. Absence of a mention of external tools is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 59,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2505.05408",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2505.05408",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.052013556019924134,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416091731"
+          },
+          "source_ranks": {
+            "openalex": 17
+          },
+          "title": "Crosslingual Reasoning through Test-Time Scaling",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4416091731",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "As enthusiasm for scaling computation (data and parameters) in the pretraining era gradually diminished, test-time scaling (TTS), also referred to as ``test-time computing'' has emerged as a prominent research focus. Recent studies demonstrate that TTS can further elicit the problem-solving capabilities of large language models (LLMs), enabling significant breakthroughs not only in specialized reasoning tasks, such as mathematics and coding, but also in general tasks like open-ended Q&A. However, despite the explosion of recent efforts in this area, there remains an urgent need for a comprehensive survey offering a systemic understanding. To fill this gap, we propose a unified, multidimensional framework structured along four core dimensions of TTS research: what to scale, how to scale, where to scale, and how well to scale. Building upon this taxonomy, we conduct an extensive review of methods, application scenarios, and assessment aspects, and present an organized decomposition that highlights the unique functional roles of individual techniques within the broader TTS landscape. From this analysis, we distill the major developmental trajectories of TTS to date and offer hands-on guidelines for practical deployment. Furthermore, we identify several open challenges and offer insights into promising future directions, including further scaling, clarifying the functional essence of techniques, generalizing to more tasks, and more attributions. Our repository is available on https://github.com/testtimescaling/testtimescaling.github.io/",
+          "authors": [
+            "Qiyuan Zhang",
+            "Fuyuan Lyu",
+            "Sun, Zexu",
+            "Lei Wang",
+            "Zhang, Weixu",
+            "Hua, Wenyue",
+            "Haolun Wu",
+            "Guo, Zhihan",
+            "Yu-Fei Wang",
+            "Niklas Muennighoff",
+            "Irwin King",
+            "Liu, Xue",
+            "Ma, Chen"
+          ],
+          "canonical_id": "oa:W4415025609",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": "external tools",
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": "66ecff449bb73bc0e196d1a3ed972d465a24ffe9f7a523b9fd2ce750a1d700c7",
+              "rationale": "The supplied passages mention external tools only when describing or categorizing cited verification methods, such as Tool, PoT, and XoT. They do not state or entail that the paper itself uses external tools; the paper appears to be a survey summarizing techniques.",
+              "state": "no_violation_found"
+            }
+          ],
+          "citation_count": 367,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2503.24235",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2503.24235",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05004163251500324,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415025609"
+          },
+          "source_ranks": {
+            "openalex": 19
+          },
+          "title": "A Survey on Test-Time Scaling in Large Language Models: What, How, Where, and How Well?",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4415025609",
+          "venue": "arXiv",
+          "year": 2025
+        },
+        {
+          "abstract": "Test-time scaling is a promising new approach to language modeling that uses extra test-time compute to improve performance. Recently, OpenAI's o1 model showed this capability but did not publicly share its methodology, leading to many replication efforts. We seek the simplest approach to achieve test-time scaling and strong reasoning performance. First, we curate a small dataset s1K of 1,000 questions paired with reasoning traces relying on three criteria we validate through ablations: difficulty, diversity, and quality. Second, we develop budget forcing to control test-time compute by forcefully terminating the model's thinking process or lengthening it by appending\"Wait\"multiple times to the model's generation when it tries to end. This can lead the model to double-check its answer, often fixing incorrect reasoning steps. After supervised finetuning the Qwen2.5-32B-Instruct language model on s1K and equipping it with budget forcing, our model s1-32B exceeds o1-preview on competition math questions by up to 27% (MATH and AIME24). Further, scaling s1-32B with budget forcing allows extrapolating beyond its performance without test-time intervention: from 50% to 57% on AIME24. Our model, data, and code are open-source at https://github.com/simplescaling/s1",
+          "authors": [
+            "Niklas Muennighoff",
+            "Zitong Yang",
+            "Wei-Jia Shi",
+            "Xiang Lisa Li",
+            "Fei-Fei Li",
+            "Hanna Hajishirzi",
+            "Luke S. Zettlemoyer",
+            "Percy Liang",
+            "E. Candès",
+            "Tatsunori B. Hashimoto"
+          ],
+          "canonical_id": "s2:ef8a8bd193b1a0a5e2c834a7a28869a2ec85bab7",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We seek the simplest approach to achieve test-time scaling and strong reasoning performance.",
+                "original_quote": "We seek the simplest approach to achieve test-time scaling and strong reasoning performance.",
+                "page": null,
+                "quote": "We seek the simplest approach to achieve test-time scaling and strong reasoning performance.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/ef8a8bd193b1a0a5e2c834a7a28869a2ec85bab7",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a test-time scaling method using budget forcing, but it does not explicitly state whether external tools are used or not. Absence of mention is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 1695,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2501.19393",
+          "fulltext": null,
+          "rrf_score": 0.043983606557377056,
+          "source_ids": {
+            "semantic_scholar": "ef8a8bd193b1a0a5e2c834a7a28869a2ec85bab7"
+          },
+          "source_ranks": {
+            "semantic_scholar": 1
+          },
+          "title": "s1: Simple test-time scaling",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/ef8a8bd193b1a0a5e2c834a7a28869a2ec85bab7",
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "year": 2025
+        },
+        {
+          "abstract": "Large Language Models (LLMs) have transformed the natural language processing landscape and brought to life diverse applications. Pretraining on vast web-scale data has laid the foundation for these models, yet the research community is now increasingly shifting focus toward post-training techniques to achieve further breakthroughs. While pretraining provides a broad linguistic foundation, post-training methods enable LLMs to refine their knowledge, improve reasoning, enhance factual accuracy, and align more effectively with user intents and ethical considerations. Fine-tuning, reinforcement learning, and test-time scaling have emerged as critical strategies for optimizing LLMs performance, ensuring robustness, and improving adaptability across various real-world tasks. This survey provides a systematic exploration of post-training methodologies, analyzing their role in refining LLMs beyond pretraining, addressing key challenges such as catastrophic forgetting, reward hacking, and inference-time trade-offs. We highlight emerging directions in model alignment, scalable adaptation, and inference-time reasoning, and outline future research directions.",
+          "authors": [
+            "Komal Kumar",
+            "Tajamul Ashraf",
+            "Omkar Thawakar",
+            "Rao Muhammad Anwer",
+            "Hisham Cholakkal",
+            "Mubarak Shah",
+            "Ming–Hsuan Yang",
+            "Phillip Torr",
+            "Fahad Shahbaz Khan",
+            "Salman A. Khan"
+          ],
+          "canonical_id": "oa:W4417305769",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Fine-tuning, reinforcement learning, and test-time scaling have emerged as critical strategies for optimizing LLMs performance, ensuring robustness, and improving adaptability across various real-world tasks.",
+                "original_quote": "Fine-tuning, reinforcement learning, and test-time scaling have emerged as critical strategies for optimizing LLMs performance, ensuring robustness, and improving adaptability across various real-world tasks.",
+                "page": null,
+                "quote": "Fine-tuning, reinforcement learning, and test-time scaling have emerged as critical strategies for optimizing LLMs performance, ensuring robustness, and improving adaptability across various real-world tasks.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4417305769",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates the paper covers test-time scaling and inference-time reasoning, but it does not state whether the discussed methods use external tools. Because exclusion cannot be satisfied merely by absence of the term, the constraint remains unknown.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 266,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1109/tpami.2026.3720414",
+          "fulltext": {
+            "oa_url": "https://ora.ox.ac.uk/objects/uuid:7dbdd887-2acf-4410-a404-270ba793f1ae/files/ssx61dq22w",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06358641238028209,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417305769"
+          },
+          "source_ranks": {
+            "openalex": 20
+          },
+          "title": "LLM Post-Training: A Deep Dive Into Reasoning Large Language Models",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4417305769",
+          "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+          "year": 2026
+        },
+        {
+          "abstract": "Recent advances in test-time scaling (TTS) have shown that large vision-language models (LVLMs) can improve reasoning performance by allocating more computation at inference without retraining. However, many TTS methods rely on resource-intensive techniques such as multi-step sampling, reranking with reward models, or beam search, leading to significant computational overhead. In this work, we propose Structured Self-Reflection Prompting (SSRP), a simple and training-free prompting strategy that enhances LVLM reasoning through carefully designed structure and reflection cues. Built upon a strong reasoning-capable baseline, LLaVA-CoT, SSRP guides the model to first generate structured multi-step reasoning and then reflect on its process to arrive at more accurate conclusions. Despite its simplicity, SSRP consistently improves performance across three representative benchmarks (MMStar, MMBench, AI2D), achieving an average gain of over 2% compared to the baseline, while introducing only a 10% increase in token cost-significantly lower than traditional TTS techniques. Ablation studies further reveal that the effectiveness of our method strongly depends on the design of prompt triggers, shedding light on the role of lexical choice in reasoning elicitation. Our method provides an efficient and lightweight alternative for enhancing LVLMs at test time without additional training or annotation.",
+          "authors": [
+            "Yu-Jun Tong",
+            "Dongliang Chang",
+            "Dong-Hui Gao"
+          ],
+          "canonical_id": "s2:bed70a22e0a282ff2aa9a83c862d9db9bac20ef8",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "a simple and training-free prompting strategy",
+                "original_quote": "a simple and training-free prompting strategy",
+                "page": null,
+                "quote": "a simple and training-free prompting strategy",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/bed70a22e0a282ff2aa9a83c862d9db9bac20ef8",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a training-free prompting strategy for test-time scaling in large vision-language models, but it does not explicitly state whether external tools are used or not. The absence of an explicit mention of external tools is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "Conference",
+          "doi": "10.1109/IC-NIDC67200.2025.11390257",
+          "fulltext": {
+            "oa_url": null,
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.06115710657386945,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7131298649",
+            "semantic_scholar": "bed70a22e0a282ff2aa9a83c862d9db9bac20ef8"
+          },
+          "source_ranks": {
+            "openalex": 11,
+            "semantic_scholar": 10
+          },
+          "title": "Structured Prompting: Enhancing Large Vision Language Models with Longer Reasoning Paths Through Simple Test Time Scaling",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/bed70a22e0a282ff2aa9a83c862d9db9bac20ef8",
+          "venue": "IEEE International Conference on Network Infrastructure and Digital Content",
+          "year": 2025
+        },
+        {
+          "abstract": "Grounding natural language queries in graphical user interfaces (GUIs) poses unique challenges due to the diversity of visual elements, spatial clutter, and the ambiguity of language. In this paper, we introduce DiMo-GUI, a training-free framework for GUI grounding that leverages two core strategies: dynamic visual grounding and modality-aware optimization. Instead of treating the GUI as a monolithic image, our method splits the input into textual elements and iconic elements, allowing the model to reason over each modality independently using general-purpose vision-language models. When predictions are ambiguous or incorrect, DiMo-GUI dynamically focuses attention by generating candidate focal regions centered on the model's initial predictions and incrementally zooms into subregions to refine the grounding result. This hierarchical refinement process helps disambiguate visually crowded layouts without the need for additional training or annotations. We evaluate our approach on standard GUI grounding benchmarks and demonstrate consistent improvements over baseline inference pipelines, highlighting the effectiveness of combining modality separation with region-focused reasoning.",
+          "authors": [
+            "Hang Wu",
+            "Hong-Kai Chen",
+            "Yu-Jun Cai",
+            "Chang Liu",
+            "Qingwen Ye",
+            "Ming-Hsuan Yang",
+            "Yi-Wei Wang"
+          ],
+          "canonical_id": "s2:3d289db865f2501f31c7be15a96880aaeb328a22",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Instead of treating the GUI as a monolithic image, our method splits the input into textual elements and iconic elements, allowing the model to reason over each modality independently using general-purpose vision-language models.",
+                "original_quote": "Instead of treating the GUI as a monolithic image, our method splits the input into textual elements and iconic elements, allowing the model to reason over each modality independently using general-purpose vision-language models.",
+                "page": null,
+                "quote": "Instead of treating the GUI as a monolithic image, our method splits the input into textual elements and iconic elements, allowing the model to reason over each modality independently using general-purpose vision-language models.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/3d289db865f2501f31c7be15a96880aaeb328a22",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract describes a training-free, dynamic visual grounding and zooming method using general-purpose vision-language models, but it does not explicitly state whether external tools are used or avoided. Absence of the term 'external tools' is insufficient to mark the exclusion as satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 43,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2507.00008",
+          "fulltext": null,
+          "rrf_score": 0.046461009524714644,
+          "source_ids": {
+            "semantic_scholar": "3d289db865f2501f31c7be15a96880aaeb328a22"
+          },
+          "source_ranks": {
+            "semantic_scholar": 2
+          },
+          "title": "DiMo-GUI: Advancing Test-time Scaling in GUI Grounding via Modality-Aware Visual Reasoning",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/3d289db865f2501f31c7be15a96880aaeb328a22",
+          "venue": "Conference on Empirical Methods in Natural Language Processing",
+          "year": 2025
+        },
+        {
+          "abstract": "Recent advancements in Large Language Models (LLMs) have created new opportunities to enhance performance on complex reasoning tasks by leveraging test-time computation. However, existing scaling methods have key limitations: parallel methods like repeated sampling are often inefficient and quickly saturate, while sequential methods like SELF-REFINE struggle to improve after a few rounds. Although combining these approaches shows promise, current methods require fine-tuned reward and revision models. This paper proposes Self-Enhanced Test-Time Scaling (SETS), a simple yet effective approach that overcomes these limitations by strategically combining parallel and sequential techniques and fully leveraging LLMs'self-improvement abilities. SETS exploits the inherent self-verification and self-correction capabilities of LLMs, unifying sampling, verification, and correction within a single framework. This facilitates efficient and scalable test-time computation for enhanced performance on complex tasks without any model training. Our comprehensive experimental results on challenging benchmarks spanning planning, reasoning, math, and coding demonstrate that SETS achieves significant performance improvements and more advantageous test-time scaling behavior than the alternatives.",
+          "authors": [
+            "Jie-Feng Chen",
+            "Jie Ren",
+            "Xinyun Chen",
+            "Chengrun Yang",
+            "Ruo-Xi Sun",
+            "Jinsung Yoon",
+            "Sercan Ö. Arik"
+          ],
+          "canonical_id": "s2:af2e6ab6612f985b3a801da73e37df1578dc2eec",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 64,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2501.19306",
+          "fulltext": null,
+          "rrf_score": 0.049751313754059646,
+          "source_ids": {
+            "semantic_scholar": "af2e6ab6612f985b3a801da73e37df1578dc2eec"
+          },
+          "source_ranks": {
+            "semantic_scholar": 6
+          },
+          "title": "SETS: Leveraging Self-Verification and Self-Correction for Improved Test-Time Scaling",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/af2e6ab6612f985b3a801da73e37df1578dc2eec",
+          "venue": "Trans. Mach. Learn. Res.",
+          "year": 2025
+        },
+        {
+          "abstract": "State-of-the-art (SOTA) Text-to-SQL methods still lag significantly behind human experts on challenging benchmarks like BIRD. Current approaches that explore test-time scaling lack an orchestrated strategy and neglect the model's internal reasoning process. To bridge this gap, we introduce Agentar-Scale-SQL, a novel framework leveraging scalable computation to improve performance. Agentar-Scale-SQL implements an Orchestrated Test-Time Scaling strategy that synergistically combines three distinct perspectives: i) Internal Scaling via RL-enhanced Intrinsic Reasoning, ii) Sequential Scaling through Iterative Refinement, and iii) Parallel Scaling using Diverse Synthesis and Tournament Selection. Agentar-Scale-SQL is a general-purpose framework designed for easy adaptation to new databases and more powerful language models. Extensive experiments show that Agentar-Scale-SQL achieves SOTA performance on the BIRD benchmark, reaching 81.67% execution accuracy on the test set and ranking first on the official leaderboard, demonstrating an effective path toward human-level performance.",
+          "authors": [
+            "Pengfei Wang",
+            "Baolin Sun",
+            "Xuemei Dong",
+            "Yaxun Dai",
+            "Hong-Wei Yuan",
+            "Meng Chu",
+            "Yingqi Gao",
+            "Xiang Qi",
+            "Peng Zhang",
+            "Ying Yan"
+          ],
+          "canonical_id": "s2:9136dede3ca61768d3de56090c08b0164e015add",
+          "certificates": [
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 37,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2509.24403",
+          "fulltext": null,
+          "rrf_score": 0.04907255119545963,
+          "source_ids": {
+            "semantic_scholar": "9136dede3ca61768d3de56090c08b0164e015add"
+          },
+          "source_ranks": {
+            "semantic_scholar": 8
+          },
+          "title": "Agentar-Scale-SQL: Advancing Text-to-SQL through Orchestrated Test-Time Scaling",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/9136dede3ca61768d3de56090c08b0164e015add",
+          "venue": "arXiv.org",
+          "year": 2025
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(external tools)",
+            "text": "exclude papers that use external tools"
+          }
+        ],
+        "original_query": "Test-time scaling methods for language model reasoning that do not use external tools",
+        "topical_intent": "Test-time scaling methods for language model reasoning that do not use external tools"
+      },
+      "replay_url": "/v1/replay/run_20261127T015406Z_cbf3d759",
+      "run_id": "run_20261127T015406Z_cbf3d759",
+      "variant": "refine",
+      "warnings": []
+    },
+    "run_id": "pending_test-neg-03",
+    "variant": "refine"
+  },
+  "run_id": "run_20261127T015406Z_cbf3d759",
+  "saved_at": "2026-11-27T01:54:06.373126+00:00",
+  "sha256": "aecb99956eba0d1e9f1a31728103f1e64d227cc58df7eaa6307c92c6bbac2f11"
+}

@@ -1,0 +1,655 @@
+{
+  "per_query": {
+    "test-comp-01": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8851,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8851,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8092,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8972,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7068,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-02": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7579,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-03": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6112,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6112,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6112,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6337,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-comp-04": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5295,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5547,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5245,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8888,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.1192,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-emerging-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9371,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-emerging-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-meta-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5836,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-meta-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7844,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.0792,
+        "P@5": 0.0,
+        "QuerySuccess@5": 0.0
+      }
+    },
+    "test-meta-03": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.915,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8608,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-nav-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8556,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "MRR@10": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7351,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0,
+        "MRR@10": 1.0
+      }
+    },
+    "test-nav-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8524,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "MRR@10": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.2347,
+        "P@5": 0.4,
+        "QuerySuccess@5": 1.0,
+        "MRR@10": 0.2
+      }
+    },
+    "test-nav-03": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9581,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0,
+        "MRR@10": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7146,
+        "P@5": 0.6,
+        "QuerySuccess@5": 1.0,
+        "MRR@10": 1.0
+      }
+    },
+    "test-neg-01": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7045,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6781,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6004,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9581,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5996,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-02": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.7781,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8861,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-03": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8759,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9207,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-neg-04": {
+      "agent_baseline_abs": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6923,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_generic_fulltext": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6858,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "agent_refine": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.5369,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.6127,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.4804,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-simple-01": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.775,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8113,
+        "P@5": 0.8,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-simple-02": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 1.0,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-simple-03": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.924,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.8993,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    },
+    "test-simple-04": {
+      "asta": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9188,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      },
+      "scholar_A_natural": {
+        "returned": 10,
+        "unjudged_top10": 0,
+        "nDCG@10": 0.9552,
+        "P@5": 1.0,
+        "QuerySuccess@5": 1.0
+      }
+    }
+  },
+  "per_arm_mean": {
+    "agent_baseline_abs": {
+      "n": 8,
+      "nDCG@10": 0.7693,
+      "P@5": 0.875,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_generic_fulltext": {
+      "n": 8,
+      "nDCG@10": 0.8019,
+      "P@5": 0.875,
+      "QuerySuccess@5": 1.0
+    },
+    "agent_refine": {
+      "n": 8,
+      "nDCG@10": 0.7268,
+      "P@5": 0.85,
+      "QuerySuccess@5": 1.0
+    },
+    "asta": {
+      "n": 20,
+      "nDCG@10": 0.8694,
+      "P@5": 0.96,
+      "QuerySuccess@5": 1.0
+    },
+    "scholar_A_natural": {
+      "n": 20,
+      "nDCG@10": 0.7166,
+      "P@5": 0.83,
+      "QuerySuccess@5": 0.95
+    }
+  },
+  "note": "relevant = grade >= 2; nDCG gain 2^grade-1, ideal = judged pool of the query; point values only for rankings with no unjudged item in the top 10",
+  "common_query_means": {
+    "agent_baseline_abs|agent_generic_fulltext": {
+      "n": 8,
+      "nDCG@10": [
+        0.7693,
+        0.8019
+      ],
+      "P@5": [
+        0.875,
+        0.875
+      ]
+    },
+    "agent_baseline_abs|agent_refine": {
+      "n": 8,
+      "nDCG@10": [
+        0.7693,
+        0.7268
+      ],
+      "P@5": [
+        0.875,
+        0.85
+      ]
+    },
+    "agent_baseline_abs|asta": {
+      "n": 8,
+      "nDCG@10": [
+        0.7693,
+        0.8763
+      ],
+      "P@5": [
+        0.875,
+        1.0
+      ]
+    },
+    "agent_baseline_abs|scholar_A_natural": {
+      "n": 8,
+      "nDCG@10": [
+        0.7693,
+        0.6381
+      ],
+      "P@5": [
+        0.875,
+        0.875
+      ]
+    },
+    "agent_generic_fulltext|agent_refine": {
+      "n": 8,
+      "nDCG@10": [
+        0.8019,
+        0.7268
+      ],
+      "P@5": [
+        0.875,
+        0.85
+      ]
+    },
+    "agent_generic_fulltext|asta": {
+      "n": 8,
+      "nDCG@10": [
+        0.8019,
+        0.8763
+      ],
+      "P@5": [
+        0.875,
+        1.0
+      ]
+    },
+    "agent_generic_fulltext|scholar_A_natural": {
+      "n": 8,
+      "nDCG@10": [
+        0.8019,
+        0.6381
+      ],
+      "P@5": [
+        0.875,
+        0.875
+      ]
+    },
+    "agent_refine|asta": {
+      "n": 8,
+      "nDCG@10": [
+        0.7268,
+        0.8763
+      ],
+      "P@5": [
+        0.85,
+        1.0
+      ]
+    },
+    "agent_refine|scholar_A_natural": {
+      "n": 8,
+      "nDCG@10": [
+        0.7268,
+        0.6381
+      ],
+      "P@5": [
+        0.85,
+        0.875
+      ]
+    },
+    "asta|scholar_A_natural": {
+      "n": 20,
+      "nDCG@10": [
+        0.8694,
+        0.7166
+      ],
+      "P@5": [
+        0.96,
+        0.83
+      ]
+    }
+  },
+  "label_provenance": {
+    "label_files": [
+      "artifacts\\v5\\full_20261130\\primary\\ai_labels_reviewed.jsonl"
+    ],
+    "annotators": {
+      "gateway_qwen3.5:4b_pass1": 348,
+      "gateway_Qwen/Qwen3.8-Flash-Next-FP8_pass1": 68,
+      "ai_researcher_pass1": 24
+    },
+    "pool_pairs": 440,
+    "labeled_pairs": 440
+  }
+}

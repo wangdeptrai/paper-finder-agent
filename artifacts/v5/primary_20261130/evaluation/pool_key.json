@@ -1,0 +1,4371 @@
+[
+ {
+  "pair_id": "pair_1e32cc944f2f1ef3",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4416035709",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_60271eb7e838357f",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:8f3ea8408cc32c7d",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87074069319048f7",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:85e6502ffd3daaf5",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_40a8a37ea7630f76",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:938e4b67e6b20ad7",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_30f36882bd15dde5",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:72af338db34dd408",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e1aca5f45fdb06b0",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4400718310",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f680a7f2cfb47ff4",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4416354085",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_27103a871e419004",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:c74187fa9a572c64",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fa29a5d1517a2c78",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:8c788785bed1fe02",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_26452cc7d783afed",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4393161287",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_27088acf038fc2bf",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7240057817",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8aa28b200869935d",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4412396168",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_33584c163f947816",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:70a7cc2748671eae",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_02b0fbb8f98f4739",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:9dfdaef76a048f1f",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a1bc8d4f25e46096",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:8d4aba0c523c044e",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5,
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_271389e6d80e0281",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:27c38b00be1d3e61",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0836aec4e4db24e3",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4411490478",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9,
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3884ed948249c417",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:dcc24ec4e5e52eb7",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3,
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87f14ca68fa0e7b0",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7240038746",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ca0b68e28590511b",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:291832140",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b475187732c7d990",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:289132514",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_af1104bbb3280e3d",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:289734304",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c4c86782adccff6d",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:273798271",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_aae7cc229c09f865",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:4886be8cc9e05cce",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_98097612c2ad194e",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:f6fe0bfe56f11f72",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ca28353d52a55ab4",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:7c41aa7e1e6e8cd4",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6fbf172d7669f283",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4389761608",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7,
+   "asta": 1,
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e0b844ca9640d452",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:284982005",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8cccfd3ed13951fd",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:05eca0db0a9430b6",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3de247501d529371",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:f8689dbdc3292d71",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7ed0ad2a643792c0",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:e3e66c34add96c47",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cab94d6f3495c48f",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:88c933f08ae0ef52",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3e14f7aa8dfa4a86",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:292476754",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3f08d8c818c15257",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:d447b7453879ffc0",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d04a6f19a9aaa04a",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4391836235",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fd3fc6d74071c6b5",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:761b37ec939e8f15",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a8fd0d12f178f60e",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:1bcec5605f4ae126",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cf9eafdfac87ab82",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:e21cea9500b883cd",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f2cf918ee9f494df",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:769689e72dcf85de",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d2d34446a8a3666e",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:a5a2016bc73d8ae1",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_75cfba428408dabd",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:b5e15a669b3fdb9a",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ab13a6b33aa3bc61",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4410373790",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_75417415c3cabd5c",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:1c06e0aeb68fb77e",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28016313d6ab8227",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4388717471",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_51985ab32476abe2",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:9d95c45b3e957b16",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f0abfe4747373a0a",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:478e8aa3dba35696",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b55603b089a69e7a",
+  "query_id": "test-comp-04",
+  "canonical_id": "W3175737276",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4caaf90825ba948d",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4402683806",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4323156454d67ed1",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4389364446",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6d0ffc225f17bb95",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4389524085",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_14d5dac0b8dceb57",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4412945118",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a79521b3d406166f",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:8358944fc1b19b22",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2696ecbffb17dacc",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:fbd51e8e666eaf2e",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_86b515a1ef5597fd",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4400438459",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2ac09f7fd6aa9c27",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4416035220",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_41de3934e43fb8a0",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:a1b18190ea1e67d2",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8b655f9941e021c1",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:c1e34c4f69d3d2d3",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b670eb159f900dc5",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4413820841",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ef521c697388b2e8",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:f7a400fc5d17c336",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6ff77dec4af349d7",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:270b6104794b31ab",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ad356c1f6cbcda42",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:57a62901846f436f",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d2fdb30f8e069023",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W4411120014",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a86dc3273d8ba265",
+  "query_id": "test-emerging-01",
+  "canonical_id": "W7213563816",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_708cc97e530c9728",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:edbb0b79c9ebe9b7",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9b7ab1626813cc1c",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4383046637",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8f6ad611132486c3",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4404782604",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0fd9ff3d79de8e56",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4318149317",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_37d2b97e93eb2884",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4380033094",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9c2c2872ce4d8c33",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4401042803",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_341d64ea11e30777",
+  "query_id": "test-emerging-02",
+  "canonical_id": "title:8b3790e8f94371fe",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ba9bca928ba3096a",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4392745757",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ced11a985ef038d3",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4391272442",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7cfc9b637955e6bb",
+  "query_id": "test-emerging-02",
+  "canonical_id": "W4387561008",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0d0f8a7106164ed9",
+  "query_id": "test-emerging-02",
+  "canonical_id": "title:a99769939289edd8",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_153bf791345fe3fa",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4393063868",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6978c30501420b05",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4415797383",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e2e0e197e194c45c",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4412888759",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_872c4c09731104d2",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4411630291",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_89a5c01ad315fe6f",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4392181802",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7c8bcc29f23c224e",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4406840500",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fa88bbdd8b952142",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4391591395",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_467ac97979b2adb2",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4404783032",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_26371cc747692167",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4415796423",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b017da15771c4c4c",
+  "query_id": "test-meta-01",
+  "canonical_id": "W4401043273",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_be348d20d589928c",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4389520282",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87bd81ad9ea5e0f7",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:59baa31af9c8c867",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4df640aa2d3414ce",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4404781621",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2fb751ec75dd1a3a",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4389523991",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ac184cb45c8d6b94",
+  "query_id": "test-meta-02",
+  "canonical_id": "W7133230326",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5b1e72b221eae272",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4389523853",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6625ac13bf970efd",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4385571271",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2cf3ef4410fc79fe",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4392637287",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1df822f7c4e6c011",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4412944734",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_13cd3c2f6d146e07",
+  "query_id": "test-meta-02",
+  "canonical_id": "W4385327568",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4994252ae3530916",
+  "query_id": "test-meta-03",
+  "canonical_id": "W7125135101",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ba87a9c8386aa1a7",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4362598605",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d3483a9d26e89b0c",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4410027467",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7795c3a8b3289c33",
+  "query_id": "test-meta-03",
+  "canonical_id": "W7131788864",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28c4e7ffb4ab0906",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4392223203",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_11d2bceddf46d498",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4403882889",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_024f408ea67f8d14",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4390572883",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ed3cac8cb283ba04",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4400644218",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6bb70f9fdc3350c9",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4393065402",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dcd6e8ddf4ebea5e",
+  "query_id": "test-meta-03",
+  "canonical_id": "W4416034403",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e433b9270af634b9",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7167039892",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_40fe2ab3361b18b3",
+  "query_id": "test-nav-01",
+  "canonical_id": "W4417088765",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dc8ebffb29dab485",
+  "query_id": "test-nav-01",
+  "canonical_id": "W4412945469",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6e41207df5ea5dcd",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7124452165",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8cc5ea0dcb9d1dfc",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7239418615",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c5f318e3b74891e4",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7119519340",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ad7d3558c2b5878c",
+  "query_id": "test-nav-01",
+  "canonical_id": "W7237271079",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2fab0269adc3889d",
+  "query_id": "test-nav-01",
+  "canonical_id": "W4414757182",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4bfd64e3be65b161",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4385642073",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_740715ead221f341",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7168699618",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {
+   "agent_refine": [
+    6
+   ]
+  },
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e6722f5cd32f413d",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4385474629",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f39330236f33ba79",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:4770c9bd345d18ec",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_eabf5b649b59c411",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4407785632",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f832798c3a5a4039",
+  "query_id": "test-nav-02",
+  "canonical_id": "W3036613886",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a2b12bfd80c3658f",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7134852721",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d3801f16b52239be",
+  "query_id": "test-nav-02",
+  "canonical_id": "W7167095785",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5db46a658c126073",
+  "query_id": "test-nav-02",
+  "canonical_id": "W4415238847",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dc7024025491ae15",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7214768031",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_570f4ac87f3ed7ea",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4410086438",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7ca13946d836f59a",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7167926119",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9aea8dae73366344",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7239364651",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0ae39f40dadc84b8",
+  "query_id": "test-nav-03",
+  "canonical_id": "W3101682885",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_267593be5a821d55",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4416033698",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2a801d300577ffba",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7127183522",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b1bcbe7fb015ac7b",
+  "query_id": "test-nav-03",
+  "canonical_id": "W7212514115",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e7e6e5e2d5bc97a6",
+  "query_id": "test-nav-03",
+  "canonical_id": "W4411113018",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ae50a5758730af2b",
+  "query_id": "test-nav-03",
+  "canonical_id": "W2964068236",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4a402cb3fc70ad86",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:0275b7e539554026",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9c840ee3f8f15032",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:285300242",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_930dabeb8405d7e6",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:2cce18b73f485255",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2a6bc3715eda0247",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:271544398",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d10043141db59780",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:4ca0743eed929984",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2,
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7eda110289599d12",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:261884730",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7db8de6019334fd6",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:8850952f0c13fde4",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_67479aa32d8e3699",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:115b69557d9dd405",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_619f76c65dff8dc4",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:293802641",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0073fb76b3aacc45",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:af65c511baf57470",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1821115a2e59f9ca",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:c691dad81a71279e",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9cf2ab570e7716e3",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:af58e8156cd790b2",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3,
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7fca5f9c1dac75d4",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:0ce06ae7a9c79fd9",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fd537fcdbb561240",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:dabb9adae0b99530",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_14f654f122dd866e",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:0c8ff859aa6b2951",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c01db4db352d933b",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:ac1207583dee277b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0b8cb23d7a86fc50",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:261d6e08df0f88db",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7a3d5b77f1a1af0a",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:39eba86b05fa3271",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1,
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_618a1e5fb8547e2a",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:1d0aeba70e5c0be7",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a4ef1e847eb5124f",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:02a2b12f3e9c1ea6",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_008b47a2064313c5",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:6dc99bd2e11013ee",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e85d7157ef9fa3c4",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:278899888",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_b396e87e89bb6e37",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:281411574",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_03c1c91aa8eb18f5",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:6b1f5cb13caad81e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_165f9c711d25c6ae",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:267412619",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_aec1a69b0197354f",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:268307466",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_999850511b15564f",
+  "query_id": "test-neg-01",
+  "canonical_id": "W4415795341",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f14710df666f2f67",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:157a65e4d68492bd",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ac452446e83399a8",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:be0aa0eaa87ce6ca",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_64b49807666c0190",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:376c6e438f268bf1",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8b4f73446164b57b",
+  "query_id": "test-neg-02",
+  "canonical_id": "W4385572439",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0102bb0ef7db8e89",
+  "query_id": "test-neg-02",
+  "canonical_id": "W2970728484",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a2cc5d22b8872431",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:007b566402b69e25",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_336d9e347428d747",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:964b6624d02410aa",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_00c84ecf549117d3",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:5a0f8454165c41d6",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_14aef21aa5794b6a",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:c4477aef8b286783",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0f290d21d7e4b33e",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:2cb088cf60bfc7e7",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1ef1a5c5e3386ffb",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:a240ee4e041dde0e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4ed56d6a62eacb0d",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:8ca8888bfdfd32a1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_86498865958e4998",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:0bb2ea43d60eacfc",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1c978169d4189a6b",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:410118043ae4018a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2a13f0e8a83185ed",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:2b0e4c7dd791a090",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e9178f26be76a3e7",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417423158",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5499bfb27fb3c457",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:282203612",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ad6e444e8f31b97d",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:276421903",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_280cdcd5ca7342ff",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:247595263",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5c94a1ce6da6afa6",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:258762525",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_aa5f8d54557fb443",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:435879bffa107598",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3,
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_127eeb9e17c342ee",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:274656414",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c8712ec8dbc74eb9",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:570c7843019d229e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fcd254eb004b2321",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:41514014df9e8d62",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_01a65b77153d1136",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417228645",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cf83c34988927bc7",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:245345bf031b33c1",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f9a7aa5bcb6c313f",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:c71679c43ecf3657",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a5d79cd3a9db618f",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:af6aa69c495f0e1f",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e0bd83dc37462c96",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:278498044",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_91971cd418436470",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417305769",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8525ab8696d70ac9",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4415309321",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28e17377d38e72bc",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4415068197",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_bb44ef24a5dc58fc",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:282139693",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_888a154b14b13dbf",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:271719990",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_658006ec5e4ef7d0",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:7479e92700615d2c",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4,
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f4f0e3dac40703b5",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:2b52b5ce2ef659c1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4fa8ac44677b972b",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:eabfa32a09672f29",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9fde21306e0e6fca",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:715bab9f1b124031",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87e56926c560da5c",
+  "query_id": "test-neg-04",
+  "canonical_id": "W1585544831",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4008553a378b05dc",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4214810114",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c1722b44a52ea7fd",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:370ce2d0861862d3",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ebe2aca1bc7b4704",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4400566869",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_deabbe580fd628cb",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4225686885",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6c1d4da2cf2999aa",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4387426902",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_770fcd2cca5c8349",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:bf41b1ed6c587395",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3dba56b004a50907",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:50ef4c27d422c036",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6ee8d74d788e9f46",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4280520394",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f9abe83db7c03097",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:505bb53ab9c1d3dd",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1f4a79b5a9bf4884",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:6a479a7825f586fd",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_937fc3d45da95dcb",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:280017020",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2d04b10c0613a34a",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:03edcf946164177f",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5,
+   "asta": 5,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2c1eb8e7791b1a5f",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:257557820",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_77f9be9cada8fe59",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:268248107",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_54926c0b614e2f4e",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:fb363678d65500d2",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e56d2748b28b5eae",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:4a1efed53d063469",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7e685d7c7932bcd5",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:29985a3e576aab85",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7f1ac6da7e40d48d",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:265351856",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fb60a7acfc824611",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:268351309",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1e8418d41855cbeb",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:1d6578ee22d4f939",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1,
+   "asta": 7,
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5e2394b8a8312188",
+  "query_id": "test-simple-01",
+  "canonical_id": "W4402670429",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6b4e5048d43f6469",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:3eb518ccb47cca2a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0512b13b7822f667",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:314c2dff8817ca6e",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_79f0ca7f48239a4d",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:4d50b4e9ab703db0",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c0834e3115bab37c",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:265067168",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8a205907b71335cf",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:1f028d330b0d1aa5",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3,
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_46dedb9e143e21a5",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:264350686",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0ccc1a71673a60f2",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:c396dd08f1633915",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4ca74be186589cf4",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:267412532",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_501274bd79f9159c",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:6aafe793f86ea3fc",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9fe2bfee2ba6ab6a",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:d4c3364a2f7147d1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_378c2bdfae67a2c4",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:276885317",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_876d7f484665b8b0",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3169369929",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4,
+   "asta": 1,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1453b5f2fafe0b45",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:264935666",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28d25c028787ca1a",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3203385474",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_90ed8f3d4b1adf96",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:e2ddaed78dcb7373",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1,
+   "asta": 4,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e3d63287a708e244",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:259370570",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_149179b543434367",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:4b718e6bfdab8d96",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e139eeca64f62b2e",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:237371890",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3,
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a5cb3708c8f24673",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3114901634",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0b457395d28f934b",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:59599823",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_55a52e5fbde6d05a",
+  "query_id": "test-simple-02",
+  "canonical_id": "W2953887001",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1f11ac4718845e2f",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:b296c3abc7aeb85e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2d70acfa268cbf44",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:ee77a69eee419a7b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0adef3e59d98ffc2",
+  "query_id": "test-simple-02",
+  "canonical_id": "W3029357778",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5af124f97e0a8be8",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:237485544",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f6cbf3db806042f7",
+  "query_id": "test-simple-02",
+  "canonical_id": "W4412887109",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c3b0a9c0552e9f81",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:93f1035e77ee1a97",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dbd67be8ef6575a0",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:dd0bfdccfb4a1db8",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e05578c7d52f5d1b",
+  "query_id": "test-simple-02",
+  "canonical_id": "W7224525670",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e417d3c8328a5549",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:bfde695b3a0ec7a9",
+  "seen_in_arms": [
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3,
+   "asta": 8,
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dc8fdbabae6e9e2d",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:222310761",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3f30455f67d6bc4c",
+  "query_id": "test-simple-02",
+  "canonical_id": "W4285077564",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_05dc15f4542edfb9",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:914473dc3ea2c49a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_feccfcd6a2be6724",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:5448e6d238738e49",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87f465b869a90fcd",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:ab8ac808e9ae2482",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d20d606ab3ecf832",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:8d77466e9b708ccd",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_eb8d5abdf3487952",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:5209d4398dcd83e8",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5502d0bbdbb55a8a",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:a6ad8c2ac02f4de6",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_00844952eac40c52",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:88f606494a558683",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_93e2b60b384af3b5",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:6b56aa05a58d8ecd",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8db44c2168d124c3",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:49cda638491a0266",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a4f030365a27a983",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:160682bc1531be82",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_07deb1e422b33b44",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:8623c3903fb5af5f",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7edf2429c42aab46",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:95c577388487b1c9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5f7dc82388191e04",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:bcd211fa0a94cbba",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c9c754aa9a7bf1a4",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:73fdc3585de78526",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_11464583611b49bf",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4407881031",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2c7fdc9584d9f6a6",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4411892026",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a4f2332081c01b7b",
+  "query_id": "test-simple-03",
+  "canonical_id": "W4406207083",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b31b961f8a581d89",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:acdb6ac52decd647",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_42d2aeecaefbe9fa",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4386839807",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a703b4cd87a2e0cf",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:e2507ebba3bd6cc9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e44a3fdab9069bca",
+  "query_id": "test-simple-04",
+  "canonical_id": "W7152016394",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2ce33e5ad9f4f652",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:512a5fb5e11ec52c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d642abad2f10ce2b",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:50f4b10de8fb0193",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2dbedf9d707060de",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:6de776fbe3d4d06b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a7c44f7e454444a0",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:7fadc0ecba2e4272",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ee7b1e596649de8c",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:f5dc7bf18ba6bc45",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a20e0938425f67c4",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4406458100",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e15b66f52dc931a7",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:9587db3f15b474c9",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dd10ff62373ac140",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:184c9f716c3b266c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ed9d9b02824b10e3",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:d89bb2107233efce",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a6e2b3d7815d9f25",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:17ba035b439c305f",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c45f38c50e90a235",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:bd1f529533b6171e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_205f4d6323041e22",
+  "query_id": "test-simple-04",
+  "canonical_id": "W4417262486",
+  "seen_in_arms": [
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 2,
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cdf9c95eea5669e4",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:867521c6a08fc0f0",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9e3a72bceec2fd3c",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:0dab4ef1d83fefb5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4c1d77691cedb05f",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:96b1bbe9bbba3886",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_23324792e8703070",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:dc64e54dbbd5e10d",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_refine": false
+  }
+ }
+]

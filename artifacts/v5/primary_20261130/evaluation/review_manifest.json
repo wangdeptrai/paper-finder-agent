@@ -1,0 +1,14 @@
+{
+  "created_local_date": "2026-11-30",
+  "pool_file": "pool_blinded_ready.jsonl",
+  "pool_sha256": "e75b20bed28081aa1df1a40843acab066077ed7d8eef54fa435c422d19e15bbc",
+  "draft_file": "ai_labels_for_owner_review.jsonl",
+  "draft_sha256": "0b5ac2017c063e5b3111d15f61894a84eed3cc64d8d225d36f872ac5b6c7f2b8",
+  "pool_pairs": 287,
+  "inherited_owner_reviewed_ai_labels": 136,
+  "new_ai_suggestions": 131,
+  "new_ai_unresolved": 20,
+  "new_asserted_states_downgraded_for_invalid_quote": 64,
+  "abstracts_present": 272,
+  "status": "AI draft for item-level owner review; not a human gold set"
+}

@@ -1,0 +1,59 @@
+{
+  "n_sampled": 100,
+  "n_scored": 100,
+  "seed": 20261202,
+  "all": {
+    "n": 100,
+    "recall@5": {
+      "mean": 0.115,
+      "bootstrap_95": [
+        0.06,
+        0.18
+      ]
+    },
+    "recall@20": {
+      "mean": 0.145,
+      "bootstrap_95": [
+        0.08,
+        0.215
+      ]
+    },
+    "degraded_provider_queries": 40
+  },
+  "specificity_1": {
+    "n": 74,
+    "recall@5": {
+      "mean": 0.115,
+      "bootstrap_95": [
+        0.047,
+        0.189
+      ]
+    },
+    "recall@20": {
+      "mean": 0.128,
+      "bootstrap_95": [
+        0.061,
+        0.209
+      ]
+    },
+    "degraded_provider_queries": 32
+  },
+  "specificity_0": {
+    "n": 26,
+    "recall@5": {
+      "mean": 0.115,
+      "bootstrap_95": [
+        0.0,
+        0.269
+      ]
+    },
+    "recall@20": {
+      "mean": 0.192,
+      "bootstrap_95": [
+        0.038,
+        0.346
+      ]
+    },
+    "degraded_provider_queries": 8
+  }
+}

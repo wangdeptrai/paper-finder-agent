@@ -1,0 +1,628 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 13578,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-simple-03",
+    "response": {
+      "action_trace": [
+        {
+          "action": "read_deeper",
+          "candidate_ids": [
+            "oa:W4406207083"
+          ],
+          "eval_tokens": 0,
+          "fulltexts_opened": 0,
+          "model_calls": 0,
+          "passages_judged": 0,
+          "reason": "inspected accessible full text; exclusion unresolved"
+        }
+      ],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 13578,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Deploying local AI models, such as Large Language Models (LLMs), to edge devices can substantially enhance devices’ independent capabilities, alleviate the server’s burden, and lower the response time. Owing to these tremendous potentials, many big tech companies have been actively promoting edge LLM evolution and released several lightweight Small Language Models (SLMs) to bridge this gap. However, SLMs currently only work well on limited real-world applications. We still have huge motivations to deploy more powerful (larger-scale) AI models on edge devices and enhance their smartness level. Unlike the conventional approaches for AI model compression, we investigate from activation sparsity. The activation sparsity method is orthogonal and combinable with existing techniques to maximize compression rate while maintaining great accuracy. According to statistics of open-source LLMs, their Feed-Forward Network (FFN) components typically comprise a large proportion of parameters (around $\\tfrac{2}{3}$). This internal feature ensures that our FFN optimizations would have a better chance of achieving effective compression. Moreover, our findings are beneficial to general LLMs and are not restricted to ReLU-based models.This work systematically investigates the tradeoff between enforcing activation sparsity and perplexity (accuracy) on state-of-the-art LLMs. Our empirical analysis demonstrates that we can obtain around 50% of main memory and computing reductions for critical FFN components with negligible accuracy degradation. This extra 50% sparsity does not naturally exist in the current LLMs, which require tuning LLMs’ activation outputs by injecting zero-enforcing thresholds. To obtain the benefits of activation sparsity, we provide a guideline for the system architect for LLM prediction and prefetching. Moreover, we further verified the predictability of activation patterns in recent LLMs. The success prediction allows the system to prefetch the necessary weights while omitting the inactive ones and their successors (compress models from the memory’s perspective), therefore lowering cache/memory pollution and reducing LLM execution time on resource-constraint edge devices.",
+          "authors": [
+            "Nobel Dhar",
+            "Bo-Bin Deng",
+            "Md Romyull Islam",
+            "Kazi Fahim Ahmad Nasif",
+            "Liang Zhao",
+            "Kun Suo"
+          ],
+          "canonical_id": "s2:f384f1ff1c04004e4704bb6a519638fcd0134fed",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "The success prediction allows the system to prefetch the necessary weights while omitting the inactive ones and their successors (compress models from the memory’s perspective), therefore lowering cache/memory pollution and reducing LLM execution time on resource-constraint edge devices.",
+                "original_quote": "The success prediction allows the system to prefetch the necessary weights while omitting the inactive ones and their successors (compress models from the memory’s perspective), therefore lowering cache/memory pollution and reducing LLM execution time on resource-constraint edge devices.",
+                "page": null,
+                "quote": "The success prediction allows the system to prefetch the necessary weights while omitting the inactive ones and their successors (compress models from the memory’s perspective), therefore lowering cache/memory pollution and reducing LLM execution time on resource-constraint edge devices.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/f384f1ff1c04004e4704bb6a519638fcd0134fed",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes activation-sparsity-based compression of LLMs and its effect on reducing memory/cache pollution and execution time on resource-constrained edge devices.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 4,
+          "doctype": "JournalArticle",
+          "doi": "10.1109/IPCCC59868.2024.10850382",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2412.12178",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07394412321609786,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4406861234",
+            "semantic_scholar": "f384f1ff1c04004e4704bb6a519638fcd0134fed"
+          },
+          "source_ranks": {
+            "openalex": 7,
+            "semantic_scholar": 8
+          },
+          "title": "Activation Sparsity Opportunities for Compressing General Large Language Models",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/f384f1ff1c04004e4704bb6a519638fcd0134fed",
+          "venue": "IEEE International Performance, Computing, and Communications Conference",
+          "year": 2024
+        },
+        {
+          "abstract": "Large Language Models (LLMs) present significant challenges for deployment in energy-constrained environments due to their large model sizes and high inference latency. Spiking Neural Networks (SNNs), inspired by the sparse event-driven neural processing and energy-efficient information transmission in the brain, offer a promising alternative for achieving low-power computing. Integrating the event-driven efficiency of spiking neurons with the advanced capabilities of LLMs represents a promising direction for power-efficient LLMs. This work specifically delves into the design of compressed spiking LLMs. Here, we revisit spatial and temporal pruning from the perspective of SNNs and propose a novel spatio-temporal pruning framework for Spiking LLMs to optimize computational efficiency while preserving high performance. Our spatial pruning technique reduces the number of active neurons and attention heads, effectively lowering the computational complexity of the model. Meanwhile, temporal pruning minimizes inference latency by dynamically adjusting the number of timesteps required for different layers. By combining these approaches with other compression techniques, we present the first work in the domain of Spiking LLMs to jointly explore spatial pruning, temporal pruning, extreme quantization and knowledge distillation strategies. Extensive experimental evaluation of our proposed framework for SpikingBERT on the large-scale GLUE benchmark demonstrates the efficacy of our approach in terms of computational operations and inference latency. Our approach offers a compelling solution for real-time, low-power natural language processing applications, making Spiking LLMs more practical for deployment on edge devices and in power-constrained settings.",
+          "authors": [
+            "Yi Jiang",
+            "Malyaban Bal",
+            "Brian Matejek",
+            "Susmit Jha",
+            "Adam D. Cobb",
+            "Abhronil Sengupta"
+          ],
+          "canonical_id": "s2:5eac6e78574a65b9ce4484ef32e7a57e52313358",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "By combining these approaches with other compression techniques, we present the first work in the domain of Spiking LLMs to jointly explore spatial pruning, temporal pruning, extreme quantization and knowledge distillation strategies. Extensive experimental evaluation of our proposed framework for SpikingBERT on the large-scale GLUE benchmark demonstrates the efficacy of our approach in terms of computational operations and inference latency. Our approach offers a compelling solution for real-time, low-power natural language processing applications, making Spiking LLMs more practical for deployment on edge devices and in power-constrained settings.",
+                "original_quote": "By combining these approaches with other compression techniques, we present the first work in the domain of Spiking LLMs to jointly explore spatial pruning, temporal pruning, extreme quantization and knowledge distillation strategies. Extensive experimental evaluation of our proposed framework for SpikingBERT on the large-scale GLUE benchmark demonstrates the efficacy of our approach in terms of computational operations and inference latency. Our approach offers a compelling solution for real-time, low-power natural language processing applications, making Spiking LLMs more practical for deployment on edge devices and in power-constrained settings.",
+                "page": null,
+                "quote": "By combining these approaches with other compression techniques, we present the first work in the domain of Spiking LLMs to jointly explore spatial pruning, temporal pruning, extreme quantization and knowledge distillation strategies. Extensive experimental evaluation of our proposed framework for SpikingBERT on the large-scale GLUE benchmark demonstrates the efficacy of our approach in terms of computational operations and inference latency. Our approach offers a compelling solution for real-time, low-power natural language processing applications, making Spiking LLMs more practical for deployment on edge devices and in power-constrained settings.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/5eac6e78574a65b9ce4484ef32e7a57e52313358",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes compression techniques for spiking large language models, including spatial pruning, temporal pruning, extreme quantization, and knowledge distillation, and states that the approach makes Spiking LLMs more practical for deployment on edge devices and in power-constrained settings.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2508.20122",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2508.20122",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07089431649058982,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4414430426",
+            "semantic_scholar": "5eac6e78574a65b9ce4484ef32e7a57e52313358"
+          },
+          "source_ranks": {
+            "openalex": 10,
+            "semantic_scholar": 15
+          },
+          "title": "Spatio-Temporal Pruning for Compressed Spiking Large Language Models",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/5eac6e78574a65b9ce4484ef32e7a57e52313358",
+          "venue": "arXiv.org",
+          "year": 2025
+        },
+        {
+          "abstract": "Large Language Models (LLMs) deliver exceptional performance across natural language tasks but demand substantial computational resources, limiting their deployment on resource-constrained edge devices. Existing compression techniques, such as quantization and pruning, often degrade critical linguistic properties and lack formal guarantees for preserving model behavior. We propose TOGGLE (Temporal Logic-Guided Large Language Model Compression), a novel framework that leverages Signal Temporal Logic (STL) to formally specify and enforce linguistic properties during compression. TOGGLE employs an STL robustness-guided Bayesian optimization to systematically explore layer-wise quantization and pruning configurations, generating compressed models that formally satisfy specified linguistic constraints without re-training or fine-tuning. Evaluating TOGGLE on four LLM architectures (GPT-2, DeepSeek-V2 7B, LLaMA 3 8B, and Mistral 7B), we achieve up to 3.3× reduction in computational costs (FLOPs) and up to a 68.8% reduction in model size while satisfying all linguistic properties. TOGGLE represents the first integration of formal methods into LLM compression, enabling efficient, verifiable deployment of LLMs on edge hardware.",
+          "authors": [
+            "Khurram Khalil",
+            "K. A. Hoque"
+          ],
+          "canonical_id": "s2:b588fe1b5f537122f6ed938978ca4771e91f3802",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "TOGGLE represents the first integration of formal methods into LLM compression, enabling efficient, verifiable deployment of LLMs on edge hardware.",
+                "original_quote": "TOGGLE represents the first integration of formal methods into LLM compression, enabling efficient, verifiable deployment of LLMs on edge hardware.",
+                "page": null,
+                "quote": "TOGGLE represents the first integration of formal methods into LLM compression, enabling efficient, verifiable deployment of LLMs on edge hardware.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/b588fe1b5f537122f6ed938978ca4771e91f3802",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a framework for large language model compression aimed at efficient deployment on edge hardware, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "JournalArticle",
+          "doi": "10.1109/ICCAD66269.2025.11240962",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2512.16855",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06829069457208076,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4416429571",
+            "semantic_scholar": "b588fe1b5f537122f6ed938978ca4771e91f3802"
+          },
+          "source_ranks": {
+            "openalex": 19,
+            "semantic_scholar": 10
+          },
+          "title": "TOGGLE: Temporal Logic-Guided Large Language Model Compression for Edge",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/b588fe1b5f537122f6ed938978ca4771e91f3802",
+          "venue": "2025 IEEE/ACM International Conference On Computer Aided Design (ICCAD)",
+          "year": 2025
+        },
+        {
+          "abstract": "Since the release of GPT2-1.5B in 2019, the large language models (LLMs) have evolved from specialized deep models to versatile foundation models. While demonstrating remarkable zero-shot ability, the LLMs still require fine-tuning on local datasets and substantial memory for deployment over the network edges. Traditional first-order fine-tuning techniques require significant GPU memory that exceeds the capacity of mainstream hardware. Besides, the LLMs have been expanded beyond text generation to create images, audio, video, and multi-modal content, necessitating careful investigation of efficient deployment strategies for large-scale foundation models. In response to these challenges, model fine-tuning and model-compression techniques have been developed to support the sustainable growth of LLMs by reducing both operational and capital expenditures. In this work, we provide a comprehensive overview of prevalent memory-efficient fine-tuning methods for deployment at the network edge. We also review state-of-the-art literature on model compression, offering insights into the deployment of LLMs at network edges.",
+          "authors": [
+            "Yanjie Dong",
+            "Haijun Zhang",
+            "Chengming Li",
+            "Song Guo",
+            "Victor C. M. Leung",
+            "Xiping Hu"
+          ],
+          "canonical_id": "oa:W4417248842",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We also review state-of-the-art literature on model compression, offering insights into the deployment of LLMs at network edges.",
+                "original_quote": "We also review state-of-the-art literature on model compression, offering insights into the deployment of LLMs at network edges.",
+                "page": null,
+                "quote": "We also review state-of-the-art literature on model compression, offering insights into the deployment of LLMs at network edges.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4417248842",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly states that the work reviews model compression literature and offers insights into deploying LLMs at network edges, directly matching the query about compression techniques for edge deployment.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 28,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1109/mcom.001.2400602",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2408.10691",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.061400922588062894,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4417248842"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Fine-Tuning and Deploying Large Language Models Over Edges: Issues and Approaches",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4417248842",
+          "venue": "IEEE Communications Magazine",
+          "year": 2025
+        },
+        {
+          "abstract": "The prohibitive sizes of Large Language Models (LLMs) today make it difficult to deploy them on memory-constrained edge devices. This work introduces $\\rm CALDERA$ -- a new post-training LLM compression algorithm that harnesses the inherent low-rank structure of a weight matrix $\\mathbf{W}$ by approximating it via a low-rank, low-precision decomposition as $\\mathbf{W} \\approx \\mathbf{Q} + \\mathbf{L}\\mathbf{R}$. Here, $\\mathbf{L}$ and $\\mathbf{R}$ are low rank factors, and the entries of $\\mathbf{Q}$, $\\mathbf{L}$ and $\\mathbf{R}$ are quantized. The model is compressed by substituting each layer with its $\\mathbf{Q} + \\mathbf{L}\\mathbf{R}$ decomposition, and the zero-shot performance of the compressed model is evaluated. Additionally, $\\mathbf{L}$ and $\\mathbf{R}$ are readily amenable to low-rank adaptation, consequently enhancing the zero-shot performance. $\\rm CALDERA$ obtains this decomposition by formulating it as an optimization problem $\\min_{\\mathbf{Q},\\mathbf{L},\\mathbf{R}}\\lVert(\\mathbf{Q} + \\mathbf{L}\\mathbf{R} - \\mathbf{W})\\mathbf{X}^\\top\\rVert_{\\rm F}^2$, where $\\mathbf{X}$ is the calibration data, and $\\mathbf{Q}, \\mathbf{L}, \\mathbf{R}$ are constrained to be representable using low-precision formats. Theoretical upper bounds on the approximation error of $\\rm CALDERA$ are established using a rank-constrained regression framework, and the tradeoff between compression ratio and model performance is studied by analyzing the impact of target rank and quantization bit budget. Results illustrate that compressing LlaMa-$2$ $7$B/$13B$/$70$B and LlaMa-$3$ $8$B models using $\\rm CALDERA$ outperforms existing post-training LLM compression techniques in the regime of less than $2.5$ bits per parameter. The implementation is available at: https://github.com/pilancilab/caldera.",
+          "authors": [
+            "Rajarshi Saha",
+            "Naomi Sagan",
+            "Varun Srivastava",
+            "Andrea J. Goldsmith",
+            "Mert Pilancı"
+          ],
+          "canonical_id": "oa:W4415796567",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "The prohibitive sizes of Large Language Models (LLMs) today make it difficult to deploy them on memory-constrained edge devices.",
+                "original_quote": "The prohibitive sizes of Large Language Models (LLMs) today make it difficult to deploy them on memory-constrained edge devices.",
+                "page": null,
+                "quote": "The prohibitive sizes of Large Language Models (LLMs) today make it difficult to deploy them on memory-constrained edge devices.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4415796567",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes a post-training compression algorithm for large language models intended for memory-constrained edge devices, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 99,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.52202/079017-2823",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.52202/079017-2823",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05884822845055527,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415796567"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "Compressing Large Language Models using Low Rank and Low Precision Decomposition",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4415796567",
+          "venue": "neural information processing systems",
+          "year": 2024
+        },
+        {
+          "abstract": "Deploying large language models (LLMs) in edge computing environments is an emerging challenge at the intersection of AI and distributed systems. Running LLMs directly on edge devices can greatly reduce latency and improve privacy, enabling real-time intelligent applications without constant cloud connectivity. However, modern LLMs often consist of billions of parameters and require tens of gigabytes of memory and massive compute power, far exceeding what typical edge hardware can provide. In this paper, we present a comprehensive approach to optimize LLM deployment in edge computing environments by combining four existing classes of optimisation techniques: model compression, quantization, distributed inference, and federated learning, in a unified framework. Our insight is that a holistic combination of these techniques is necessary to successfully deploy LLMs in practical edge settings. We also provide new algorithmic solutions and empirical data to advance the state of the art.",
+          "authors": [
+            "Raghavan Krishnasamy Lakshmana Perumal"
+          ],
+          "canonical_id": "oa:W4409115598",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this paper, we present a comprehensive approach to optimize LLM deployment in edge computing environments by combining four existing classes of optimisation techniques: model compression, quantization, distributed inference, and federated learning, in a unified framework.",
+                "original_quote": "In this paper, we present a comprehensive approach to optimize LLM deployment in edge computing environments by combining four existing classes of optimisation techniques: model compression, quantization, distributed inference, and federated learning, in a unified framework.",
+                "page": null,
+                "quote": "In this paper, we present a comprehensive approach to optimize LLM deployment in edge computing environments by combining four existing classes of optimisation techniques: model compression, quantization, distributed inference, and federated learning, in a unified framework.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4409115598",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes optimizing large language model deployment in edge computing environments using model compression and related techniques, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "article",
+          "doi": "https://doi.org/10.30574/ijsra.2025.14.3.0912",
+          "fulltext": {
+            "oa_url": "https://ijsra.net/sites/default/files/fulltext_pdf/IJSRA-2025-0912.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05519422423312052,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4409115598"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "Optimizing Large Language Model Deployment in Edge Computing Environments",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4409115598",
+          "venue": "International Journal of Science and Research Archive",
+          "year": 2025
+        },
+        {
+          "abstract": "Multimodal large language models have revolutionized AI research and industry, paving the way toward the next milestone. However, their large sizes and high computational costs restrict deployment to cloud servers, limiting use in mobile, offline, energy-sensitive, or privacy-critical scenarios. We present MiniCPM-V, efficient models for edge devices that integrate advancements in architecture, training, and data. The 8B model outperforms GPT-4V, Gemini Pro, and Claude 3 across 11 public benchmarks, processes high-resolution images at any aspect ratio, achieves robust optical character recognition, exhibits low hallucination rates, and supports over 30 languages while running efficiently on mobile phones. This progress reflects a broader trend: The sizes for high-performing models are rapidly decreasing alongside growing edge computation capacity, enabling advanced multimodal models to operate locally on consumer hardware. Such developments unlock applications across diverse real-world scenarios, from enhanced mobile AI to privacy-preserving solutions, marking a critical step toward democratizing powerful multimodal intelligence.",
+          "authors": [
+            "Yuan Yao",
+            "Tianyu Yu",
+            "Ao Zhang",
+            "Chongyi Wang",
+            "Junbo Cui",
+            "Hongji Zhu",
+            "Tianchi Cai",
+            "Chi Chen",
+            "Haoyu Li",
+            "Weilin Zhao",
+            "Zhihui He",
+            "Qianyu Chen",
+            "Ronghua Zhou",
+            "Zhensheng Zou",
+            "Haoye Zhang",
+            "Shengding Hu",
+            "Zhi Zheng",
+            "Jie Zhou",
+            "Jie Cai",
+            "Han Xu",
+            "Guoyang Zeng",
+            "Dahai Li",
+            "Zhiyuan Liu",
+            "Maosong Sun"
+          ],
+          "canonical_id": "oa:W4411892026",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "We present MiniCPM-V, efficient models for edge devices that integrate advancements in architecture, training, and data.",
+                "original_quote": "We present MiniCPM-V, efficient models for edge devices that integrate advancements in architecture, training, and data.",
+                "page": null,
+                "quote": "We present MiniCPM-V, efficient models for edge devices that integrate advancements in architecture, training, and data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4411892026",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates the paper presents efficient multimodal large language models for edge devices and discusses reducing model size for local deployment, but it does not explicitly state that the paper is about compression techniques such as quantization, pruning, distillation, or other model compression methods. Therefore the abstract is insufficient to confirm the positive constraint.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 103,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1038/s41467-025-61040-5",
+          "fulltext": {
+            "oa_url": "https://www.nature.com/articles/s41467-025-61040-5.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.057376428042955785,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411892026"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "Efficient GPT-4V level multimodal large language model for deployment on edge devices",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4411892026",
+          "venue": "Nature Communications",
+          "year": 2025
+        },
+        {
+          "abstract": "On-device large language models (LLMs), referring to running LLMs on edge devices, have raised considerable interest since they are more cost-effective, latency-efficient, and privacy-preserving compared with the cloud paradigm. Nonetheless, the performance of on-device LLMs is intrinsically constrained by resource limitations on edge devices. Sitting between cloud and on-device AI, mobile edge intelligence (MEI) presents a viable solution by provisioning AI capabilities at the edge of mobile networks. This article provides a contemporary survey on harnessing MEI for LLMs. We begin by illustrating several killer applications to demonstrate the urgent need for deploying LLMs at the network edge. Next, we present the preliminaries of LLMs and MEI, followed by resource-efficient LLM techniques. We then present an architectural overview of MEI for LLMs (MEI4LLM), outlining its core components and how it supports the deployment of LLMs. Subsequently, we delve into various aspects of MEI4LLM, extensively covering edge LLM caching and delivery, edge LLM training, and edge LLM inference. Finally, we identify future research opportunities. We hope this article inspires researchers in the field to leverage mobile edge computing to facilitate LLM deployment, thereby unleashing the potential of LLMs across various privacy-and delay-sensitive applications.",
+          "authors": [
+            "Guanqiao Qu",
+            "Qiyuan Chen",
+            "Wei Wei",
+            "Zheng Lin",
+            "Xianhao Chen",
+            "Kaibin Huang"
+          ],
+          "canonical_id": "oa:W4406207083",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Next, we present the preliminaries of LLMs and MEI, followed by resource-efficient LLM techniques.",
+                "original_quote": "Next, we present the preliminaries of LLMs and MEI, followed by resource-efficient LLM techniques.",
+                "page": null,
+                "quote": "Next, we present the preliminaries of LLMs and MEI, followed by resource-efficient LLM techniques.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4406207083",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates the paper covers resource-efficient LLM techniques and deployment of LLMs at the network edge, but it does not explicitly mention compression techniques, so the abstract is insufficient to confirm the specific constraint.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 504,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1109/comst.2025.3527641",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.36227/techrxiv.172115025.57884352/v1",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05417870121418424,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4406207083"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "Mobile Edge Intelligence for Large Language Models: A Contemporary Survey",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4406207083",
+          "venue": "IEEE Communications Surveys & Tutorials",
+          "year": 2025
+        },
+        {
+          "abstract": null,
+          "authors": [
+            "Jeffery Podolski"
+          ],
+          "canonical_id": "oa:W7221353332",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract is null, so abstract-level evidence cannot be extracted to verify whether the paper is about techniques for compressing large language models for edge deployment. The title suggests relevance, but the abstract is unavailable for verification.",
+              "state": "unreadable"
+            }
+          ],
+          "citation_count": 0,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.2139/ssrn.7590859",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.2139/ssrn.7590859",
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.05223783502472027,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7221353332"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "Model Distillation Techniques for Deploying Large Language Models (LLMs) in Mobile AI Tools",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W7221353332",
+          "venue": "SSRN Electronic Journal",
+          "year": 2026
+        },
+        {
+          "abstract": "Large language models (LLMs) have demonstrated emergent abilities in text generation, question answering, and reasoning, facilitating various tasks and domains. Despite their proficiency in various tasks, LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs. Additionally, LLMs often underperform in specialized domains such as healthcare and law due to insufficient domain-specific knowledge, necessitating specialized models. Therefore, Small Language Models (SLMs) are increasingly favored for their low inference latency, cost-effectiveness, efficient development, and easy customization and adaptability. These models are particularly well-suited for resource-limited environments and domain knowledge acquisition, addressing LLMs’ challenges and proving ideal for applications that require localized data handling for privacy, minimal inference latency for efficiency, and domain knowledge acquisition through lightweight fine-tuning. The rising demand for SLMs has spurred extensive research and development. However, a comprehensive survey investigating issues related to the definition, acquisition, application, enhancement, and reliability of SLM remains lacking, prompting us to conduct a detailed survey on these topics. The definition of SLMs varies widely; thus, to standardize, we propose defining SLMs by their capability to perform specialized tasks and suitability for resource-constrained settings, setting boundaries based on the minimal size for emergent abilities and the maximum size sustainable under resource constraints. For other aspects, we provide a taxonomy of relevant models/methods and develop general frameworks for each category to enhance and utilize SLMs effectively. We have compiled the collected SLM models and related methods on GitHub: https://github.com/FairyFali/SLMs-Survey.",
+          "authors": [
+            "Fali Wang",
+            "Zhiwei Zhang",
+            "Xianren Zhang",
+            "Zongyu Wu",
+            "Tzuhao Mo",
+            "Qiuhao Lu",
+            "Wanjing Wang",
+            "Rui Li",
+            "Junjie Xu",
+            "Xianfeng Tang",
+            "Qi He",
+            "Yao Ma",
+            "Ming S. Huang",
+            "Suhang Wang"
+          ],
+          "canonical_id": "oa:W4414320956",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs.",
+                "original_quote": "LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs.",
+                "page": null,
+                "quote": "LLMs like PaLM 540B and Llama-3.1 405B face limitations due to large parameter sizes and computational demands, often requiring cloud API use, which raises privacy concerns, limits real-time applications on edge devices, and increases fine-tuning costs.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4414320956",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract discusses small language models for resource-limited and edge-oriented settings and mentions lightweight fine-tuning, but it does not explicitly state that the paper covers techniques for compressing large language models for edge deployment.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 419,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1145/3768165",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2411.03350",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04662517793070649,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4414320956"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4414320956",
+          "venue": "ACM Transactions on Intelligent Systems and Technology",
+          "year": 2025
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Techniques for compressing large language models for edge deployment",
+        "topical_intent": "Techniques for compressing large language models for edge deployment"
+      },
+      "replay_url": "/v1/replay/run_20261127T045606Z_c54d5a81",
+      "run_id": "run_20261127T045606Z_c54d5a81",
+      "variant": "refine",
+      "warnings": []
+    },
+    "run_id": "pending_test-simple-03",
+    "variant": "refine"
+  },
+  "run_id": "run_20261127T045606Z_c54d5a81",
+  "saved_at": "2026-11-27T04:56:06.385130+00:00",
+  "sha256": "3a480171de68874622e936daf7b7dfe45860a72b7732fb6d4b4af902ee5f5cc5"
+}

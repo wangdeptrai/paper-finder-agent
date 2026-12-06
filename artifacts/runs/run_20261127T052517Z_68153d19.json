@@ -1,0 +1,622 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 21946,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-neg-01",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 21946,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "Conducting literature reviews for scientific papers is essential for understanding research, its limitations, and building on existing work. It is a tedious task which makes an automatic literature review generator appealing. Unfortunately, many existing works that generate such reviews using Large Language Models (LLMs) have significant limitations. They tend to hallucinate-generate non-factual information-and ignore the latest research they have not been trained on. To address these limitations, we propose a toolkit that operates on Retrieval Augmented Generation (RAG) principles, specialized prompting and instructing techniques with the help of LLMs. Our system first initiates a web search to retrieve relevant papers by summarizing user-provided abstracts into keywords using an off-the-shelf LLM. Authors can enhance the search by supplementing it with relevant papers or keywords, contributing to a tailored retrieval process. Second, the system re-ranks the retrieved papers based on the user-provided abstract. Finally, the related work section is generated based on the re-ranked results and the abstract. There is a substantial reduction in time and effort for literature review compared to traditional methods, establishing our toolkit as an efficient alternative. Our project page including the demo and toolkit can be accessed here: https://litllm.github.io",
+          "authors": [
+            "Shubham Agarwal",
+            "Gaurav Sahu",
+            "Abhay Puri",
+            "I. Laradji",
+            "K. Dvijotham",
+            "Jason Stanley",
+            "L. Charlin",
+            "C. Pal"
+          ],
+          "canonical_id": "s2:fd30d3189b3bc3295ddad05ac1f683ce41f5e9cb",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Second, the system re-ranks the retrieved papers based on the user-provided abstract.",
+                "original_quote": "Second, the system re-ranks the retrieved papers based on the user-provided abstract.",
+                "page": null,
+                "quote": "Second, the system re-ranks the retrieved papers based on the user-provided abstract.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/fd30d3189b3bc3295ddad05ac1f683ce41f5e9cb",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract states that the system re-ranks retrieved papers based on a user-provided abstract and uses an off-the-shelf LLM, but it does not specify whether the retrieval or re-ranking method requires relevance judgments or labeled training data. Absence of explicit mention is insufficient to conclude that the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 88,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2402.01788",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2402.01788",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.07672820863792257,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4391591686",
+            "semantic_scholar": "fd30d3189b3bc3295ddad05ac1f683ce41f5e9cb"
+          },
+          "source_ranks": {
+            "openalex": 1,
+            "semantic_scholar": 12
+          },
+          "title": "LitLLM: A Toolkit for Scientific Literature Review",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/fd30d3189b3bc3295ddad05ac1f683ce41f5e9cb",
+          "venue": "arXiv.org",
+          "year": 2024
+        },
+        {
+          "abstract": "Literature reviews are an essential component of scientific research, but they remain time-intensive and challenging to write, especially due to the recent influx of research papers. This paper explores the zero-shot abilities of recent Large Language Models (LLMs) in assisting with the writing of literature reviews based on an abstract. We decompose the task into two components: 1. Retrieving related works given a query abstract, and 2. Writing a literature review based on the retrieved results. We analyze how effective LLMs are for both components. For retrieval, we introduce a novel two-step search strategy that first uses an LLM to extract meaningful keywords from the abstract of a paper and then retrieves potentially relevant papers by querying an external knowledge base. Additionally, we study a prompting-based re-ranking mechanism with attribution and show that re-ranking doubles the normalized recall compared to naive search methods, while providing insights into the LLM's decision-making process. In the generation phase, we propose a two-step approach that first outlines a plan for the review and then executes steps in the plan to generate the actual review. To evaluate different LLM-based literature review methods, we create test sets from arXiv papers using a protocol designed for rolling use with newly released LLMs to avoid test set contamination in zero-shot evaluations. We release this evaluation protocol to promote additional research and development in this regard. Our empirical results suggest that LLMs show promising potential for writing literature reviews when the task is decomposed into smaller components of retrieval and planning. Our project page including a demonstration system and toolkit can be accessed here: https://litllm.github.io.",
+          "authors": [
+            "Shubham Agarwal",
+            "Gaurav Sahu",
+            "Abhay Puri",
+            "I. Laradji",
+            "K. Dvijotham",
+            "Jason Stanley",
+            "L. Charlin",
+            "C. Pal"
+          ],
+          "canonical_id": "s2:7eace4b98534c551d05eef1304fdd84c4ace61ed",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "To evaluate different LLM-based literature review methods, we create test sets from arXiv papers using a protocol designed for rolling use with newly released LLMs to avoid test set contamination in zero-shot evaluations.",
+                "original_quote": "To evaluate different LLM-based literature review methods, we create test sets from arXiv papers using a protocol designed for rolling use with newly released LLMs to avoid test set contamination in zero-shot evaluations.",
+                "page": null,
+                "quote": "To evaluate different LLM-based literature review methods, we create test sets from arXiv papers using a protocol designed for rolling use with newly released LLMs to avoid test set contamination in zero-shot evaluations.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/7eace4b98534c551d05eef1304fdd84c4ace61ed",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract mentions zero-shot evaluation and test sets, but it does not explicitly state whether the retrieval or evaluation methods require relevance judgments or labeled training data; absence of the terms is not sufficient to conclude the exclusion is satisfied.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 6,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2412.15249",
+          "fulltext": {
+            "oa_url": "https://openreview.net/pdf?id=heeJqQXKg7",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.062492012145944756,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4405713902",
+            "semantic_scholar": "7eace4b98534c551d05eef1304fdd84c4ace61ed"
+          },
+          "source_ranks": {
+            "openalex": 17,
+            "semantic_scholar": 3
+          },
+          "title": "LLMs for Literature Review: Are we there yet?",
+          "topical_grade": 3,
+          "url": "https://www.semanticscholar.org/paper/7eace4b98534c551d05eef1304fdd84c4ace61ed",
+          "venue": "arXiv.org",
+          "year": 2024
+        },
+        {
+          "abstract": "Artificial intelligence (AI) has acquired notorious relevance in modern computing as it effectively solves complex tasks traditionally done by humans. AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data. These characteristics are applicable in many activities that human find laborious or repetitive, as is the case of the analysis of scientific literature. Manually preparing and writing a systematic literature review (SLR) takes considerable time and effort, since it requires planning a strategy, conducting the literature search and analysis, and reporting the findings. Depending on the area under study, the number of papers retrieved can be of hundreds or thousands, meaning that filtering those relevant ones and extracting the key information becomes a costly and error-prone process. However, some of the involved tasks are repetitive and, therefore, subject to automation by means of AI. In this paper, we present a survey of AI techniques proposed in the last 15 years to help researchers conduct systematic analyses of scientific literature. We describe the tasks currently supported, the types of algorithms applied, and available tools proposed in 34 primary studies. This survey also provides a historical perspective of the evolution of the field and the role that humans can play in an increasingly automated SLR process.",
+          "authors": [
+            "José María de la Torre López",
+            "Aurora Ramírez",
+            "J. Romero"
+          ],
+          "canonical_id": "s2:f2d23bd0a60f46a5d99475977c2ad507b103eca7",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2023",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data.",
+                "original_quote": "AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data.",
+                "page": null,
+                "quote": "AI provides methods to represent and infer knowledge, efficiently manipulate texts and learn from vast amount of data.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/f2d23bd0a60f46a5d99475977c2ad507b103eca7",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates that AI methods learn from data and support filtering relevant papers, but it does not specify whether the methods require relevance judgments or labeled training data, so the exclusion cannot be verified from the abstract.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 177,
+          "doctype": "JournalArticle",
+          "doi": "10.1007/s00607-023-01181-x",
+          "fulltext": {
+            "oa_url": "https://link.springer.com/content/pdf/10.1007/s00607-023-01181-x.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.054668541872599265,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4382310450",
+            "semantic_scholar": "f2d23bd0a60f46a5d99475977c2ad507b103eca7"
+          },
+          "source_ranks": {
+            "openalex": 3,
+            "semantic_scholar": 19
+          },
+          "title": "Artificial intelligence to automate the systematic review of scientific literature",
+          "topical_grade": 2,
+          "url": "https://www.semanticscholar.org/paper/f2d23bd0a60f46a5d99475977c2ad507b103eca7",
+          "venue": "Computing",
+          "year": 2023
+        },
+        {
+          "abstract": "Abstract Alternaria mycotoxins are emerging contaminants frequently detected in food products and threaten human health. This systematic review aims to provide an up‐to‐date overview of scientific data and knowledge and gaps therein of natural occurrence, toxicological effects, dietary exposure, and prevention and control management of Alternaria mycotoxins in food and feed. A systematic review has been performed, using the databases Scopus and PubMed, retrieving relevant scientific papers published in English from 2011 to 2024. Alternaria mycotoxins are widely present in various food and feed products, with tomatoes and cereals being the most contaminated products. From the Alternaria mycotoxins, tenuazonic acid (TeA) and alternariol were reported with the highest detection rate and concentrations. Identified toxicological effects vary between the different Alternaria mycotoxins and include carcinogenicity, immune toxicity, cytotoxicity, and genotoxicity. Dietary exposure assessments for Alternaria mycotoxins have been conducted in several countries but vary in their scope. The calculations and risk values suggest that exposure of children to TeA via their diet is close to their tolerable daily intake. A similar finding has been reported for exposure of adults to alternariol and alternariol monomethyl ether via food consumption. Most Alternaria mycotoxins are heat‐stable and cannot easily be removed during food processing; therefore, prevention and control measures for Alternaria mycotoxin contamination in food and feed are crucial. Fungicide and biocontrol applications have been shown effective in reducing Alternaria fungal growth and toxin production, and the development of predictive models may be promising. Collectively, they can contribute to mitigating the impact of Alternaria mycotoxins on human health.",
+          "authors": [
+            "Yimin Zhang",
+            "Cheng Liu",
+            "H. V. D. van der Fels-Klerx"
+          ],
+          "canonical_id": "s2:ae00235c0d2adc68091210bb20d069b429c3f668",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "A systematic review has been performed, using the databases Scopus and PubMed, retrieving relevant scientific papers published in English from 2011 to 2024.",
+                "original_quote": "A systematic review has been performed, using the databases Scopus and PubMed, retrieving relevant scientific papers published in English from 2011 to 2024.",
+                "page": null,
+                "quote": "A systematic review has been performed, using the databases Scopus and PubMed, retrieving relevant scientific papers published in English from 2011 to 2024.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://www.semanticscholar.org/paper/ae00235c0d2adc68091210bb20d069b429c3f668",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates a systematic review that retrieved relevant scientific papers, but it does not specify whether the methods require relevance judgments or labeled training data.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 60,
+          "doctype": "Review",
+          "doi": "10.1111/1541-4337.70085",
+          "fulltext": null,
+          "rrf_score": 0.035513374331497885,
+          "source_ids": {
+            "semantic_scholar": "ae00235c0d2adc68091210bb20d069b429c3f668"
+          },
+          "source_ranks": {
+            "semantic_scholar": 4
+          },
+          "title": "Occurrence, toxicity, dietary exposure, and management of Alternaria mycotoxins in food and feed: A systematic literature review",
+          "topical_grade": 1,
+          "url": "https://www.semanticscholar.org/paper/ae00235c0d2adc68091210bb20d069b429c3f668",
+          "venue": "Comprehensive Reviews in Food Science and Food Safety",
+          "year": 2025
+        },
+        {
+          "abstract": "Literature reviews are an essential component of scientific research, but they remain time-intensive and challenging to write, especially due to the recent influx of research papers. This paper explores the zero-shot abilities of recent Large Language Models (LLMs) in assisting with the writing of literature reviews based on an abstract. We decompose the task into two components: 1. Retrieving related works given a query abstract, and 2. Writing a literature review based on the retrieved results. We analyze how effective LLMs are for both components. For retrieval, we introduce a novel two-step search strategy that first uses an LLM to extract meaningful keywords from the abstract of a paper and then retrieves potentially relevant papers by querying an external knowledge base. Additionally, we study a prompting-based re-ranking mechanism with attribution and show that re-ranking doubles the normalized recall compared to naive search methods, while providing insights into the LLM's decision-making process. In the generation phase, we propose a two-step approach that first outlines a plan for the review and then executes steps in the plan to generate the actual review. To evaluate different LLM-based literature review methods, we create test sets from arXiv papers using a protocol designed for rolling use with newly released LLMs to avoid test set contamination in zero-shot evaluations. We release this evaluation protocol to promote additional research and development in this regard. Our empirical results suggest that LLMs show promising potential for writing literature reviews when the task is decomposed into smaller components of retrieval and planning. Our project page including a demonstration system and toolkit can be accessed here: https://litllm.github.io.",
+          "authors": [
+            "Shubham Agarwal",
+            "Gaurav Sahu",
+            "Abhay Puri",
+            "I. Laradji",
+            "K. Dvijotham",
+            "Jason Stanley",
+            "L. Charlin",
+            "C. Pal"
+          ],
+          "canonical_id": "s2:3bf29a0420b1042f5e0a319c27cb32d46d9cde3e",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: malformed_json",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 30,
+          "doctype": "JournalArticle",
+          "doi": null,
+          "fulltext": null,
+          "rrf_score": 0.05040727919780043,
+          "source_ids": {
+            "semantic_scholar": "3bf29a0420b1042f5e0a319c27cb32d46d9cde3e"
+          },
+          "source_ranks": {
+            "semantic_scholar": 2
+          },
+          "title": "LitLLMs, LLMs for Literature Review: Are we there yet?",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/3bf29a0420b1042f5e0a319c27cb32d46d9cde3e",
+          "venue": "Trans. Mach. Learn. Res.",
+          "year": 2024
+        },
+        {
+          "abstract": "The scientific literature is growing rapidly, making it hard to keep track of the state-of-the-art. Systematic literature reviews (SLRs) aim to identify and evaluate all relevant papers on a topic. After retrieving a set of candidate papers, the abstract screening phase determines initial relevance. To date, abstract screening methods using large language models (LLMs) focus on binary classification settings; existing question answering (QA) based ranking approaches suffer from error propagation. LLMs offer a unique opportunity to evaluate the SLR's inclusion and exclusion criteria, yet, existing benchmarks do not provide them exhaustively. We manually extract these criteria as well as research questions for 57 SLRs, mostly in the medical domain, enabling principled comparisons between approaches. Moreover, we propose LGAR, a zero-shot LLM Guided Abstract Ranker composed of an LLM based graded relevance scorer and a dense re-ranker. Our extensive experiments show that LGAR outperforms existing QA-based methods by 5-10 pp. in mean average precision. Our code and data is publicly available.",
+          "authors": [
+            "C. Jaumann",
+            "Andreas Wiedholz",
+            "Annemarie Friedrich"
+          ],
+          "canonical_id": "s2:3cf6a5f505401c576b1af4a3f51dae080954bfd0",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "verifier unavailable: missing_response_text",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 5,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2505.24757",
+          "fulltext": null,
+          "rrf_score": 0.0499584791192361,
+          "source_ids": {
+            "semantic_scholar": "3cf6a5f505401c576b1af4a3f51dae080954bfd0"
+          },
+          "source_ranks": {
+            "semantic_scholar": 1
+          },
+          "title": "LGAR: Zero-Shot LLM-Guided Neural Ranking for Abstract Screening in Systematic Literature Reviews",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/3cf6a5f505401c576b1af4a3f51dae080954bfd0",
+          "venue": "Annual Meeting of the Association for Computational Linguistics",
+          "year": 2025
+        },
+        {
+          "abstract": "The pace of scientific research, vital for improving human life, is complex, slow, and needs specialized expertise. Meanwhile, novel, impactful research often stems from both a deep understanding of prior work, and a cross-pollination of ideas across domains and fields. To enhance the productivity of researchers, we propose ResearchAgent, which leverages the encyclopedic knowledge and linguistic reasoning capabilities of Large Language Models (LLMs) to assist them in their work. This system automatically defines novel problems, proposes methods and designs experiments, while iteratively refining them based on the feedback from collaborative LLM-powered reviewing agents. Specifically, starting with a core scientific paper, ResearchAgent is augmented not only with relevant publications by connecting information over an academic graph but also entities retrieved from a knowledge store derived from shared underlying concepts mined across numerous papers. Then, mimicking a scientific approach to improving ideas with peer discussions, we leverage multiple LLM-based ReviewingAgents that provide reviews and feedback via iterative revision processes. These reviewing agents are instantiated with human preference-aligned LLMs whose criteria for evaluation are elicited from actual human judgments via LLM prompting. We experimentally validate our ResearchAgent on scientific publications across multiple disciplines, showing its effectiveness in generating novel, clear, and valid ideas based on both human and model-based evaluation results. Our initial foray into AI-mediated scientific research has important implications for the development of future systems aimed at supporting researchers in their ideation and operationalization of novel work.",
+          "authors": [
+            "Jinheon Baek",
+            "Sujay Kumar Jauhar",
+            "Silviu Cucerzan",
+            "Sung Ju Hwang"
+          ],
+          "canonical_id": "oa:W4411120082",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 516,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.naacl-long.342",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.naacl-long.342.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04596805019109622,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4411120082"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4411120082",
+          "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+          "year": 2025
+        },
+        {
+          "abstract": "The pace of scientific research, vital for improving human life, is complex, slow, and needs specialized expertise. Meanwhile, novel, impactful research often stems from both a deep understanding of prior work, and a cross-pollination of ideas across domains and fields. To enhance the productivity of researchers, we propose ResearchAgent, which leverages the encyclopedic knowledge and linguistic reasoning capabilities of Large Language Models (LLMs) to assist them in their work. This system automatically defines novel problems, proposes methods and designs experiments, while iteratively refining them based on the feedback from collaborative LLM-powered reviewing agents. Specifically, starting with a core scientific paper, ResearchAgent is augmented not only with relevant publications by connecting information over an academic graph but also entities retrieved from a knowledge store derived from shared underlying concepts mined across numerous papers. Then, mimicking a scientific approach to improving ideas with peer discussions, we leverage multiple LLM-based ReviewingAgents that provide reviews and feedback via iterative revision processes. These reviewing agents are instantiated with human preference-aligned LLMs whose criteria for evaluation are elicited from actual human judgments via LLM prompting. We experimentally validate our ResearchAgent on scientific publications across multiple disciplines, showing its effectiveness in generating novel, clear, and valid ideas based on both human and model-based evaluation results. Our initial foray into AI-mediated scientific research has important implications for the development of future systems aimed at supporting researchers in their ideation and operationalization of novel work.",
+          "authors": [
+            "Jinheon Baek",
+            "S. Jauhar",
+            "Silviu Cucerzan",
+            "Sung Ju Hwang"
+          ],
+          "canonical_id": "s2:51b7b3ad7645a69e3c1c80cae69473b8bd472f67",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2024",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 306,
+          "doctype": "JournalArticle",
+          "doi": "10.48550/arXiv.2404.07738",
+          "fulltext": null,
+          "rrf_score": 0.04374807760880641,
+          "source_ids": {
+            "semantic_scholar": "51b7b3ad7645a69e3c1c80cae69473b8bd472f67"
+          },
+          "source_ranks": {
+            "semantic_scholar": 16
+          },
+          "title": "ResearchAgent: Iterative Research Idea Generation over Scientific Literature with Large Language Models",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/51b7b3ad7645a69e3c1c80cae69473b8bd472f67",
+          "venue": "North American Chapter of the Association for Computational Linguistics",
+          "year": 2024
+        },
+        {
+          "abstract": "The exponential growth of scientific publications has made traditional literature reviews increasingly time-consuming and error-prone, particularly in fast-moving fields such as artificial intelligence (AI) and machine learning (ML), thereby highlighting the need for intelligent discovery tools. With the recent development of large language models (LLMs), this paper evaluates their capability to perform automated literature search using only paper abstracts. We propose a three-metric framework, reference recall, supplementary suggestion rate, and hallucination rate, to measure how effectively an LLM retrieves known citations, recommends additional relevant works, and avoids generating fabricated entries. Using three influential papers in AI and ML as test cases, we compare GPT-4, Gemini 2.5, and DeepSeek-V3 in both a normal configuration and an augmented, retrieval-enabled deep research mode. GPT-4 with deep research augmentation achieves the highest citation accuracy, while Gemini 2.5 and DeepSeek-V3 exhibit more variable gains depending on their respective retrieval strategies. Supplementary suggestions consistently enhance the bibliography, particularly in areas with broader foundational literature. Only a few hallucinations are observed, indicating that the well-known problem of fabricated references has been significantly mitigated as LLM technology has evolved. Our study suggests that modern LLMs, especially when using deep research mode, can serve as effective research assistants for literature discovery in AI and ML.",
+          "authors": [
+            "C. Hang",
+            "Pei-Duo Yu",
+            "Chee-Wei Tan",
+            "D. Chiu"
+          ],
+          "canonical_id": "s2:a8a20f1bfffe23773e9195c057a74516ec02f8f0",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 7,
+          "doctype": "Conference",
+          "doi": "10.1109/TALE66047.2025.11346619",
+          "fulltext": null,
+          "rrf_score": 0.042704764620465366,
+          "source_ids": {
+            "semantic_scholar": "a8a20f1bfffe23773e9195c057a74516ec02f8f0"
+          },
+          "source_ranks": {
+            "semantic_scholar": 13
+          },
+          "title": "Beyond Search: Measuring LLM Performance for Scientific Literature Discovery",
+          "topical_grade": null,
+          "url": "https://www.semanticscholar.org/paper/a8a20f1bfffe23773e9195c057a74516ec02f8f0",
+          "venue": "International Conference on Teaching, Assessment, and Learning for Engineering",
+          "year": 2025
+        },
+        {
+          "abstract": "Life cycle assessment (LCA) quantifies environmental impacts from raw material extraction to end-of-life (EoL) treatment, yet its accuracy depends on reliable life cycle inventory (LCI) data. However, obtaining such data is time-consuming and requires an extensive literature review or access to databases that are often behind paywalls that hinder transparent research. This study introduces a systematic framework leveraging a retrained large language model (LLM) to assist LCA practitioners in retrieving LCI data and insightful information about their environmental impact. The framework follows a three-stage process: (i) a fine-tuned classification model identifies relevant documents, (ii) the LLaMA-2-7B model is pretrained on selected texts to inject domain knowledge into its database, and (iii) a fine-tuned Q&A model extracts LCI and environmental impact data from the scientific literature. The resulting LLM is termed as \"Sustain-LLaMA\". We implement this framework in two cases: methanol production and plastic packaging EoL treatment. After retraining, the classification models achieve high accuracies (0.850 for methanol, 0.952 for plastic packaging) for unseen data, which means effectively distinguishing relevant studies. The Q&A models with Retrieval Augmentated Generation (RAG) yield F1 scores of 0.823 for methanol and 0.855 for plastic studies. The Q&A models' performances are validated against the version of LLaMA-2-7B without retraining, ChatGPT-4o, and the USLCI database, demonstrating comparable or superior accuracy and efficiency. This framework enhances scalability and precision by automating LCI data retrieval, offering a promising tool for guiding the chemical and plastic industries toward sustainability.",
+          "authors": [
+            "Avan Kumar",
+            "Farshid Nazemi",
+            "Hariprasad Kodamana",
+            "Manojkumar Ramteke",
+            "Bhavik R. Bakshi"
+          ],
+          "canonical_id": "oa:W4415249626",
+          "certificates": [
+            {
+              "constraint_id": "year_after",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "metadata year=2025",
+              "state": "supported"
+            },
+            {
+              "constraint_id": "exclude_1",
+              "inspection_query": null,
+              "locator": null,
+              "model_digest": null,
+              "prompt_sha256": null,
+              "rationale": "P0 does not infer semantic or exclusion satisfaction from abstracts or missing terms.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 31,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1021/acs.est.5c05955",
+          "fulltext": {
+            "oa_url": null,
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.0403089691100079,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4415249626"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "A Large Language Model-based Framework to Retrieve Life Cycle Inventory and Environmental Impact Data from Scientific Literature",
+          "topical_grade": null,
+          "url": "https://openalex.org/W4415249626",
+          "venue": "Environmental Science & Technology",
+          "year": 2025
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "semantic_scholar",
+          "status": "ok"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2023",
+            "text": "published from 2023 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(methods that require relevance judgments or labeled training data)",
+            "text": "exclude papers that use methods that require relevance judgments or labeled training data"
+          }
+        ],
+        "original_query": "Papers since 2023 on retrieving scientific papers for literature reviews, excluding methods that require relevance judgments or labeled training data",
+        "topical_intent": "Papers since 2023 on retrieving scientific papers for literature reviews, excluding methods that require relevance judgments or labeled training data"
+      },
+      "replay_url": "/v1/replay/run_20261127T052517Z_68153d19",
+      "run_id": "run_20261127T052517Z_68153d19",
+      "variant": "baseline_abs",
+      "warnings": [
+        "Local model unavailable or unreliable; certificates default to UNKNOWN (3 paper(s) unverified (s2:3cf6a5f505401c576b1af4a3f51dae080954bfd0: verifier unavailable: missing_response_text; …)). Absence of a keyword is never proof that an exclusion is satisfied."
+      ]
+    },
+    "run_id": "pending_test-neg-01",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T052517Z_68153d19",
+  "saved_at": "2026-11-27T05:25:17.340758+00:00",
+  "sha256": "3559579f21976d5464393659817192a53984aab31cf3089f5ccc9fbf28baf51f"
+}

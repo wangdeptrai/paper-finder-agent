@@ -1,0 +1,19 @@
+# System: Google Scholar (frozen keyword query)
+# Query (paste exactly): scientific paper retrieval literature review unlabeled
+# Fill in the time you ran it, in UTC, e.g. 2026-11-30T08:15:00Z
+timestamp_utc: 2026-11-30T04:06:07Z
+collected_by: agent_browser
+source_url: https://scholar.google.com/scholar?hl=vi&as_sdt=0%2C5&q=scientific+paper+retrieval+literature+review+unlabeled&btnG=
+# Errors / CAPTCHA / fewer than 10 results (leave empty if none)
+errors: 
+# Top 10, one per line, in rank order:  title | url | year
+Efficient self-supervised metric information retrieval: A bibliography based method applied to COVID literature | https://www.mdpi.com/1424-8220/21/19/6430 | 2021
+A semi-supervised semantic-enhanced framework for scientific literature retrieval | https://www.sciencedirect.com/science/article/pii/S0925231221011632 | 2021
+Biomedical information retrieval with positive-unlabeled learning and knowledge graphs | https://dl.acm.org/doi/abs/10.1145/3702647 | 2026
+Entity set search of scientific literature: An unsupervised ranking approach | https://dl.acm.org/doi/abs/10.1145/3209978.3210055 | 2018
+Information extraction from scientific literature for method recommendation | https://arxiv.org/abs/1901.00401 | 2018
+Semantic information retrieval on medical texts: Research challenges, survey, and open issues | https://dl.acm.org/doi/abs/10.1145/3462476 | 2021
+An unsupervised approach to automatic classification of scientific literature utilizing bibliographic metadata | https://journals.sagepub.com/doi/abs/10.1177/0165551511417785 | 2011
+Automatic noise reduction of domain-specific bibliographic datasets using positive-unlabeled learning | https://link.springer.com/article/10.1007/s11192-022-04598-x | 2023
+Machine learning models for automatic labeling: A systematic literature review | https://www.scitepress.org/PublishedPapers/2020/99727/99727.pdf | 2020
+Learning from positive and unlabeled documents for retrieval of bacterial protein-protein interaction literature | https://link.springer.com/chapter/10.1007/978-3-642-13131-8_8 | 2010

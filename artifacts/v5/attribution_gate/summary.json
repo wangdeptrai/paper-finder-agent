@@ -1,0 +1,22 @@
+{
+  "real/own_use": {
+    "n": 5,
+    "kept": 5,
+    "no_answer": 0
+  },
+  "real/not_own_use": {
+    "n": 7,
+    "kept": 2,
+    "no_answer": 0
+  },
+  "written/own_use": {
+    "n": 32,
+    "kept": 32,
+    "no_answer": 0
+  },
+  "written/not_own_use": {
+    "n": 32,
+    "kept": 0,
+    "no_answer": 0
+  }
+}

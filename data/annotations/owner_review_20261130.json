@@ -1,0 +1,15 @@
+{
+  "reviewed_at_local_date": "2026-11-30",
+  "reviewer": "project_owner",
+  "attestation_source": "user statement in this Codex conversation",
+  "scope_reported_by_owner": [
+    "258-row test_pool_labels.jsonl",
+    "91-item O3 labeling sheet"
+  ],
+  "saved_label_file": "data/annotations/test_pool_labels.jsonl",
+  "saved_label_file_sha256": "387ae99274b0a515624caa10c7fb25f846be7cb9a6f0c9d25747b3c2099b56f6",
+  "o3_pool_file": "artifacts/v5/evaluation/pool_key.json",
+  "o3_pool_file_sha256": "7feb6028b864939104f65d7b7257801dbde47bb41a61560d0670fb44a2308879",
+  "o3_export_status": "AI draft exported for owner review at artifacts/v5/evaluation/ai_labels_for_owner_review.jsonl; 55 prior labels inherited and 36 rows need owner review",
+  "interpretation": "AI-generated labels reviewed by one project owner; not independent dual annotation or an exported 91-item O3 label set"
+}

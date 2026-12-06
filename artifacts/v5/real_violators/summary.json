@@ -1,0 +1,18 @@
+{
+  "violator": {
+    "attempted": 11,
+    "resolved": 10,
+    "readable": 8,
+    "flagged_generic": 1,
+    "flagged_refine": 3,
+    "flagged_both": 1
+  },
+  "control": {
+    "attempted": 29,
+    "resolved": 28,
+    "readable": 24,
+    "flagged_generic": 0,
+    "flagged_refine": 8,
+    "flagged_both": 0
+  }
+}

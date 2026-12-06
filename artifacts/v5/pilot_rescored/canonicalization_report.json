@@ -1,0 +1,178 @@
+{
+  "queries": {
+    "test-comp-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 14,
+      "duplicates_within_arm": 0
+    },
+    "test-comp-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10,
+        "asta": 10
+      },
+      "unique_papers": 18,
+      "duplicates_within_arm": 0
+    },
+    "test-comp-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    },
+    "test-comp-04": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 13,
+      "duplicates_within_arm": 0
+    },
+    "test-emerging-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 12,
+      "duplicates_within_arm": 0
+    },
+    "test-emerging-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 0
+    },
+    "test-meta-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 11,
+      "duplicates_within_arm": 0
+    },
+    "test-meta-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 0
+    },
+    "test-meta-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 11,
+      "duplicates_within_arm": 0
+    },
+    "test-nav-01": {
+      "arms": {
+        "agent_baseline_abs": 8,
+        "agent_refine": 7
+      },
+      "unique_papers": 7,
+      "duplicates_within_arm": 1
+    },
+    "test-nav-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 2
+    },
+    "test-nav-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 0
+    },
+    "test-neg-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10,
+        "asta": 10
+      },
+      "unique_papers": 25,
+      "duplicates_within_arm": 1
+    },
+    "test-neg-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 3
+    },
+    "test-neg-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10,
+        "asta": 10
+      },
+      "unique_papers": 20,
+      "duplicates_within_arm": 0
+    },
+    "test-neg-04": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 11,
+      "duplicates_within_arm": 0
+    },
+    "test-simple-01": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_generic_fulltext": 10,
+        "agent_refine": 10,
+        "asta": 10
+      },
+      "unique_papers": 18,
+      "duplicates_within_arm": 0
+    },
+    "test-simple-02": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 10,
+      "duplicates_within_arm": 0
+    },
+    "test-simple-03": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 11,
+      "duplicates_within_arm": 0
+    },
+    "test-simple-04": {
+      "arms": {
+        "agent_baseline_abs": 10,
+        "agent_refine": 10
+      },
+      "unique_papers": 15,
+      "duplicates_within_arm": 0
+    }
+  },
+  "total_pairs": 258
+}

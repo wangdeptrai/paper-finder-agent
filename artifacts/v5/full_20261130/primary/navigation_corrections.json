@@ -1,0 +1,326 @@
+[
+  {
+    "pair_id": "pair_198b3bf785d09b07",
+    "query_id": "test-nav-01",
+    "title": "SPAR: Scholar Paper Retrieval with LLM-based Agents for Enhanced Academic Search",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_pasa",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_cc32451098dbe332",
+    "query_id": "test-nav-01",
+    "title": "ScholarQuest: A Taxonomy-Guided Benchmark for Agentic Academic Paper Search in Open Literature Environments",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_pasa",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_48f67d5f311a7444",
+    "query_id": "test-nav-02",
+    "title": "A Large Scale Test Corpus for Semantic Table Search",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_c837ca5177945d64",
+    "query_id": "test-nav-02",
+    "title": "Semantic Table Retrieval using Keyword and Table Queries",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_5b89cba9f58fab86",
+    "query_id": "test-nav-02",
+    "title": "Table-as-Search: Formulate Long-Horizon Agentic Information Seeking as Table Completion",
+    "changes": [
+      {
+        "field": "target_tas",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_eea1dc36c32f0360",
+    "query_id": "test-nav-02",
+    "title": "Exploring Multi-Table Retrieval Through Iterative Search",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_f8dc28ba0202b50b",
+    "query_id": "test-nav-02",
+    "title": "SciNetBench: A Relation-Aware Benchmark for Scientific Literature Retrieval Agents",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_4b1454a7cb0d13fa",
+    "query_id": "test-nav-02",
+    "title": "StruBERT: Structure-aware BERT for Table Search and Matching",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_tas",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_3e537bf8efd13fe2",
+    "query_id": "test-nav-02",
+    "title": "Table-as-Search: Agentic Information Seeking is Table Completion",
+    "changes": [
+      {
+        "field": "target_tas",
+        "old": "UNKNOWN",
+        "new": "SUPPORTED"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_1f89d0866f6e77af",
+    "query_id": "test-nav-03",
+    "title": "Fact in Fragments: Deconstructing Complex Claims via LLM-based Atomic Fact Extraction and Verification",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_0363354dd3c09c97",
+    "query_id": "test-nav-03",
+    "title": "Um, Actually: Timely and Calibrated Fact-Checking with DIVER",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_1df3bd6c6845c417",
+    "query_id": "test-nav-03",
+    "title": "R3Check: Reinforcement Learning for Iterative Retrieval and Structured Reasoning in Complex Fact Checking",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_7fb23f61771a6433",
+    "query_id": "test-nav-03",
+    "title": "Towards robust fact-checking: A multi-agent system with advanced evidence retrieval",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_70bd539ffbc40b7d",
+    "query_id": "test-nav-03",
+    "title": "Diagnosing judgment flip risk of large language models in fact verification under conflicting evidence",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_0997db0540170216",
+    "query_id": "test-nav-03",
+    "title": "Hallucination to truth: a review of fact-checking and factuality evaluation in large language models",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_cc2a632a02e015c0",
+    "query_id": "test-nav-03",
+    "title": "MAD-Fact: A Multi-Agent Debate Framework for Long-Form Factuality Evaluation in LLMs",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_95150c687f708923",
+    "query_id": "test-nav-03",
+    "title": "Fact-checking complex claims with program-guided reasoning",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_baccf326477e2963",
+    "query_id": "test-nav-03",
+    "title": "SUCEA: Reasoning-Intensive Retrieval for Adversarial Fact-checking through Claim Decomposition and Editing",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_bd0749b3386872a8",
+    "query_id": "test-nav-03",
+    "title": "Generating Biomedical Fact-Checking Reports with RL-Enhanced Agentic Search",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_6f68baa35b69574e",
+    "query_id": "test-nav-03",
+    "title": "The perils and promises of fact-checking with large language models",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_814048ca1ca35470",
+    "query_id": "test-nav-03",
+    "title": "The fact extraction and VERification over unstructured and structured information (FEVEROUS) shared task",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  },
+  {
+    "pair_id": "pair_3f5b62715f961d7b",
+    "query_id": "test-nav-03",
+    "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
+    "changes": [
+      {
+        "field": "topical_grade",
+        "old": 3,
+        "new": 2
+      },
+      {
+        "field": "target_fire",
+        "old": "SUPPORTED",
+        "new": "UNKNOWN"
+      }
+    ]
+  }
+]

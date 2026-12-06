@@ -1,0 +1,7054 @@
+[
+ {
+  "pair_id": "pair_e1aca5f45fdb06b0",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4400718310",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6e559161b1f53987",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:271505441",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f22788c5e0fa576e",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:f9e2ae0b940e0e01",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b1fce0e27ba2b977",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:273482196",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_474f7ea397f665ce",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:274165630",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4bfcc2d257bb5bc7",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:9dea3b0e139c0414",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cc48487d72d57c37",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:267750152",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7af239c94e5a7400",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:288854940",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d70c7081ef75b096",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:2d0295ceb9485e8d",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1e32cc944f2f1ef3",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4416035709",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_26452cc7d783afed",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4393161287",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6329ff7a1e22aaa8",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:273819701",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4f2ef5b6a1d9127c",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:0da0a270778e102a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d1af0a73e69f8935",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4409363066",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_17b1fbf7b9cf87d5",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:bed2be9cf18a4248",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {
+   "scholar_A_natural": [
+    4
+   ]
+  },
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_30f36882bd15dde5",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:72af338db34dd408",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5a3897a98fa88a0f",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:288977365",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87074069319048f7",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:85e6502ffd3daaf5",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3fd188ca85a45e75",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:5ff37aed45c63d6c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fa29a5d1517a2c78",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:8c788785bed1fe02",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f7b9f607b4330184",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:587b21116238d35a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_47939090c4c4d94c",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:280626016",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f680a7f2cfb47ff4",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4416354085",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_774008152b696ad8",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:265351547",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_60271eb7e838357f",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:8f3ea8408cc32c7d",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_40a8a37ea7630f76",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:938e4b67e6b20ad7",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_27103a871e419004",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:c74187fa9a572c64",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a145176487e98df8",
+  "query_id": "test-comp-01",
+  "canonical_id": "W4401043168",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_ea8e8f147777f654",
+  "query_id": "test-comp-01",
+  "canonical_id": "title:9903b66a1baa6c52",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e5f580f2178620f0",
+  "query_id": "test-comp-01",
+  "canonical_id": "CorpusId:265150432",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_27088acf038fc2bf",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7240057817",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8aa28b200869935d",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4412396168",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_33584c163f947816",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:70a7cc2748671eae",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_02b0fbb8f98f4739",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:9dfdaef76a048f1f",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a1bc8d4f25e46096",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:8d4aba0c523c044e",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4,
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_271389e6d80e0281",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:27c38b00be1d3e61",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0836aec4e4db24e3",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4411490478",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 8,
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3884ed948249c417",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:dcc24ec4e5e52eb7",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 2,
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87f14ca68fa0e7b0",
+  "query_id": "test-comp-02",
+  "canonical_id": "W7240038746",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ca0b68e28590511b",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:291832140",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b475187732c7d990",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:289132514",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_af1104bbb3280e3d",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:289734304",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c4c86782adccff6d",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:273798271",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_aae7cc229c09f865",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:4886be8cc9e05cce",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_98097612c2ad194e",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:f6fe0bfe56f11f72",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ca28353d52a55ab4",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:7c41aa7e1e6e8cd4",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6fbf172d7669f283",
+  "query_id": "test-comp-02",
+  "canonical_id": "W4389761608",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 6,
+   "asta": 1,
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e0b844ca9640d452",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:284982005",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8cccfd3ed13951fd",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:05eca0db0a9430b6",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3de247501d529371",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:f8689dbdc3292d71",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7ed0ad2a643792c0",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:e3e66c34add96c47",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cab94d6f3495c48f",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:88c933f08ae0ef52",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3e14f7aa8dfa4a86",
+  "query_id": "test-comp-02",
+  "canonical_id": "CorpusId:292476754",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3f08d8c818c15257",
+  "query_id": "test-comp-02",
+  "canonical_id": "title:d447b7453879ffc0",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28611b25b5dc47d8",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:d1cce9397842f648",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_75417415c3cabd5c",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:1c06e0aeb68fb77e",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_22920d880ea08d85",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:276961214",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5e0ff8ef3712c29e",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:566ffcdaeac59352",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_de44f3a31d67cddc",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:278715457",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2b6e70b6a6097f56",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:2c3767fdbdd93b2d",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cdaa3fe815cda08b",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:4643c2752c53f861",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9cbfa20e893a9a22",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:283249398",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9a57768dce86f3be",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:04c25dcef1a6ed2a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c4aa269a3546336d",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:3882f47095e46edc",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d04a6f19a9aaa04a",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4391836235",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28016313d6ab8227",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4388717471",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a8fd0d12f178f60e",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:1bcec5605f4ae126",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_847f5a3b8a87efb6",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:274777022",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_75cfba428408dabd",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:b5e15a669b3fdb9a",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f2cf918ee9f494df",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:769689e72dcf85de",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ab13a6b33aa3bc61",
+  "query_id": "test-comp-03",
+  "canonical_id": "W4410373790",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cf9eafdfac87ab82",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:e21cea9500b883cd",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fcddea87d0819f8d",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:283558994",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b59c278f24b55457",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:271769425",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3fca7a3fe3f944c7",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:4e11bd7c460ea5b6",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0eb8393102af15d0",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:fde538c79186057c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fd3fc6d74071c6b5",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:761b37ec939e8f15",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d2d34446a8a3666e",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:a5a2016bc73d8ae1",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f65fc49edabed958",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:287982087",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8331fb476770be26",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:2dd54d83917ab73e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_96ef7fe9ae799926",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:278311029",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d93eb9142d936849",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:287635747",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_275357100e0ae210",
+  "query_id": "test-comp-03",
+  "canonical_id": "title:3d8b32e25faef4e4",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_487516589578769f",
+  "query_id": "test-comp-03",
+  "canonical_id": "CorpusId:259376531",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_416ab23fc3477299",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:bae9255f0aac4a26",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e90a7b064024a44d",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:39a3a1686781c42c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_817a4652bc3ee796",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:286775522",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_51985ab32476abe2",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:9d95c45b3e957b16",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0178d94ebbd88af3",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:315371682b867018",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6d0ffc225f17bb95",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4389524085",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_856f5d01d6e9aa91",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:281526198",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_86b515a1ef5597fd",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4400438459",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 5,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4b28d5d04294b6af",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:a62410e6ce91891f",
+  "seen_in_arms": [
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f15ffdad2eb42d49",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:276557918",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d4c641ebb5a712c7",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:c77e128096db3d87",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_14d5dac0b8dceb57",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4412945118",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a48995607651bdc7",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:73f1f57644331b49",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d5eae61db5e194c1",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:273098170",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_608e31823297bf97",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4417107321",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_159cb5937c19a7af",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:22ffbe5dfdade634",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4323156454d67ed1",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4389364446",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3bd68f8622944902",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:272146630",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0733e8809c2a4edb",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:d765ad8ed19d88a3",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_781a884ad9f6086f",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:273707173",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_206df1eb77fc8ece",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:272770433",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c499aa26c16390c3",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:277104955",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_76f801e24533674b",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:276249609",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b55603b089a69e7a",
+  "query_id": "test-comp-04",
+  "canonical_id": "W3175737276",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2696ecbffb17dacc",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:fbd51e8e666eaf2e",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4caaf90825ba948d",
+  "query_id": "test-comp-04",
+  "canonical_id": "W4402683806",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 9,
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_41e8a3aa42374345",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:fafaa58d8e4ee127",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0277aa6c77ea62f5",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:b605b64f39d0b013",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f0abfe4747373a0a",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:478e8aa3dba35696",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e57dcbcd61cc5cc0",
+  "query_id": "test-comp-04",
+  "canonical_id": "CorpusId:278502132",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a79521b3d406166f",
+  "query_id": "test-comp-04",
+  "canonical_id": "title:8358944fc1b19b22",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8f7e15ddc542e305",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:57a34e74f3723369",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_692a12d870bc3a8f",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:c4dcb7115e9de4e4",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_aef39ae1e4056ffd",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:270786925",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_6f9de7d7f0253b8a",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:0f4e982269b72e66",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fc838f9651043f4a",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:279244490",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_ca8dd74f8ce28f8e",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:271213256",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_ad356c1f6cbcda42",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:57a62901846f436f",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3179b40d65cbf723",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:62ab33ba4e859499",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_191d50b66ad4d9a2",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:16e9081ba349f287",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_270769f23efe7dd5",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:fa70e0f560fa11c1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_00b4614ff48eb5c4",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:281682625",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_b95b6c7e25df47b4",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:dec4180dab85ada6",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_df9a347a8558b168",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:273185993",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_6d421ee625e0f88b",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:291330131",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7e56fc1800553377",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:270620677",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1941db16bc07bb3b",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:274776255",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_82c692d3bf8916d8",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:72cec867c76f7981",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_028f1ac23016cfcd",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:267522843",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d5fd9fef53869fa6",
+  "query_id": "test-emerging-01",
+  "canonical_id": "CorpusId:277277839",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_6fd8e6747926b07f",
+  "query_id": "test-emerging-01",
+  "canonical_id": "title:7d173029baf285b0",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d708378245f175a7",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:256194179",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_92304d37f61f1c1c",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:266191530",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_36fdb76e422d99e8",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:259095643",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5,
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fbdc92d57c9c2389",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:264305916",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8,
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_becc667694fe5d37",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:263830310",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0a4e042bbb86f68a",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:259092330",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_5a5811ef34313ca0",
+  "query_id": "test-emerging-02",
+  "canonical_id": "title:d469f33bf1adec3f",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_78bf01843e141c55",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:265213008",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_51a161b7fb174c73",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:260315804",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1e579881d0475c38",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:259308864",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2,
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2d27cf013e298cf9",
+  "query_id": "test-emerging-02",
+  "canonical_id": "CorpusId:267211556",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9,
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7b52e46da603af92",
+  "query_id": "test-emerging-02",
+  "canonical_id": "title:5d994cc90f15f59f",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_9033b4fadc84e39a",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:8e8be7923f90e891",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3a0492033d1a9a17",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:2ecda1460301a93b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_00c2c9b59810055e",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:b969d3cf2654f4a0",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_52081d1799f24618",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:270562667",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_9ab7d00268bdd282",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:8d68d7c94f576734",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0b6b12227decd846",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:4e72f3280076a3c9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_160cddb3cf24db7a",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:21b688c4992436ac",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_61b927b49510e484",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:270063170",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d53dd6ce0e303bd3",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:270559446",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d06a5f850be7d92c",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:269484687",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_87bb9f7fbf4f1a74",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:8f0da2076a1d1455",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_51ccd09529a6a875",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:274656618",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_50f3987bb482260d",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:270123642",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2beca55011959548",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:267750054",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7028716935164d62",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:06df7f82964344a5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_9cc754b0d0c41be9",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:d60b819c1b2a154a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e0286f27fbcc695a",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:268793433",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d6d4ab6e2f9e17a0",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:273877544",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e75f76c84773920a",
+  "query_id": "test-meta-01",
+  "canonical_id": "title:9b8a91b99cb88182",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c1fdd21eee649707",
+  "query_id": "test-meta-01",
+  "canonical_id": "CorpusId:270562920",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_70b4c1ae5f9a3fb8",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:258841149",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_4a239de615a718ea",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:258833332",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_91f6252487bbb389",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:8e8be7923f90e891",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fb7726555f58daea",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:8f0da2076a1d1455",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f3535cb9bfec5a31",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:257495903",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c451669d3c780e2f",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:2ecda1460301a93b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_02ad16ddc3fb472e",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:258309779",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_a50d67cb2aecdef1",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:264591444",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_26e1b38bfaa73b9c",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:264146934",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_89e556f281a27c8c",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:d60b819c1b2a154a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f45424955502ae88",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:4e72f3280076a3c9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_319fbeb57e9ded20",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:9b8a91b99cb88182",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_256d39c479314e86",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:06df7f82964344a5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_01f69620a78c03ad",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:264146343",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0db34818b62e26f1",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:258865395",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_dc0002ec0a6eebda",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:258841374",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_94294b08176e9efe",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:21b688c4992436ac",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_49c10f6dd04f5d1a",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:8d68d7c94f576734",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_ce0c9e600913c9d7",
+  "query_id": "test-meta-02",
+  "canonical_id": "title:b969d3cf2654f4a0",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e4d173afd140f2c4",
+  "query_id": "test-meta-02",
+  "canonical_id": "CorpusId:257205763",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f1c257055273f113",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:ea78e06eb551d3de",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_b6dd98c225164048",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:258833129",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e4914ab127c73321",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:280635023",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_caff148d641735b1",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:266725300",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_5dd90c86d2534155",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:039e4caf685b6f65",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3480daf793e39c11",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:257505035",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e1f23690f93cf914",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:264487359",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_987090a23ffe853b",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:787ab61865f43199",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d5e03db17c183dbf",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:270214477",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_47d879ff0451d753",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:470907f35381ebaa",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0b395ceb874bb288",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:95982ce16e4e18a5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_59fa0d2e865c6410",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:265128686",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3,
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_59beb3b91a1cbdd6",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:026dfc40461e6eda",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f802743855c61704",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:263835243",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_82711e16709aca76",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:264820150",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_19a6444c11a41391",
+  "query_id": "test-meta-03",
+  "canonical_id": "CorpusId:266999650",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_44d0851275750b00",
+  "query_id": "test-meta-03",
+  "canonical_id": "title:dcbf2bf83eb6626c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_6e164aec12021578",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:283693593",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7492eb63da6185c0",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:268379625",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_198b3bf785d09b07",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:280269009",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4,
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_34cedcd4f0fd5e57",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:288741861",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c50847e23db46e07",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:e532d45bdcb2fde7",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_96a51fcd3c4690d0",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:281495800",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0f61721120e9ed11",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:293546236",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_cc32451098dbe332",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:289629292",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2d0614605d0f47e7",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:2bce6861248649b5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_54f350d536d92a31",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:370d81aaa6574ca7",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3d59a9b0c3f0399b",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:275606590",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_322c295584009d2d",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:9e941ee1972e17ef",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_a763c657f72566a6",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:278912246",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_634a7de2b6511c33",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:58b29c7b5dbca8eb",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_67af2a60c03bfa4d",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:c2740359a385082e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e33145254577942d",
+  "query_id": "test-nav-01",
+  "canonical_id": "title:c28fd48fa476e8c9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d57f19bff797a390",
+  "query_id": "test-nav-01",
+  "canonical_id": "CorpusId:276884734",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fa0c395cc67e57a9",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:1eedc601bd4bd806",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fd3899bf74ac07d8",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:254351246",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_af37e9c10a0cea41",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:280421083",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_48f67d5f311a7444",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:271114571",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_5bae6d4f797cb1ee",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:370d81aaa6574ca7",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c837ca5177945d64",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:234482845",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d3853c4936dbb1c4",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:58b29c7b5dbca8eb",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_05cfcb1cd47fdcc6",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:1c96e7a368f429b4",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_ea38c5512476762c",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:c28fd48fa476e8c9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_af8ba5105cee28c2",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:c2740359a385082e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_5b89cba9f58fab86",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:285401915",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_34dc4b5efc18e24d",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:219803979",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c17cbf68cf76c6b7",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:252715894",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_75643f825e200f18",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:e532d45bdcb2fde7",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_eea1dc36c32f0360",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:283073503",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_12fde9fda67ae38a",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:c7197e06c6dc769d",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f8dc28ba0202b50b",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:9e941ee1972e17ef",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_4b1454a7cb0d13fa",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:247763073",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f340fedb8bb93c04",
+  "query_id": "test-nav-02",
+  "canonical_id": "title:2bce6861248649b5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3e537bf8efd13fe2",
+  "query_id": "test-nav-02",
+  "canonical_id": "CorpusId:289812327",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1f89d0866f6e77af",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:279250534",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0363354dd3c09c97",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:27245b7905b6e8a5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_43c98cdafb5c5f12",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:86bacc4302d74c28",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {
+   "scholar_A_natural": [
+    5
+   ]
+  },
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1df3bd6c6845c417",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:290116109",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7fb23f61771a6433",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:3fa508e95ce2666b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_198ff770c2459d36",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:273811239",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_04e9aa86357d4c10",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:1faeef8ac3517add",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_70bd539ffbc40b7d",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:292786542",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e5dcfa1522c90b65",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:aabbaa6206271759",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0997db0540170216",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:280536253",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_cc2a632a02e015c0",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:282389646",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_95150c687f708923",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:ce6b658fc0c13ee5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_baccf326477e2963",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:279244791",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_bd0749b3386872a8",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:291334111",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_6f68baa35b69574e",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:136318327489dff9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_814048ca1ca35470",
+  "query_id": "test-nav-03",
+  "canonical_id": "title:96d6efed74e9132e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c3769f71b151000b",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:284513204",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3f5b62715f961d7b",
+  "query_id": "test-nav-03",
+  "canonical_id": "CorpusId:278788649",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7fca5f9c1dac75d4",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:0ce06ae7a9c79fd9",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4a402cb3fc70ad86",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:0275b7e539554026",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d10043141db59780",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:4ca0743eed929984",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 1,
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_b396e87e89bb6e37",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:281411574",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_03c1c91aa8eb18f5",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:6b1f5cb13caad81e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7eda110289599d12",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:261884730",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c01db4db352d933b",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:ac1207583dee277b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f838584612ca798e",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:29bc14045294dbe5",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_a4ef1e847eb5124f",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:02a2b12f3e9c1ea6",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1821115a2e59f9ca",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:c691dad81a71279e",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c6c7dc495b207688",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:c6cb1a05582af45b",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0073fb76b3aacc45",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:af65c511baf57470",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0b8cb23d7a86fc50",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:261d6e08df0f88db",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fd537fcdbb561240",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:dabb9adae0b99530",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_618a1e5fb8547e2a",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:1d0aeba70e5c0be7",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9cf2ab570e7716e3",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:af58e8156cd790b2",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 2,
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7a3d5b77f1a1af0a",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:39eba86b05fa3271",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 6,
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4d86d35714bd3517",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:6195b4a9978dc85f",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 1,
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_930dabeb8405d7e6",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:2cce18b73f485255",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_67479aa32d8e3699",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:115b69557d9dd405",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7db8de6019334fd6",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:8850952f0c13fde4",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 10,
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_9c840ee3f8f15032",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:285300242",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_619f76c65dff8dc4",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:293802641",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_008b47a2064313c5",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:6dc99bd2e11013ee",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_aec1a69b0197354f",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:268307466",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2a6bc3715eda0247",
+  "query_id": "test-neg-01",
+  "canonical_id": "CorpusId:271544398",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_14f654f122dd866e",
+  "query_id": "test-neg-01",
+  "canonical_id": "title:0c8ff859aa6b2951",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ac452446e83399a8",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:be0aa0eaa87ce6ca",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 4,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_bc6ec45a5a5e0651",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:269302715",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1c709d6b0ed221ea",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:34ea82c23864ec5d",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 9,
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7f8d3d9c2ad21ef1",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:f874d4aec393fe64",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_8515e4765922bb3a",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:feb98b24355bc583",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a9e79cc5f093aafd",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:281080828",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_79bf0d50a6e963e0",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:248299683",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dcc43b99a03b8c11",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:50c6d280dee8a264",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1a9f8a68ac19f16b",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:4988a53aec7541ca",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8b4f73446164b57b",
+  "query_id": "test-neg-02",
+  "canonical_id": "W4385572439",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_64b49807666c0190",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:376c6e438f268bf1",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5442edd0166625bc",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:79f563b3a45ad5ac",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_70f5684cb59ae53e",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:907f754951ea7dc8",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_77add03a2297db1a",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:287607664",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_58d55114af359d28",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:7a7d798aecadc56f",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f14710df666f2f67",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:157a65e4d68492bd",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3a224d72909c82ac",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:eec22ec9cdcb5b5c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d677a4d39e5cee59",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:265351878",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_00c84ecf549117d3",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:5a0f8454165c41d6",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ad300373b1efba9d",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:279260764",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6927bd5dc216775a",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:59bdb1cdd522f98b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c0a9101bc0fc83bb",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:273098139",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c69a3d7b51b64c74",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:254854129",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_a2cc5d22b8872431",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:007b566402b69e25",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine",
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 5,
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_336d9e347428d747",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:964b6624d02410aa",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0f290d21d7e4b33e",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:2cb088cf60bfc7e7",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8782485d15f3490d",
+  "query_id": "test-neg-02",
+  "canonical_id": "CorpusId:291367305",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0102bb0ef7db8e89",
+  "query_id": "test-neg-02",
+  "canonical_id": "W2970728484",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_95820367648d7ce1",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:e0b5a8592d416801",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0d6e5024c5fddf6d",
+  "query_id": "test-neg-02",
+  "canonical_id": "title:5b5e455f3296f433",
+  "seen_in_arms": [
+   "agent_generic_fulltext"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_83fa6996f798a79b",
+  "query_id": "test-neg-03",
+  "canonical_id": "W7164343917",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_15741d828f913e93",
+  "query_id": "test-neg-03",
+  "canonical_id": "W7131298649",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e0bd83dc37462c96",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:278498044",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_cdfa5b81366b97c2",
+  "query_id": "test-neg-03",
+  "canonical_id": "W7224898970",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 10,
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dd27bfb255feab21",
+  "query_id": "test-neg-03",
+  "canonical_id": "W7115563429",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1c978169d4189a6b",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:410118043ae4018a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_91971cd418436470",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417305769",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f4f0e3dac40703b5",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:2b52b5ce2ef659c1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_28e17377d38e72bc",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4415068197",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_aac0a1e14d99724a",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:276079693",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_280cdcd5ca7342ff",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:247595263",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5c94a1ce6da6afa6",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:258762525",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_8525ab8696d70ac9",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4415309321",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_127eeb9e17c342ee",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:274656414",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_1ef1a5c5e3386ffb",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:a240ee4e041dde0e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_efb838d311dc9030",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4414851194",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5,
+   "agent_generic_fulltext": 4,
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_01a65b77153d1136",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417228645",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c8712ec8dbc74eb9",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:570c7843019d229e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4ed56d6a62eacb0d",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:8ca8888bfdfd32a1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_40d1bc2e362c0ad7",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:276079888",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ae7c3f1995104f86",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4415025609",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_refine",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_refine": 2,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_5499bfb27fb3c457",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:282203612",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_bb44ef24a5dc58fc",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:282139693",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ad6e444e8f31b97d",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:276421903",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_888a154b14b13dbf",
+  "query_id": "test-neg-03",
+  "canonical_id": "CorpusId:271719990",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2a13f0e8a83185ed",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:2b0e4c7dd791a090",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_e9178f26be76a3e7",
+  "query_id": "test-neg-03",
+  "canonical_id": "W4417423158",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f9a7aa5bcb6c313f",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:c71679c43ecf3657",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_86498865958e4998",
+  "query_id": "test-neg-03",
+  "canonical_id": "title:0bb2ea43d60eacfc",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ae6a51ba31d04e5c",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:278822940",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_0cf5a62d94437f7f",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:269626313",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c0b94bbde2d38ed8",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:288412065",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_d90369a148f03fa4",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:284488535",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_78ce5f4902c80a9e",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:274131656",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_fbe6b393c7f1e1c3",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:03eb710d549be567",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_af0f6e788a5ac4cc",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:275085339",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4008553a378b05dc",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4214810114",
+  "seen_in_arms": [
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_generic_fulltext": 10,
+   "agent_refine": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_c1722b44a52ea7fd",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:370ce2d0861862d3",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 6,
+   "agent_generic_fulltext": 5,
+   "agent_refine": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_dc6c6b580368643f",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:9c1b9ffd218173e9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f9abe83db7c03097",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:505bb53ab9c1d3dd",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 7,
+   "agent_generic_fulltext": 6,
+   "agent_refine": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_16876a40ae7aff8c",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:4f47a16c57d9aa4b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_deabbe580fd628cb",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4225686885",
+  "seen_in_arms": [
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_refine": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_ebe2aca1bc7b4704",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4400566869",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 10,
+   "agent_generic_fulltext": 9,
+   "agent_refine": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_352780f0166934fc",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:fc459e332ffd449c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7bdec73328e31e0d",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:270062550",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_3dba56b004a50907",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:50ef4c27d422c036",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 2,
+   "agent_generic_fulltext": 2,
+   "agent_refine": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_929f0c7899a9ac9f",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:286674716",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_15ef4013b8acaec3",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:282573828",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_aaf64659eb469425",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:8bc6341ebfceb9bd",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_80e79106a3ae912b",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:97c9e8083aba1a87",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f5dda820a255db96",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:598101ebe74f4359",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_38a0f609f27927d7",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:68146dde30ef6f17",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_f1a6bc8f83a7b503",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:0f135a8c8b189c79",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_87e56926c560da5c",
+  "query_id": "test-neg-04",
+  "canonical_id": "W1585544831",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 9,
+   "agent_generic_fulltext": 8,
+   "agent_refine": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_4ffbff591e95b1f6",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4404717504",
+  "seen_in_arms": [
+   "agent_baseline_abs"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": true,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_6ee8d74d788e9f46",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4280520394",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 8,
+   "agent_generic_fulltext": 7,
+   "agent_refine": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_2fb0313d84355cef",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:f2599e58e8c21946",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 1,
+   "agent_generic_fulltext": 1,
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": true
+  }
+ },
+ {
+  "pair_id": "pair_7c0fc4bffe1efdcd",
+  "query_id": "test-neg-04",
+  "canonical_id": "CorpusId:284912324",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_770fcd2cca5c8349",
+  "query_id": "test-neg-04",
+  "canonical_id": "title:bf41b1ed6c587395",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 4,
+   "agent_generic_fulltext": 4,
+   "agent_refine": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_6c1d4da2cf2999aa",
+  "query_id": "test-neg-04",
+  "canonical_id": "W4387426902",
+  "seen_in_arms": [
+   "agent_baseline_abs",
+   "agent_generic_fulltext",
+   "agent_refine"
+  ],
+  "best_rank_per_arm": {
+   "agent_baseline_abs": 3,
+   "agent_generic_fulltext": 3,
+   "agent_refine": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {
+   "agent_baseline_abs": false,
+   "agent_generic_fulltext": false,
+   "agent_refine": false
+  }
+ },
+ {
+  "pair_id": "pair_7e685d7c7932bcd5",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:29985a3e576aab85",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_b5a44e3e516343ca",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:270123170",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7,
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_937fc3d45da95dcb",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:280017020",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e56d2748b28b5eae",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:4a1efed53d063469",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_6b4e5048d43f6469",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:3eb518ccb47cca2a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_9fe2bfee2ba6ab6a",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:d4c3364a2f7147d1",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1f4a79b5a9bf4884",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:6a479a7825f586fd",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_8a205907b71335cf",
+  "query_id": "test-simple-01",
+  "canonical_id": "title:1f028d330b0d1aa5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7f1ac6da7e40d48d",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:265351856",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fb60a7acfc824611",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:268351309",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_59564e27d837bb7e",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:276185315",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_46dedb9e143e21a5",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:264350686",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_77f9be9cada8fe59",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:268248107",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2c1eb8e7791b1a5f",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:257557820",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c0834e3115bab37c",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:265067168",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_4ca74be186589cf4",
+  "query_id": "test-simple-01",
+  "canonical_id": "CorpusId:267412532",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1f11ac4718845e2f",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:b296c3abc7aeb85e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e139eeca64f62b2e",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:237371890",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3,
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_300a42800095d9a0",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:263883936",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_5af124f97e0a8be8",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:237485544",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c3b0a9c0552e9f81",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:93f1035e77ee1a97",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e3d63287a708e244",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:259370570",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f5c208e6aa09cd58",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:235358129",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_dbd67be8ef6575a0",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:dd0bfdccfb4a1db8",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_378c2bdfae67a2c4",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:276885317",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_149179b543434367",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:4b718e6bfdab8d96",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_739bdf33dfaf9a69",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:271769732",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8,
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0b457395d28f934b",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:59599823",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_dc8fdbabae6e9e2d",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:222310761",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1453b5f2fafe0b45",
+  "query_id": "test-simple-02",
+  "canonical_id": "CorpusId:264935666",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2d70acfa268cbf44",
+  "query_id": "test-simple-02",
+  "canonical_id": "title:ee77a69eee419a7b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_5eb889fed6838697",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:270094827",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0d3fc9455e85ff57",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:273375608",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1,
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_8db44c2168d124c3",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:49cda638491a0266",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_13ea8e795eb15241",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:274815509",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_00844952eac40c52",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:88f606494a558683",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7aa7b29ffb532254",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:273821171",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_36ae84ff4c6264c9",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:128c8423ca476802",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_e8eb66741220a82b",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:272368391",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3,
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3852c67ea3ce3daa",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:270285579",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_0b88e72b3f8af1da",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:280479145",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_93e2b60b384af3b5",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:6b56aa05a58d8ecd",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_7edf2429c42aab46",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:95c577388487b1c9",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_202c0957942e6ba0",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:278656460",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_05dc15f4542edfb9",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:914473dc3ea2c49a",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_3d4596103f8c18a4",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:263310790",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_630cf0da96d26aa2",
+  "query_id": "test-simple-03",
+  "canonical_id": "CorpusId:258999941",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_b31b961f8a581d89",
+  "query_id": "test-simple-03",
+  "canonical_id": "title:acdb6ac52decd647",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_eacb395f4019fc60",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:268819297",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 8,
+   "scholar_A_natural": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_c1aea0f3934329ed",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:264451925",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 4,
+   "scholar_A_natural": 4
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_fed5acaf5abddc56",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:261582296",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_1674f01dc58b06cf",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:253265328",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 3
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f87305303ed9a442",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:268632068",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 9,
+   "scholar_A_natural": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_a8a7b7cddc099ffc",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:249062787",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_75f14b9eb9062bf8",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:276575854",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 7
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f33918899eba8977",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:267413214",
+  "seen_in_arms": [
+   "asta",
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "asta": 10,
+   "scholar_A_natural": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_138b00d91e887185",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:c56579873db6af6e",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 9
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_9e3a72bceec2fd3c",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:0dab4ef1d83fefb5",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 5
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2ce33e5ad9f4f652",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:512a5fb5e11ec52c",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 10
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_f4245d11b5f1c59f",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:265128994",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 6
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_52489d610343f2c2",
+  "query_id": "test-simple-04",
+  "canonical_id": "CorpusId:258546785",
+  "seen_in_arms": [
+   "asta"
+  ],
+  "best_rank_per_arm": {
+   "asta": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_23324792e8703070",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:dc64e54dbbd5e10d",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 2
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_d642abad2f10ce2b",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:50f4b10de8fb0193",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 1
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ },
+ {
+  "pair_id": "pair_2dbedf9d707060de",
+  "query_id": "test-simple-04",
+  "canonical_id": "title:6de776fbe3d4d06b",
+  "seen_in_arms": [
+   "scholar_A_natural"
+  ],
+  "best_rank_per_arm": {
+   "scholar_A_natural": 8
+  },
+  "duplicate_ranks_per_arm": {},
+  "flagged_violated_by_arm": {}
+ }
+]

@@ -1,0 +1,74 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 0,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 12,
+      "max_passages": 6,
+      "model_calls": 0,
+      "passages_judged": 0
+    },
+    "raw_provider_payloads": {
+      "openalex": {
+        "error": "All connection attempts failed"
+      },
+      "semantic_scholar": {
+        "error": "All connection attempts failed"
+      }
+    },
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "papers": [],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "semantic_scholar",
+          "status": "failed"
+        },
+        {
+          "candidates": 0,
+          "detail": "All connection attempts failed",
+          "provider": "openalex",
+          "status": "failed"
+        }
+      ],
+      "query_plan": {
+        "constraints": [
+          {
+            "deterministic": true,
+            "id": "year_after",
+            "kind": "metadata",
+            "normalized_predicate": "year >= 2022",
+            "text": "published from 2022 onward"
+          },
+          {
+            "deterministic": false,
+            "id": "exclude_1",
+            "kind": "exclusion",
+            "normalized_predicate": "NOT uses(citation-network edges)",
+            "text": "exclude papers that use citation-network edges"
+          }
+        ],
+        "original_query": "Papers since 2022 on GNN ranking excluding citation-network edges",
+        "topical_intent": "Papers since 2022 on GNN ranking excluding citation-network edges"
+      },
+      "replay_url": "/v1/replay/run_20261125T033243Z_483b6344",
+      "run_id": "run_20261125T033243Z_483b6344",
+      "variant": "refine",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure.",
+        "Absence of a keyword is never treated as proof that an exclusion is satisfied.",
+        "NO_VIOLATION_FOUND and UNREADABLE map to user-visible UNKNOWN."
+      ]
+    },
+    "variant": "refine"
+  },
+  "run_id": "run_20261125T033243Z_483b6344",
+  "saved_at": "2026-11-25T03:32:43.634781+00:00",
+  "sha256": "044d4190e8ae2ebe2cf64342786bc337e437b25043adbbb42f2be408c36a71a6"
+}

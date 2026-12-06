@@ -1,0 +1,644 @@
+{
+  "payload": {
+    "budget_profile": "p0_default",
+    "budgets": {
+      "eval_tokens": 13236,
+      "fulltexts_opened": 0,
+      "max_eval_tokens": 24000,
+      "max_fulltexts": 4,
+      "max_model_calls": 20,
+      "max_passages": 6,
+      "model_calls": 10,
+      "passages_judged": 0
+    },
+    "query_id": "test-simple-02",
+    "response": {
+      "action_trace": [],
+      "budget_profile": "p0_default",
+      "budgets": {
+        "eval_tokens": 13236,
+        "fulltexts_opened": 0,
+        "max_eval_tokens": 24000,
+        "max_fulltexts": 4,
+        "max_model_calls": 20,
+        "max_passages": 6,
+        "model_calls": 10,
+        "passages_judged": 0
+      },
+      "papers": [
+        {
+          "abstract": "For machine translation, a vast majority of language pairs in the world are considered low-resource because they have little parallel data available. Besides the technical challenges of learning with limited supervision, it is difficult to evaluate methods trained on low-resource language pairs because of the lack of freely and publicly available benchmarks. In this work, we introduce the FLORES evaluation datasets for Nepali–English and Sinhala– English, based on sentences translated from Wikipedia. Compared to English, these are languages with very different morphology and syntax, for which little out-of-domain parallel data is available and for which relatively large amounts of monolingual data are freely available. We describe our process to collect and cross-check the quality of translations, and we report baseline performance using several learning settings: fully supervised, weakly supervised, semi-supervised, and fully unsupervised. Our experiments demonstrate that current state-of-the-art methods perform rather poorly on this benchmark, posing a challenge to the research community working on low-resource MT. Data and code to reproduce our experiments are available at https://github.com/facebookresearch/flores.",
+          "authors": [
+            "Francisco Guzmán",
+            "Peng‐Jen Chen",
+            "Myle Ott",
+            "Juan Pino",
+            "Guillaume Lample",
+            "Philipp Koehn",
+            "Vishrav Chaudhary",
+            "Marc’Aurelio Ranzato"
+          ],
+          "canonical_id": "oa:W2913659301",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "we introduce the FLORES evaluation datasets for Nepali–English and Sinhala– English, based on sentences translated from Wikipedia.",
+                "original_quote": "we introduce the FLORES evaluation datasets for Nepali–English and Sinhala– English, based on sentences translated from Wikipedia.",
+                "page": null,
+                "quote": "we introduce the FLORES evaluation datasets for Nepali–English and Sinhala– English, based on sentences translated from Wikipedia.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W2913659301",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly introduces FLORES evaluation datasets and discusses benchmarking low-resource machine translation.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 427,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/d19-1632",
+          "fulltext": {
+            "oa_url": "https://www.aclweb.org/anthology/D19-1632.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06767639353104385,
+          "source_ids": {
+            "openalex": "https://openalex.org/W2913659301"
+          },
+          "source_ranks": {
+            "openalex": 2
+          },
+          "title": "The FLORES Evaluation Datasets for Low-Resource Machine Translation: Nepali–English and Sinhala–English",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W2913659301",
+          "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+          "year": 2019
+        },
+        {
+          "abstract": "Assessing the performance of machine translation systems is of critical value, especially to languages with lower resource availability.Due to the large evaluation effort required by the translation task, studies often compare new systems against single systems or commercial solutions. Consequently, determining the best-performing system for specific languages is often unclear. This work benchmarks publicly available translation systems across 4 datasets and 26 languages, including low-resource languages. We consider both effectiveness and efficiency in our evaluation.Our results are made public through BENG—a FAIR benchmarking platform for Natural Language Generation tasks.",
+          "authors": [
+            "Ana Silva",
+            "Nikit Srivastava",
+            "Tatiana Moteu Ngoli",
+            "Michael Röder",
+            "Diego Moussallem",
+            "Axel-Cyrille Ngonga Ngomo"
+          ],
+          "canonical_id": "oa:W4402670476",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This work benchmarks publicly available translation systems across 4 datasets and 26 languages, including low-resource languages.",
+                "original_quote": "This work benchmarks publicly available translation systems across 4 datasets and 26 languages, including low-resource languages.",
+                "page": null,
+                "quote": "This work benchmarks publicly available translation systems across 4 datasets and 26 languages, including low-resource languages.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4402670476",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly states that the work benchmarks translation systems across datasets and languages, including low-resource languages, which directly matches the query about datasets and benchmarks for low-resource machine translation.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 16,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2024.loresmt-1.18",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2024.loresmt-1.18.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06576336591331167,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4402670476"
+          },
+          "source_ranks": {
+            "openalex": 3
+          },
+          "title": "Benchmarking Low-Resource Machine Translation Systems",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W4402670476",
+          "venue": "Workshop on Technologies for Machine Translation of Low-Resource Languages (LoResMT)",
+          "year": 2024
+        },
+        {
+          "abstract": "One of the biggest challenges hindering progress in low-resource and multilingual machine translation is the lack of good evaluation benchmarks. Current evaluation benchmarks either lack good coverage of low-resource languages, consider only restricted domains, or are low quality because they are constructed using semi-automatic procedures. In this work, we introduce the Flores-101 evaluation benchmark, consisting of 3001 sentences extracted from English Wikipedia and covering a variety of different topics and domains. These sentences have been translated in 101 languages by professional translators through a carefully controlled process. The resulting dataset enables better assessment of model quality on the long tail of low-resource languages, including the evaluation of many-to-many multilingual translation systems, as all translations are fully aligned. By publicly releasing such a high-quality and high-coverage dataset, we hope to foster progress in the machine translation community and beyond.",
+          "authors": [
+            "Naman Goyal",
+            "Cynthia Gao",
+            "Vishrav Chaudhary",
+            "Peng‐Jen Chen",
+            "Guillaume Wenzek",
+            "Da Ju",
+            "Sanjana Krishnan",
+            "Marc’Aurelio Ranzato",
+            "Francisco Guzmán",
+            "Angela Fan"
+          ],
+          "canonical_id": "oa:W3169369929",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "The resulting dataset enables better assessment of model quality on the long tail of low-resource languages, including the evaluation of many-to-many multilingual translation systems, as all translations are fully aligned.",
+                "original_quote": "The resulting dataset enables better assessment of model quality on the long tail of low-resource languages, including the evaluation of many-to-many multilingual translation systems, as all translations are fully aligned.",
+                "page": null,
+                "quote": "The resulting dataset enables better assessment of model quality on the long tail of low-resource languages, including the evaluation of many-to-many multilingual translation systems, as all translations are fully aligned.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3169369929",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes the introduction of the Flores-101 evaluation benchmark and dataset for assessing low-resource and multilingual machine translation.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1017,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1162/tacl_a_00474",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.1162/tacl_a_00474",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06447540983606558,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3169369929"
+          },
+          "source_ranks": {
+            "openalex": 1
+          },
+          "title": "The Flores-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W3169369929",
+          "venue": "Transactions of the Association for Computational Linguistics",
+          "year": 2022
+        },
+        {
+          "abstract": "While recent initiatives have expanded machine translation benchmarks to include low-resource and minoritized languages, regional dialect continuums remain severely underrepresented. Current datasets for the Lombard language predominantly feature Western Lombard, with Eastern Lombard varieties almost absent from the digital landscape. In this paper, we introduce, a new benchmark dataset providing an Eastern Lombard translation of the FLORES+ dev and devtest splits. We detail the methodology of translating a largely oral, unstandardized language, including orthographic regularization and the handling of Italian loanwords. Finally, we establish zero-shot baselines by prompting current LLMs and MT models, demonstrating that existing systems struggle with Lombard varieties overall, and exhibit a strong Western Lombard bias, struggling even more to accurately generate Eastern Lombard text.",
+          "authors": [
+            "Edoardo Signoroni",
+            "Pavel Rychlý"
+          ],
+          "canonical_id": "oa:W7224525670",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "While recent initiatives have expanded machine translation benchmarks to include low-resource and minoritized languages, regional dialect continuums remain severely underrepresented. Current datasets for the Lombard language predominantly feature Western Lombard, with Eastern Lombard varieties almost absent from the digital landscape. In this paper, we introduce, a new benchmark dataset providing an Eastern Lombard translation of the FLORES+ dev and devtest splits.",
+                "original_quote": "While recent initiatives have expanded machine translation benchmarks to include low-resource and minoritized languages, regional dialect continuums remain severely underrepresented. Current datasets for the Lombard language predominantly feature Western Lombard, with Eastern Lombard varieties almost absent from the digital landscape. In this paper, we introduce, a new benchmark dataset providing an Eastern Lombard translation of the FLORES+ dev and devtest splits.",
+                "page": null,
+                "quote": "While recent initiatives have expanded machine translation benchmarks to include low-resource and minoritized languages, regional dialect continuums remain severely underrepresented. Current datasets for the Lombard language predominantly feature Western Lombard, with Eastern Lombard varieties almost absent from the digital landscape. In this paper, we introduce, a new benchmark dataset providing an Eastern Lombard translation of the FLORES+ dev and devtest splits.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W7224525670",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly discusses low-resource machine translation benchmarks and introduces a new benchmark dataset for Eastern Lombard machine translation, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 1,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/2026.wmt-main.199",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2026.wmt-main.199.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.06339094554459593,
+          "source_ids": {
+            "openalex": "https://openalex.org/W7224525670"
+          },
+          "source_ranks": {
+            "openalex": 6
+          },
+          "title": "FIÙR: A Benchmark Dataset for Eastern Lombard Machine Translation",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W7224525670",
+          "venue": "Conference on Machine Translation (WMT)",
+          "year": 2026
+        },
+        {
+          "abstract": "Low-resource Machine Translation recently gained a lot of popularity, and for certain languages, it has made great strides. However, it is still difficult to track progress in other languages for which there is no publicly available evaluation data. In this paper, we introduce benchmark datasets for Arabic and its dialects. We describe our design process and motivations and analyze the datasets to understand their resulting properties. Numerous successful attempts use large monolingual corpora to augment low-resource pairs. We try to approach augmentation differently and investigate whether it is possible to improve MT models without any external sources of data. We accomplish this by bootstrapping existing parallel sentences and complement this with multilingual training to achieve strong baselines.",
+          "authors": [
+            "Wael Abid"
+          ],
+          "canonical_id": "oa:W3114901634",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Low-resource Machine Translation recently gained a lot of popularity, and for certain languages, it has made great strides. However, it is still difficult to track progress in other languages for which there is no publicly available evaluation data. In this paper, we introduce benchmark datasets for Arabic and its dialects.",
+                "original_quote": "Low-resource Machine Translation recently gained a lot of popularity, and for certain languages, it has made great strides. However, it is still difficult to track progress in other languages for which there is no publicly available evaluation data. In this paper, we introduce benchmark datasets for Arabic and its dialects.",
+                "page": null,
+                "quote": "Low-resource Machine Translation recently gained a lot of popularity, and for certain languages, it has made great strides. However, it is still difficult to track progress in other languages for which there is no publicly available evaluation data. In this paper, we introduce benchmark datasets for Arabic and its dialects.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3114901634",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly states that the paper introduces benchmark datasets for Arabic and its dialects in the context of low-resource machine translation, directly matching the query intent.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 21,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2020.coling-main.530",
+          "fulltext": {
+            "oa_url": "https://www.aclweb.org/anthology/2020.coling-main.530.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.060800178040216916,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3114901634"
+          },
+          "source_ranks": {
+            "openalex": 5
+          },
+          "title": "The SADID Evaluation Datasets for Low-Resource Spoken Language Machine Translation of Arabic Dialects",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W3114901634",
+          "venue": "International Conference on Computational Linguistics",
+          "year": 2020
+        },
+        {
+          "abstract": "Although researchers and practitioners are pushing the boundaries and enhancing the capacities of NLP tools and methods, works on African languages are lagging. A lot of focus on well resourced languages such as English, Japanese, German, French, Russian, Mandarin Chinese etc. Over 97% of the world's 7000 languages, including African languages, are low resourced for NLP i.e. they have little or no data, tools, and techniques for NLP research. For instance, only 5 out of 2965, 0.19% authors of full text papers in the ACL Anthology extracted from the 5 major conferences in 2018 ACL, NAACL, EMNLP, COLING and CoNLL, are affiliated to African institutions. In this work, we discuss our effort toward building a standard machine translation benchmark dataset for Igbo, one of the 3 major Nigerian languages. Igbo is spoken by more than 50 million people globally with over 50% of the speakers are in southeastern Nigeria. Igbo is low resourced although there have been some efforts toward developing IgboNLP such as part of speech tagging and diacritic restoration",
+          "authors": [
+            "Ignatius Ezeani",
+            "Paul Rayson",
+            "Ikechukwu Onyenwe",
+            "Chinedu Uchechukwu",
+            "Mark Hepple"
+          ],
+          "canonical_id": "oa:W3014796930",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "In this work, we discuss our effort toward building a standard machine translation benchmark dataset for Igbo, one of the 3 major Nigerian languages. Igbo is spoken by more than 50 million people globally with over 50% of the speakers are in southeastern Nigeria. Igbo is low resourced although there have been some efforts toward developing IgboNLP such as part of speech tagging and diacritic restoration",
+                "original_quote": "In this work, we discuss our effort toward building a standard machine translation benchmark dataset for Igbo, one of the 3 major Nigerian languages. Igbo is spoken by more than 50 million people globally with over 50% of the speakers are in southeastern Nigeria. Igbo is low resourced although there have been some efforts toward developing IgboNLP such as part of speech tagging and diacritic restoration",
+                "page": null,
+                "quote": "In this work, we discuss our effort toward building a standard machine translation benchmark dataset for Igbo, one of the 3 major Nigerian languages. Igbo is spoken by more than 50 million people globally with over 50% of the speakers are in southeastern Nigeria. Igbo is low resourced although there have been some efforts toward developing IgboNLP such as part of speech tagging and diacritic restoration",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3014796930",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly describes building a standard machine translation benchmark dataset for Igbo and states that Igbo is low resourced, directly matching the query about datasets and benchmarks for low-resource machine translation.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 43,
+          "doctype": "preprint",
+          "doi": "https://doi.org/10.48550/arxiv.2004.00648",
+          "fulltext": {
+            "oa_url": "https://arxiv.org/pdf/2004.00648",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05154702066105707,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3014796930"
+          },
+          "source_ranks": {
+            "openalex": 8
+          },
+          "title": "Igbo-English Machine Translation: An Evaluation Benchmark",
+          "topical_grade": 3,
+          "url": "https://openalex.org/W3014796930",
+          "venue": "arXiv",
+          "year": 2020
+        },
+        {
+          "abstract": "Machine translation (MT) systems that support low-resource languages often struggle on specialized domains. While researchers have proposed various techniques for domain adaptation, these approaches typically require model fine-tuning, making them impractical for non-technical users and small organizations. To address this gap, we propose Tulun, a versatile solution for terminology-aware translation, combining neural MT with large language model (LLM)-based post-editing guided by existing glossaries and translation memories.Our open-source web-based platform enables users to easily create, edit, and leverage terminology resources, fostering a collaborative human-machine translation process that respects and incorporates domain expertise while increasing MT accuracy.Evaluations show effectiveness in both real-world and benchmark scenarios: on medical and disaster relief translation tasks for Tetun and Bislama, our system achieves improvements of 16.90-22.41 ChrF++ points over baseline MT systems. Across six low-resource languages on the FLORES dataset, Tulun outperforms both standalone MT and LLM approaches, achieving an average improvement of 2.8 ChrF++ points over NLLB-54B. Tulun is publicly accessible at https://bislama-trans.rapha.dev.",
+          "authors": [
+            "Raphaël Merx",
+            "Hanna Suominen",
+            "Lois Yinghui Hong",
+            "Nick Thieberger",
+            "Trevor Cohn",
+            "Ekaterina Vylomova"
+          ],
+          "canonical_id": "oa:W4412887109",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Across six low-resource languages on the FLORES dataset, Tulun outperforms both standalone MT and LLM approaches, achieving an average improvement of 2.8 ChrF++ points over NLLB-54B.",
+                "original_quote": "Across six low-resource languages on the FLORES dataset, Tulun outperforms both standalone MT and LLM approaches, achieving an average improvement of 2.8 ChrF++ points over NLLB-54B.",
+                "page": null,
+                "quote": "Across six low-resource languages on the FLORES dataset, Tulun outperforms both standalone MT and LLM approaches, achieving an average improvement of 2.8 ChrF++ points over NLLB-54B.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4412887109",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract explicitly evaluates the system on a low-resource machine translation benchmark dataset, FLORES, and mentions benchmark scenarios, which supports relevance to datasets and benchmarks for low-resource machine translation, although the paper's primary contribution is a translation system rather than a new dataset or benchmark.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 5,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2025.acl-demo.13",
+          "fulltext": {
+            "oa_url": "https://aclanthology.org/2025.acl-demo.13.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.05435382243118669,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4412887109"
+          },
+          "source_ranks": {
+            "openalex": 9
+          },
+          "title": "Tulun: Transparent and Adaptable Low-resource Machine Translation",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W4412887109",
+          "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+          "year": 2025
+        },
+        {
+          "abstract": "We present a survey covering the state of the art in low-resource machine translation (MT) research. There are currently around 7,000 languages spoken in the world and almost all language pairs lack significant resources for training machine translation models. There has been increasing interest in research addressing the challenge of producing useful translation models when very little translated training data is available. We present a summary of this topical research field and provide a description of the techniques evaluated by researchers in several recent shared tasks in low-resource MT.",
+          "authors": [
+            "Barry Haddow",
+            "Rachel Bawden",
+            "Antonio Valerio Miceli Barone",
+            "Jindřich Helcl",
+            "Alexandra Birch"
+          ],
+          "canonical_id": "oa:W3198189804",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "provide a description of the techniques evaluated by researchers in several recent shared tasks in low-resource MT.",
+                "original_quote": "provide a description of the techniques evaluated by researchers in several recent shared tasks in low-resource MT.",
+                "page": null,
+                "quote": "provide a description of the techniques evaluated by researchers in several recent shared tasks in low-resource MT.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3198189804",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates the paper surveys low-resource machine translation and discusses techniques evaluated in recent shared tasks, which are benchmark-style evaluations, while also noting the scarcity of training resources relevant to datasets.",
+              "state": "supported"
+            }
+          ],
+          "citation_count": 363,
+          "doctype": "article",
+          "doi": "https://doi.org/10.1162/coli_a_00446",
+          "fulltext": {
+            "oa_url": "https://direct.mit.edu/coli/article-pdf/doi/10.1162/coli_a_00446/2036513/coli_a_00446.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04840126531807529,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3198189804"
+          },
+          "source_ranks": {
+            "openalex": 4
+          },
+          "title": "Survey of Low-Resource Machine Translation",
+          "topical_grade": 2,
+          "url": "https://openalex.org/W3198189804",
+          "venue": "Computational Linguistics",
+          "year": 2022
+        },
+        {
+          "abstract": "The recent advances in neural machine translation enable it to be state-of-the-art. However, although there are significant improvements in neural machine translation for a few high-resource languages, its performance is still low for less-resourced languages as the amount of training data significantly affects the quality of the machine translation models. Therefore, identifying a neural machine translation architecture that can train the best models in low-data conditions is essential for less-resourced languages. This research modified the Transformer-based neural machine translation architectures for low-resource polysynthetic languages. Our proposed system outperformed the strong baseline in the automatic evaluation of the experiments on the public benchmark datasets.",
+          "authors": [
+            "Andargachew Mekonnen Gezmu",
+            "Andreas Nürnberger"
+          ],
+          "canonical_id": "oa:W4213197337",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "This research modified the Transformer-based neural machine translation architectures for low-resource polysynthetic languages.",
+                "original_quote": "This research modified the Transformer-based neural machine translation architectures for low-resource polysynthetic languages.",
+                "page": null,
+                "quote": "This research modified the Transformer-based neural machine translation architectures for low-resource polysynthetic languages.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W4213197337",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract indicates the paper is about modifying Transformer-based neural machine translation architectures for low-resource languages, not about datasets or benchmarks themselves; benchmark datasets are only mentioned as evaluation resources.",
+              "state": "contradicted"
+            }
+          ],
+          "citation_count": 5,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.5220/0010971500003116",
+          "fulltext": {
+            "oa_url": "https://doi.org/10.5220/0010971500003116",
+            "pdf_available": false,
+            "source": "openalex",
+            "tei_available": false
+          },
+          "rrf_score": 0.05393974375623845,
+          "source_ids": {
+            "openalex": "https://openalex.org/W4213197337"
+          },
+          "source_ranks": {
+            "openalex": 10
+          },
+          "title": "Transformers for Low-resource Neural Machine Translation",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W4213197337",
+          "venue": "International Conference on Agents and Artificial Intelligence (ICAART)",
+          "year": 2022
+        },
+        {
+          "abstract": "Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Taiwo Fagbohungbe, Solomon Oluwole Akinola, Shamsuddeen Muhammad, Salomon Kabongo Kabenamualu, Salomey Osei, Freshia Sackey, Rubungo Andre Niyongabo, Ricky Macharm, Perez Ogayo, Orevaoghene Ahia, Musie Meressa Berhe, Mofetoluwa Adeyemi, Masabata Mokgesi-Selinga, Lawrence Okegbemi, Laura Martinus, Kolawole Tajudeen, Kevin Degila, Kelechi Ogueji, Kathleen Siminyu, Julia Kreutzer, Jason Webster, Jamiil Toure Ali, Jade Abbott, Iroro Orife, Ignatius Ezeani, Idris Abdulkadir Dangana, Herman Kamper, Hady Elsahar, Goodness Duru, Ghollah Kioko, Murhabazi Espoir, Elan van Biljon, Daniel Whitenack, Christopher Onyefuluchi, Chris Chinenye Emezue, Bonaventure F. P. Dossou, Blessing Sibanda, Blessing Bassey, Ayodele Olabiyi, Arshath Ramkilowan, Alp Öktem, Adewale Akinfaderin, Abdallah Bashir. Findings of the Association for Computational Linguistics: EMNLP 2020. 2020.",
+          "authors": [
+            "Wilhelmina Nekoto",
+            "Vukosi N. Marivate",
+            "Tshinondiwa Matsila",
+            "Timi Fasubaa",
+            "Taiwo Fagbohungbe",
+            "Solomon Oluwole Akinola",
+            "Shamsuddeen Hassan Muhammad",
+            "Salomon Kabongo Kabenamualu",
+            "Salomey Osei",
+            "Freshia Sackey",
+            "Rubungo Andre Niyongabo",
+            "Ricky Macharm",
+            "Perez Ogayo",
+            "Orevaoghene Ahia",
+            "Musie Meressa Berhe",
+            "Mofetoluwa Adeyemi",
+            "Masabata Mokgesi-Selinga",
+            "Lawrence Okegbemi",
+            "Laura Martinus",
+            "Kolawole Tajudeen",
+            "Kevin Degila",
+            "Kelechi Ogueji",
+            "Kathleen Siminyu",
+            "Julia Kreutzer",
+            "Jason Webster",
+            "Jamiil Touré Ali",
+            "Jade Abbott",
+            "Iroro Orife",
+            "Ignatius Ezeani",
+            "Idris Abdulkabir Dangana",
+            "Herman Kamper",
+            "Hady Elsahar",
+            "Goodness Duru",
+            "Ghollah Kioko",
+            "Murhabazi Espoir",
+            "Elan van Biljon",
+            "Daniel Whitenack",
+            "Christopher Onyefuluchi",
+            "Chris Chinenye Emezue",
+            "Bonaventure F. P. Dossou",
+            "Blessing Sibanda",
+            "Blessing Itoro Bassey",
+            "Ayodele Olabiyi",
+            "Arshath Ramkilowan",
+            "Alp Öktem",
+            "Adewale Akinfaderin",
+            "Abdallah Bashir"
+          ],
+          "canonical_id": "oa:W3092614733",
+          "certificates": [
+            {
+              "constraint_id": "topic_intent",
+              "inspection_query": null,
+              "locator": {
+                "end_char": null,
+                "normalized_quote": "Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Taiwo Fagbohungbe, Solomon Oluwole Akinola, Shamsuddeen Muhammad, Salomon Kabongo Kabenamualu, Salomey Osei, Freshia Sackey, Rubungo Andre Niyongabo, Ricky Macharm, Perez Ogayo, Orevaoghene Ahia, Musie Meressa Berhe, Mofetoluwa Adeyemi, Masabata Mokgesi-Selinga, Lawrence Okegbemi, Laura Martinus, Kolawole Tajudeen, Kevin Degila, Kelechi Ogueji, Kathleen Siminyu, Julia Kreutzer, Jason Webster, Jamiil Toure Ali, Jade Abbott, Iroro Orife, Ignatius Ezeani, Idris Abdulkadir Dangana, Herman Kamper, Hady Elsahar, Goodness Duru, Ghollah Kioko, Murhabazi Espoir, Elan van Biljon, Daniel Whitenack, Christopher Onyefuluchi, Chris Chinenye Emezue, Bonaventure F. P. Dossou, Blessing Sibanda, Blessing Bassey, Ayodele Olabiyi, Arshath Ramkilowan, Alp Öktem, Adewale Akinfaderin, Abdallah Bashir. Findings of the Association for Computational Linguistics: EMNLP 2020. 2020.",
+                "original_quote": "Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Taiwo Fagbohungbe, Solomon Oluwole Akinola, Shamsuddeen Muhammad, Salomon Kabongo Kabenamualu, Salomey Osei, Freshia Sackey, Rubungo Andre Niyongabo, Ricky Macharm, Perez Ogayo, Orevaoghene Ahia, Musie Meressa Berhe, Mofetoluwa Adeyemi, Masabata Mokgesi-Selinga, Lawrence Okegbemi, Laura Martinus, Kolawole Tajudeen, Kevin Degila, Kelechi Ogueji, Kathleen Siminyu, Julia Kreutzer, Jason Webster, Jamiil Toure Ali, Jade Abbott, Iroro Orife, Ignatius Ezeani, Idris Abdulkadir Dangana, Herman Kamper, Hady Elsahar, Goodness Duru, Ghollah Kioko, Murhabazi Espoir, Elan van Biljon, Daniel Whitenack, Christopher Onyefuluchi, Chris Chinenye Emezue, Bonaventure F. P. Dossou, Blessing Sibanda, Blessing Bassey, Ayodele Olabiyi, Arshath Ramkilowan, Alp Öktem, Adewale Akinfaderin, Abdallah Bashir. Findings of the Association for Computational Linguistics: EMNLP 2020. 2020.",
+                "page": null,
+                "quote": "Wilhelmina Nekoto, Vukosi Marivate, Tshinondiwa Matsila, Timi Fasubaa, Taiwo Fagbohungbe, Solomon Oluwole Akinola, Shamsuddeen Muhammad, Salomon Kabongo Kabenamualu, Salomey Osei, Freshia Sackey, Rubungo Andre Niyongabo, Ricky Macharm, Perez Ogayo, Orevaoghene Ahia, Musie Meressa Berhe, Mofetoluwa Adeyemi, Masabata Mokgesi-Selinga, Lawrence Okegbemi, Laura Martinus, Kolawole Tajudeen, Kevin Degila, Kelechi Ogueji, Kathleen Siminyu, Julia Kreutzer, Jason Webster, Jamiil Toure Ali, Jade Abbott, Iroro Orife, Ignatius Ezeani, Idris Abdulkadir Dangana, Herman Kamper, Hady Elsahar, Goodness Duru, Ghollah Kioko, Murhabazi Espoir, Elan van Biljon, Daniel Whitenack, Christopher Onyefuluchi, Chris Chinenye Emezue, Bonaventure F. P. Dossou, Blessing Sibanda, Blessing Bassey, Ayodele Olabiyi, Arshath Ramkilowan, Alp Öktem, Adewale Akinfaderin, Abdallah Bashir. Findings of the Association for Computational Linguistics: EMNLP 2020. 2020.",
+                "section": null,
+                "source_depth": "abstract",
+                "source_url": "https://openalex.org/W3092614733",
+                "start_char": null,
+                "tei_path": null
+              },
+              "model_digest": "d8b0f5e9760cd1682034f2924d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+              "prompt_sha256": null,
+              "rationale": "The abstract contains only an author list and venue information, with no explicit mention of datasets, benchmarks, or low-resource machine translation. The title suggests relevance to low-resourced machine translation, but the abstract is insufficient to verify the constraint.",
+              "state": "unknown"
+            }
+          ],
+          "citation_count": 564,
+          "doctype": "conference-paper",
+          "doi": "https://doi.org/10.18653/v1/2020.findings-emnlp.195",
+          "fulltext": {
+            "oa_url": "https://www.aclweb.org/anthology/2020.findings-emnlp.195.pdf",
+            "pdf_available": true,
+            "source": "openalex",
+            "tei_available": true
+          },
+          "rrf_score": 0.04899623733942698,
+          "source_ids": {
+            "openalex": "https://openalex.org/W3092614733"
+          },
+          "source_ranks": {
+            "openalex": 7
+          },
+          "title": "Participatory Research for Low-resourced Machine Translation: A Case Study in African Languages",
+          "topical_grade": 1,
+          "url": "https://openalex.org/W3092614733",
+          "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+          "year": 2020
+        }
+      ],
+      "providers": [
+        {
+          "candidates": 0,
+          "detail": "rate limited (HTTP 429); key configured but rate limited",
+          "provider": "semantic_scholar",
+          "status": "degraded"
+        },
+        {
+          "candidates": 20,
+          "detail": null,
+          "provider": "openalex",
+          "status": "ok"
+        }
+      ],
+      "query_plan": {
+        "constraints": [],
+        "original_query": "Datasets and benchmarks for low-resource machine translation",
+        "topical_intent": "Datasets and benchmarks for low-resource machine translation"
+      },
+      "replay_url": "/v1/replay/run_20261127T053304Z_e4c11b7c",
+      "run_id": "run_20261127T053304Z_e4c11b7c",
+      "variant": "baseline_abs",
+      "warnings": [
+        "One or more providers failed; results are degraded and the run artifact records the failure."
+      ]
+    },
+    "run_id": "pending_test-simple-02",
+    "variant": "baseline_abs"
+  },
+  "run_id": "run_20261127T053304Z_e4c11b7c",
+  "saved_at": "2026-11-27T05:33:04.777002+00:00",
+  "sha256": "4d3c7d706a5de172dd35b34a81d14ed37347321ebd3c32f40cb568fe105549b1"
+}
